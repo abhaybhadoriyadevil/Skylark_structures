@@ -7,7 +7,7 @@
 
 /* Full-viewport-width brand gold background wipe on hover (zero layout shift) */
 .services-list .service-row::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   bottom: 0;
@@ -15,7 +15,7 @@
   width: 100vw;
   transform: translateX(-50%) scaleX(0);
   transform-origin: left center;
-  background-color: #ffd54f;
+  background: var(--gold-gradient);
   opacity: 0;
   z-index: 0;
   pointer-events: none;
@@ -85,7 +85,7 @@
   left: 0;
   z-index: 50;
   border-radius: 9999px;
-  border: 1px solid rgba(255, 213, 79, 0.75);
+  border: 1px solid rgba(212, 175, 55, 0.75);
   pointer-events: none;
   opacity: 0;
   will-change: transform;
@@ -108,7 +108,7 @@
   left: 0;
   z-index: 50;
   border-radius: 9999px;
-  background-color: #ffd54f;
+  background: var(--gold-gradient);
   pointer-events: none;
   opacity: 0;
   will-change: transform;

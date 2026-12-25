@@ -148,7 +148,7 @@ export default function BuildingExplorer3D({ activeLayer, onSelectLayer, explode
     // 6. Doors
     const doorMat = makeMat(0x8d5e3a, { roughness: 0.55 });
     addPart('Doors', new THREE.BoxGeometry(0.98, 2.1, 0.12), doorMat, -1.6, 1.65, 2.02);
-    addPart('Doors', new THREE.BoxGeometry(0.08, 0.24, 0.18), makeMat(0xffd54f, { metalness: 0.9, roughness: 0.2 }), -1.25, 1.55, 2.08);
+    addPart('Doors', new THREE.BoxGeometry(0.08, 0.24, 0.18), makeMat(0xcb8905, { metalness: 0.9, roughness: 0.2 }), -1.25, 1.55, 2.08);
 
     // 7. Windows
     const glassMat = makeMat(0x8ecae6, { roughness: 0.1, metalness: 0.2, opacity: 0.55 });
@@ -159,7 +159,7 @@ export default function BuildingExplorer3D({ activeLayer, onSelectLayer, explode
     const bathMat = makeMat(0xf5f5f5, { roughness: 0.22, metalness: 0.08 });
     addPart('Bathroom', new THREE.BoxGeometry(1.4, 0.58, 0.8), bathMat, -1.85, 0.9, -1.35);
     addPart('Bathroom', new THREE.CylinderGeometry(0.32, 0.24, 0.16, 20), bathMat, -1.9, 1.38, -0.25);
-    addPart('Bathroom', new THREE.BoxGeometry(0.08, 0.35, 0.08), makeMat(0xffd54f, { metalness: 0.9, roughness: 0.2 }), -2.18, 1.52, -0.25);
+    addPart('Bathroom', new THREE.BoxGeometry(0.08, 0.35, 0.08), makeMat(0xcb8905, { metalness: 0.9, roughness: 0.2 }), -2.18, 1.52, -0.25);
 
     // 9. Ceiling
     addPart('Ceiling', new THREE.BoxGeometry(6.0, 0.22, 4.4), makeMat(0xe6e2da, { roughness: 0.65 }), 0, 3.25, 0);
@@ -173,7 +173,7 @@ export default function BuildingExplorer3D({ activeLayer, onSelectLayer, explode
 
     // 11. Roof
     addPart('Roof', new THREE.BoxGeometry(6.8, 0.3, 5.2), makeMat(0x2e3236, { roughness: 0.6 }), 0, 3.55, 0);
-    addPart('Roof', new THREE.BoxGeometry(6.88, 0.07, 5.28), makeMat(0xffd54f, { metalness: 0.8, roughness: 0.25 }), 0, 3.4, 0);
+    addPart('Roof', new THREE.BoxGeometry(6.88, 0.07, 5.28), makeMat(0xcb8905, { metalness: 0.8, roughness: 0.25 }), 0, 3.4, 0);
 
     // Raycaster for clicking layers in 3D
     const raycaster = new THREE.Raycaster();
@@ -210,7 +210,7 @@ export default function BuildingExplorer3D({ activeLayer, onSelectLayer, explode
     ro.observe(container);
 
     let rafId = 0;
-    const goldColor = new THREE.Color(0xffd54f);
+    const goldColor = new THREE.Color(0xcb8905);
     const blackColor = new THREE.Color(0x000000);
 
     const animate = () => {

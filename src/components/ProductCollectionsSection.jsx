@@ -307,7 +307,7 @@ export default function ProductCollectionsSection() {
         <div className="max-w-[1600px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-2xl border-b border-[rgba(30,25,20,0.12)] pb-gutter-lg">
             <div>
-              <span className="font-label text-label-sm uppercase tracking-[0.2em] text-[#C6A15B] block mb-gutter-sm">
+              <span className="font-label text-label-sm uppercase tracking-[0.2em] text-[#CB8905] block mb-gutter-sm">
                 Our Collections
               </span>
               <h2 className="font-headline text-headline-lg-mobile lg:text-headline-lg text-[#191919]">
@@ -336,7 +336,7 @@ export default function ProductCollectionsSection() {
                   />
                 </div>
                 <div className="p-gutter-md">
-                  <span className="font-label text-label-sm text-[#C6A15B]">{item.num}</span>
+                  <span className="font-label text-label-sm text-[#CB8905]">{item.num}</span>
                   <h3 className="font-headline text-title-lg mt-1">{item.title}</h3>
                   <p className="font-body text-body-sm text-pure-white/75 mt-1">{item.desc}</p>
                 </div>
@@ -370,7 +370,7 @@ export default function ProductCollectionsSection() {
           <div>
             <span
               ref={labelRef}
-              className="font-label text-label-sm uppercase tracking-[0.2em] text-[#C6A15B] block mb-1.5"
+              className="font-label text-label-sm uppercase tracking-[0.2em] text-[#CB8905] block mb-1.5"
             >
               Our Collections
             </span>
@@ -433,7 +433,7 @@ export default function ProductCollectionsSection() {
                   onPointerMove={(e) => handleCardPointerMove(idx, e)}
                   onPointerLeave={() => handleCardPointerLeave(idx)}
                   onFocus={() => scrollToCard(idx)}
-                  className="collections-card-hover group block w-full h-full overflow-hidden bg-[#171512] rounded-[2px] relative focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#C6A15B] focus-visible:outline-offset-2"
+                  className="collections-card-hover group block w-full h-full overflow-hidden bg-[#171512] rounded-[2px] relative focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#CB8905] focus-visible:outline-offset-2"
                 >
                   {/* Layer 4: Independent Internal Image Parallax */}
                   <div className="absolute inset-0 overflow-hidden bg-[#171512]">
@@ -485,7 +485,7 @@ export default function ProductCollectionsSection() {
                     <p className="collections-card-desc font-body text-body-sm text-[#F8F7F2]/80 line-clamp-2">
                       {item.desc}
                     </p>
-                    <span className="mt-2 font-label text-label-sm uppercase tracking-[0.16em] text-[#C6A15B]">
+                    <span className="mt-2 font-label text-label-sm uppercase tracking-[0.16em] text-[#CB8905]">
                       <span className="collections-explore-underline">Explore Collection</span>
                     </span>
                   </div>

@@ -5,8 +5,8 @@ export default {
   theme: {
     extend: {
       colors: {
-        'brand-yellow': '#FFD54F',
-        'secondary-gold': '#F4C542',
+        'brand-yellow': '#CB8905',
+        'secondary-gold': '#A86F00',
         'architectural-black': '#17191B',
         'obsidian-surface': '#202326',
         'graphite-grey': '#595959',
@@ -16,7 +16,7 @@ export default {
         'muted-text': '#929292',
         error: '#BA1A1A',
         'on-error': '#FFFFFF',
-        'light-primary': '#FFD54F',
+        'light-primary': '#CB8905',
         'light-on-primary': '#17191B',
         'light-secondary': '#17191B',
         'light-on-secondary': '#FFFFFF',
@@ -28,7 +28,7 @@ export default {
         'light-on-surface-variant': '#595959',
         'light-outline': '#D8D3C9',
         'light-outline-variant': '#E6E2DA',
-        'dark-primary': '#FFD54F',
+        'dark-primary': '#CB8905',
         'dark-on-primary': '#17191B',
         'dark-secondary': '#F7F5F0',
         'dark-on-secondary': '#17191B',

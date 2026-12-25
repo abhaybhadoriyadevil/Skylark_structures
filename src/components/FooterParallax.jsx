@@ -194,7 +194,7 @@ export default function FooterParallax() {
           className="absolute inset-x-0 top-[8%] sm:top-[12%] lg:top-[14%] flex justify-center pointer-events-none select-none will-change-transform"
         >
           <div
-            className="w-16 h-16 sm:w-28 sm:h-28 lg:w-52 lg:h-52 rounded-full border-2 border-[#D4AF37]/90 bg-[#100D0B]/20 backdrop-blur-[2px] p-2.5 sm:p-4 lg:p-6 flex items-center justify-center"
+            className="w-16 h-16 sm:w-28 sm:h-28 lg:w-52 lg:h-52 rounded-full border-2 border-[#CB8905]/90 bg-[#100D0B]/20 backdrop-blur-[2px] p-2.5 sm:p-4 lg:p-6 flex items-center justify-center"
             style={{
               boxShadow:
                 '0 0 0 6px rgba(212, 175, 55, 0.14), 0 18px 48px rgba(16, 13, 11, 0.35)',

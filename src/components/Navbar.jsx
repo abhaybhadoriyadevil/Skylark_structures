@@ -127,7 +127,7 @@ export default function Navbar() {
             </a>
             <a
               href="#contact"
-              className="group inline-flex items-center gap-1.5 sm:gap-gutter-sm bg-light-primary text-light-on-primary px-3 py-2 sm:px-gutter-md lg:px-gutter-lg sm:py-gutter-sm lg:py-gutter-md rounded-none font-label text-[11px] sm:text-label-lg uppercase tracking-wider sm:tracking-widest whitespace-nowrap shrink-0 transition-colors duration-state-change hover:bg-secondary-gold"
+              className="group inline-flex items-center gap-1.5 sm:gap-gutter-sm bg-light-primary text-light-on-primary px-4 py-2 sm:px-5 lg:px-6 sm:py-2.5 lg:py-3 rounded-full font-label text-[11px] sm:text-label-lg uppercase tracking-wider sm:tracking-widest whitespace-nowrap shrink-0 transition-colors duration-state-change hover:bg-secondary-gold"
             >
               <span>Get a Quote</span>
               <span
@@ -144,7 +144,7 @@ export default function Navbar() {
               aria-controls="mobile-drawer"
               aria-expanded={mobileOpen}
               onClick={() => setMobileOpen(true)}
-              className="xl:hidden inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 shrink-0 border border-pure-white/30 bg-architectural-black/25 text-pure-white hover:border-brand-yellow transition-colors duration-state-change"
+              className="xl:hidden inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 shrink-0 rounded-full border border-pure-white/30 bg-architectural-black/25 text-pure-white hover:border-brand-yellow transition-colors duration-state-change"
             >
               <span className="material-symbols-outlined" aria-hidden="true">
                 menu
@@ -306,7 +306,7 @@ export default function Navbar() {
             <a
               href="#contact"
               onClick={closeAll}
-              className="w-full inline-flex items-center justify-center gap-2 bg-brand-yellow text-architectural-black py-2.5 font-label text-label-sm uppercase tracking-widest mt-1"
+              className="w-full inline-flex items-center justify-center gap-2 bg-brand-yellow text-architectural-black py-2.5 rounded-full font-label text-label-sm uppercase tracking-widest mt-1"
             >
               <span>Get a Quote</span>
               <span className="material-symbols-outlined text-body-sm" aria-hidden="true">

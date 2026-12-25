@@ -137,7 +137,7 @@ export default function HeroSection() {
             <div className="flex flex-wrap items-center gap-2 sm:gap-gutter-md pt-1.5 lg:pt-gutter-sm">
               <a
                 href="#collections"
-                className="inline-flex items-center gap-1.5 sm:gap-gutter-sm bg-brand-yellow text-architectural-black px-3.5 py-2 sm:px-5 sm:py-3 lg:px-gutter-lg lg:py-gutter-md rounded-none font-label text-[10px] sm:text-label-sm lg:text-label-lg uppercase tracking-wider sm:tracking-widest whitespace-nowrap transition-colors duration-state-change hover:bg-secondary-gold"
+                className="inline-flex items-center gap-1.5 sm:gap-gutter-sm bg-brand-yellow text-architectural-black px-5 py-2.5 sm:px-6 sm:py-3 lg:px-7 lg:py-3.5 rounded-full font-label text-[10px] sm:text-label-sm lg:text-label-lg uppercase tracking-wider sm:tracking-widest whitespace-nowrap transition-colors duration-state-change hover:bg-secondary-gold"
               >
                 <span>Explore Products</span>
                 <span className="material-symbols-outlined text-body-sm lg:text-body-md" aria-hidden="true">
@@ -146,7 +146,7 @@ export default function HeroSection() {
               </a>
               <a
                 href="#contact"
-                className="inline-flex items-center gap-1.5 sm:gap-gutter-sm border border-pure-white/60 bg-architectural-black/35 backdrop-blur-sm text-pure-white px-3.5 py-2 sm:px-5 sm:py-3 lg:px-gutter-lg lg:py-gutter-md rounded-none font-label text-[10px] sm:text-label-sm lg:text-label-lg uppercase tracking-wider sm:tracking-widest whitespace-nowrap transition-colors duration-state-change hover:border-brand-yellow hover:text-brand-yellow"
+                className="inline-flex items-center gap-1.5 sm:gap-gutter-sm border border-pure-white/60 bg-architectural-black/35 backdrop-blur-sm text-pure-white px-5 py-2.5 sm:px-6 sm:py-3 lg:px-7 lg:py-3.5 rounded-full font-label text-[10px] sm:text-label-sm lg:text-label-lg uppercase tracking-wider sm:tracking-widest whitespace-nowrap transition-colors duration-state-change hover:border-brand-yellow hover:text-brand-yellow"
               >
                 <span>Start Your Project</span>
               </a>
@@ -169,7 +169,7 @@ export default function HeroSection() {
             <div className="flex flex-wrap items-center gap-2 sm:gap-gutter-md pt-1.5 lg:pt-gutter-sm">
               <a
                 href="#collections"
-                className="inline-flex items-center gap-1.5 sm:gap-gutter-sm bg-brand-yellow text-architectural-black px-3.5 py-2 sm:px-5 sm:py-3 lg:px-gutter-lg lg:py-gutter-md rounded-none font-label text-[10px] sm:text-label-sm lg:text-label-lg uppercase tracking-wider sm:tracking-widest whitespace-nowrap hover:bg-secondary-gold transition-colors"
+                className="inline-flex items-center gap-1.5 sm:gap-gutter-sm bg-brand-yellow text-architectural-black px-5 py-2.5 sm:px-6 sm:py-3 lg:px-7 lg:py-3.5 rounded-full font-label text-[10px] sm:text-label-sm lg:text-label-lg uppercase tracking-wider sm:tracking-widest whitespace-nowrap hover:bg-secondary-gold transition-colors"
               >
                 <span>Explore Our Products</span>
                 <span className="material-symbols-outlined text-body-sm lg:text-body-md" aria-hidden="true">
@@ -178,7 +178,7 @@ export default function HeroSection() {
               </a>
               <a
                 href="#contact"
-                className="inline-flex items-center gap-1.5 sm:gap-gutter-sm border border-pure-white/60 bg-architectural-black/35 backdrop-blur-sm text-pure-white px-3.5 py-2 sm:px-5 sm:py-3 lg:px-gutter-lg lg:py-gutter-md rounded-none font-label text-[10px] sm:text-label-sm lg:text-label-lg uppercase tracking-wider sm:tracking-widest whitespace-nowrap hover:border-brand-yellow hover:text-brand-yellow transition-colors"
+                className="inline-flex items-center gap-1.5 sm:gap-gutter-sm border border-pure-white/60 bg-architectural-black/35 backdrop-blur-sm text-pure-white px-5 py-2.5 sm:px-6 sm:py-3 lg:px-7 lg:py-3.5 rounded-full font-label text-[10px] sm:text-label-sm lg:text-label-lg uppercase tracking-wider sm:tracking-widest whitespace-nowrap hover:border-brand-yellow hover:text-brand-yellow transition-colors"
               >
                 <span>Request a Consultation</span>
               </a>

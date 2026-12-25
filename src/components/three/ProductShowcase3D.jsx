@@ -6,7 +6,7 @@ function buildDivisionModel(division) {
   const group = new THREE.Group();
 
   const matGold = new THREE.MeshStandardMaterial({
-    color: 0xffd54f,
+    color: 0xcb8905,
     roughness: 0.25,
     metalness: 0.86,
   });
@@ -56,7 +56,7 @@ function buildDivisionModel(division) {
     lid.position.set(-0.6, 1.08, 0);
     group.add(lid);
 
-    const swatches = [0xf7f5f0, 0xd8d3c9, 0x8ea4a0, 0xf4c542, 0x45494e];
+    const swatches = [0xf7f5f0, 0xd8d3c9, 0x8ea4a0, 0xa86f00, 0x45494e];
     swatches.forEach((hex, i) => {
       const card = new THREE.Mesh(
         new THREE.BoxGeometry(1.6, 2.1, 0.07),
@@ -124,7 +124,7 @@ function buildDivisionModel(division) {
 
       const led = new THREE.Mesh(
         new THREE.BoxGeometry(0.28, 0.05, 0.04),
-        new THREE.MeshBasicMaterial({ color: 0xffd54f })
+        new THREE.MeshBasicMaterial({ color: 0xcb8905 })
       );
       led.position.set(x, -0.35, 0.3);
       group.add(led);
@@ -234,7 +234,7 @@ export default function ProductShowcase3D({ division }) {
 
     const podiumRing = new THREE.Mesh(
       new THREE.TorusGeometry(2.62, 0.02, 12, 64),
-      new THREE.MeshBasicMaterial({ color: 0xffd54f, transparent: true, opacity: 0.5 })
+      new THREE.MeshBasicMaterial({ color: 0xcb8905, transparent: true, opacity: 0.5 })
     );
     podiumRing.rotation.x = Math.PI / 2;
     podiumRing.position.y = -1.7;

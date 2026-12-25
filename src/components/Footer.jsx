@@ -3,7 +3,7 @@ import InteractiveStretchText from './InteractiveStretchText.jsx';
 
 export default function Footer() {
   return (
-    <footer className="bg-brand-yellow text-architectural-black border-t border-architectural-black/20 relative overflow-hidden flex flex-col justify-between">
+    <footer className="bg-pure-white text-architectural-black border-t border-natural-concrete relative overflow-hidden flex flex-col justify-between">
       <div className="max-w-[1600px] w-full mx-auto px-4 sm:px-page-margin-mobile lg:px-page-margin-desktop pt-10 pb-8 sm:pt-12 lg:pt-16 lg:pb-10 flex-1 flex flex-col justify-between gap-6 sm:gap-8 lg:gap-10 relative z-10">
         {/* Top: Interactive Kinetic Variable-Font Company Name */}
         <div className="pb-6 sm:pb-8 lg:pb-10 border-b border-architectural-black/20 overflow-hidden">

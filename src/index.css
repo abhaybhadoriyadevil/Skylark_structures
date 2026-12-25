@@ -2,6 +2,56 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --gold-gradient: linear-gradient(
+    135deg,
+    #a86f00 0%,
+    #d4a017 28%,
+    #f5d77a 50%,
+    #cb8905 74%,
+    #9a6500 100%
+  );
+  --gold-gradient-hover: linear-gradient(
+    135deg,
+    #8f5e00 0%,
+    #c49112 30%,
+    #ebd06c 52%,
+    #b57904 76%,
+    #7d5200 100%
+  );
+}
+
+/* Luxury metallic golden gradient for solid accents, buttons & bars */
+.bg-brand-yellow,
+.bg-light-primary {
+  background-image: var(--gold-gradient);
+}
+
+.hover\:bg-secondary-gold:hover {
+  background-image: var(--gold-gradient-hover);
+}
+
+/* Metallic golden gradient for text & icons */
+.text-brand-yellow {
+  background-image: var(--gold-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #cb8905;
+}
+
+.text-brand-yellow.hover\:text-architectural-black:hover {
+  -webkit-text-fill-color: #17191b;
+  background-clip: border-box;
+  -webkit-background-clip: border-box;
+}
+
+html,
+body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
 .material-symbols-outlined {
   display: inline-block;
   width: 1em;
@@ -71,5 +121,5 @@
   background: #3d4247;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #ffd54f;
+  background: #cb8905;
 }

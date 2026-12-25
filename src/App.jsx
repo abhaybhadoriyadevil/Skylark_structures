@@ -13,6 +13,7 @@ import AboutSection from './components/AboutSection.jsx';
 import ContactSection from './components/ContactSection.jsx';
 import FooterParallax from './components/FooterParallax.jsx';
 import Footer from './components/Footer.jsx';
+import WhatsAppIcon from './components/WhatsAppIcon.jsx';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -33,7 +34,7 @@ export default function App() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-warm-ivory text-architectural-black">
+    <div className="min-h-screen w-full overflow-x-clip bg-warm-ivory text-architectural-black">
       <Preloader />
       <Navbar />
       <main>
@@ -49,16 +50,13 @@ export default function App() {
       <FooterParallax />
       <Footer />
 
-      {/* Floating WhatsApp Enquiry Button */}
+      {/* Floating WhatsApp Official App Icon */}
       <a
         href="#contact"
         aria-label="Enquire on WhatsApp"
-        className="fixed bottom-5 right-5 z-30 inline-flex items-center gap-gutter-sm bg-brand-yellow text-architectural-black px-gutter-md py-gutter-sm border border-architectural-black font-label text-label-sm uppercase tracking-widest hover:bg-secondary-gold transition-colors"
+        className="fixed bottom-5 right-5 z-30 rounded-full shadow-[0_8px_24px_rgba(32,176,56,0.42)] flex items-center justify-center transition-transform duration-200 hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-yellow"
       >
-        <span className="material-symbols-outlined text-body-md" aria-hidden="true">
-          chat
-        </span>
-        <span className="hidden sm:inline">WhatsApp</span>
+        <WhatsAppIcon badge={true} className="w-12 h-12 sm:w-14 sm:h-14" />
       </a>
     </div>
   );

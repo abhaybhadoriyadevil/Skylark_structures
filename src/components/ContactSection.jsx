@@ -1,7 +1,8 @@
 import { useState } from 'react';
+import WhatsAppIcon from './WhatsAppIcon.jsx';
 
 const FIELD_CLASS =
-  'w-full min-w-0 bg-architectural-black border border-dark-outline px-3 py-2.5 sm:px-gutter-md rounded-none text-[13px] sm:text-body-sm text-pure-white placeholder:text-dark-on-surface-variant focus:border-brand-yellow focus:outline-none';
+  'w-full min-w-0 bg-architectural-black border border-dark-outline px-3 py-2.5 sm:px-gutter-md rounded-md text-[13px] sm:text-body-sm text-pure-white placeholder:text-dark-on-surface-variant focus:border-brand-yellow focus:outline-none';
 
 const LABEL_CLASS =
   'font-label text-[11px] sm:text-label-sm uppercase tracking-wider text-pure-white';
@@ -51,7 +52,7 @@ export default function ContactSection() {
               <button
                 type="button"
                 onClick={() => setSubmitted(false)}
-                className="inline-flex items-center gap-gutter-sm border border-brand-yellow text-brand-yellow px-5 py-2.5 font-label text-label-sm uppercase tracking-widest hover:bg-brand-yellow hover:text-architectural-black transition-colors"
+                className="inline-flex items-center gap-gutter-sm rounded-full border border-brand-yellow text-brand-yellow px-6 py-2.5 font-label text-label-sm uppercase tracking-widest hover:bg-brand-yellow hover:text-architectural-black transition-colors"
               >
                 <span>Submit Another Enquiry</span>
               </button>
@@ -116,7 +117,7 @@ export default function ContactSection() {
             <div className="sm:col-span-2 flex flex-col sm:flex-row sm:flex-wrap gap-2.5 sm:gap-gutter-md pt-2">
               <button
                 type="submit"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand-yellow text-architectural-black px-5 py-2.5 font-label text-[11px] sm:text-label-sm uppercase tracking-widest whitespace-nowrap hover:bg-secondary-gold transition-colors"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand-yellow text-architectural-black px-6 py-2.5 rounded-full font-label text-[11px] sm:text-label-sm uppercase tracking-widest whitespace-nowrap hover:bg-secondary-gold transition-colors"
               >
                 <span>Request a Quote</span>
                 <span className="material-symbols-outlined text-body-sm" aria-hidden="true">
@@ -125,14 +126,9 @@ export default function ContactSection() {
               </button>
               <a
                 href="#contact"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-pure-white/40 text-pure-white px-5 py-2.5 font-label text-[11px] sm:text-label-sm uppercase tracking-widest whitespace-nowrap hover:border-brand-yellow hover:text-brand-yellow transition-colors"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-pure-white/40 text-pure-white px-6 py-2.5 rounded-full font-label text-[11px] sm:text-label-sm uppercase tracking-widest whitespace-nowrap hover:border-brand-yellow hover:text-brand-yellow transition-colors"
               >
-                <span
-                  className="material-symbols-outlined text-brand-yellow text-body-sm"
-                  aria-hidden="true"
-                >
-                  chat
-                </span>
+                <WhatsAppIcon badge={true} className="w-[18px] h-[18px] shrink-0" />
                 <span>Enquire on WhatsApp</span>
               </a>
             </div>

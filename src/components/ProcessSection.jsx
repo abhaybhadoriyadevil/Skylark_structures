@@ -142,7 +142,7 @@ export default function ProcessSection() {
               rotation: 0,
             },
             {
-              backgroundColor: '#FFD54F',
+              backgroundColor: '#CB8905',
               borderColor: '#17191B',
               rotation: 90,
               duration: 0.45,

@@ -104,7 +104,7 @@ export default function HeroVillaCanvas({ progress = 0 }) {
     warmInteriorLight.position.set(0.4, 2.1, 0.2);
     scene.add(warmInteriorLight);
 
-    const upperInteriorLight = new THREE.PointLight(0xffd54f, 0, 12, 1.6);
+    const upperInteriorLight = new THREE.PointLight(0xcb8905, 0, 12, 1.6);
     upperInteriorLight.position.set(-1.1, 5.1, 0.0);
     scene.add(upperInteriorLight);
 
@@ -156,7 +156,7 @@ export default function HeroVillaCanvas({ progress = 0 }) {
       opacity: 1,
     });
     const matGold = new THREE.MeshStandardMaterial({
-      color: 0xffd54f,
+      color: 0xcb8905,
       roughness: 0.28,
       metalness: 0.8,
       emissive: 0x3a2a00,
@@ -195,7 +195,7 @@ export default function HeroVillaCanvas({ progress = 0 }) {
     });
 
     const wireMat = new THREE.LineBasicMaterial({
-      color: 0xffd54f,
+      color: 0xcb8905,
       transparent: true,
       opacity: 0.45,
     });

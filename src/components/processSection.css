@@ -27,7 +27,7 @@
   bottom: -2px;
   width: 100%;
   height: 1.5px;
-  background-color: #ffd54f;
+  background: var(--gold-gradient);
   transform: scaleX(0);
   transform-origin: left center;
   transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
@@ -58,7 +58,7 @@
 
   /* Number shifts to darker premium gold */
   .process-step[data-revealed='true']:hover .process-num-hover {
-    color: #9e7414;
+    color: #8f5e00;
   }
 
   /* Title lifts 4px and golden underline draws left → right */
