@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+@keyframes skylarkDraw {
+  0% {
+    stroke-dashoffset: 320;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.skylark-stroke-anim {
+  stroke-dasharray: 320;
+  stroke-dashoffset: 320;
+  animation: skylarkDraw 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skylark-stroke-anim {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+  * {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #17191b;
+}
+::-webkit-scrollbar-thumb {
+  background: #3d4247;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ffd54f;
+}

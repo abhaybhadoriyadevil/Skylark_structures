@@ -1,0 +1,34 @@
+{
+  "totalFrames": 360,
+  "ext": ".webp",
+  "width": 1280,
+  "height": 720,
+  "sourceFps": 24,
+  "playbackFps": 60,
+  "durationSeconds": 15.0,
+  "pattern": "/frames/frame_{index}.webp",
+  "totalBytes": 29371346,
+  "segments": [
+    {
+      "id": "01",
+      "source": "assets/videos/1.mp4",
+      "startFrame": 0,
+      "endFrame": 119,
+      "frameCount": 120
+    },
+    {
+      "id": "02",
+      "source": "assets/videos/2.mp4",
+      "startFrame": 120,
+      "endFrame": 239,
+      "frameCount": 120
+    },
+    {
+      "id": "03",
+      "source": "assets/videos/3.mp4",
+      "startFrame": 240,
+      "endFrame": 359,
+      "frameCount": 120
+    }
+  ]
+}

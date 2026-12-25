@@ -1,0 +1,93 @@
+/* Scoped styles for ProcessSection blueprint timeline & hover micro-interactions */
+
+.process-step-inner {
+  transition: opacity 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.process-marker-hover {
+  transform: scale(1) rotate(0deg);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.process-num-hover {
+  transition: color 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.process-title-hover {
+  position: relative;
+  display: inline-block;
+  transform: translate3d(0, 0, 0);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.process-title-hover::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1.5px;
+  background-color: #ffd54f;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.process-desc-hover {
+  display: inline-block;
+  transform: translate3d(0, 0, 0);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  /* Dim other revealed steps when hovering any revealed step */
+  .process-grid:has(.process-step[data-revealed='true']:hover)
+    .process-step[data-revealed='true']:not(:hover)
+    .process-step-inner {
+    opacity: 0.7;
+  }
+
+  .process-step[data-revealed='true']:hover .process-step-inner {
+    opacity: 1;
+  }
+
+  /* Marker diamond twist + slight scale */
+  .process-step[data-revealed='true']:hover .process-marker-hover {
+    transform: scale(1.2) rotate(45deg);
+  }
+
+  /* Number shifts to darker premium gold */
+  .process-step[data-revealed='true']:hover .process-num-hover {
+    color: #9e7414;
+  }
+
+  /* Title lifts 4px and golden underline draws left → right */
+  .process-step[data-revealed='true']:hover .process-title-hover {
+    transform: translate3d(0, -4px, 0);
+  }
+
+  .process-step[data-revealed='true']:hover .process-title-hover::after {
+    transform: scaleX(1);
+  }
+
+  /* Description lifts 2px */
+  .process-step[data-revealed='true']:hover .process-desc-hover {
+    transform: translate3d(0, -2px, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .process-step-inner,
+  .process-marker-hover,
+  .process-num-hover,
+  .process-title-hover,
+  .process-title-hover::after,
+  .process-desc-hover {
+    transition: none !important;
+    transform: none !important;
+  }
+
+  .process-title-hover::after {
+    display: none;
+  }
+}

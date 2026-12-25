@@ -1,0 +1,166 @@
+/* Scoped styles for the pinned curved 3D horizontal product exhibition */
+
+.collections-blueprint-bg {
+  background-image:
+    linear-gradient(to right, rgba(30, 25, 20, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 25, 20, 0.025) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.collections-watermark {
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(30, 25, 20, 0.035);
+}
+
+.collections-perspective-stage {
+  perspective: 1600px;
+  perspective-origin: center center;
+}
+
+.collections-card-3d {
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+/* Hover champagne-gold border draw & arrow interaction (isolated from scroll transform) */
+.collections-card-hover {
+  position: relative;
+  border: 1px solid rgba(30, 25, 20, 0.12);
+  transition:
+    border-color 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.collections-card-hover::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 1px solid #c6a15b;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 25;
+  transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.collections-card-hover:hover::after,
+.collections-card-hover:focus-visible::after {
+  opacity: 1;
+}
+
+.collections-card-hover:hover,
+.collections-card-hover:focus-visible {
+  box-shadow: 0 28px 60px -18px rgba(23, 21, 18, 0.32);
+}
+
+.collections-card-zoom {
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.collections-card-hover:hover .collections-card-zoom,
+.collections-card-hover:focus-visible .collections-card-zoom {
+  transform: scale(1.055);
+}
+
+.collections-card-arrow {
+  transition:
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.35s ease,
+    border-color 0.35s ease,
+    color 0.35s ease;
+}
+
+.collections-card-hover:hover .collections-card-arrow,
+.collections-card-hover:focus-visible .collections-card-arrow {
+  transform: rotate(45deg);
+  background-color: #c6a15b;
+  border-color: #c6a15b;
+  color: #171512;
+}
+
+.collections-explore-underline {
+  position: relative;
+  display: inline-block;
+}
+
+.collections-explore-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background-color: #c6a15b;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.collections-card-hover:hover .collections-explore-underline::after,
+.collections-card-hover:focus-visible .collections-explore-underline::after,
+.collections-card-3d.is-focused .collections-explore-underline::after {
+  transform: scaleX(1);
+}
+
+/* Smooth focus visibility on card descriptions (center card + hovered cards) */
+.collections-card-desc {
+  transition:
+    opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.collections-card-3d.is-focused .collections-card-desc,
+.collections-card-hover:hover .collections-card-desc,
+.collections-card-hover:focus-visible .collections-card-desc {
+  opacity: 0.92;
+  transform: translateY(0);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .collections-card-3d:not(.is-focused) .collections-card-desc {
+    opacity: 0.45;
+    transform: translateY(6px);
+  }
+}
+
+@media (max-width: 767px) {
+  .collections-perspective-stage {
+    perspective: 1100px;
+  }
+  .collections-card-desc {
+    opacity: 0.92;
+    transform: translateY(0);
+  }
+}
+
+/* Subtle rolling counter number animation */
+@keyframes counterSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(60%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+}
+
+.collections-counter-roll {
+  display: inline-block;
+  animation: counterSlideIn 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .collections-card-zoom,
+  .collections-card-arrow,
+  .collections-explore-underline::after,
+  .collections-card-desc,
+  .collections-card-hover::after {
+    transition: none !important;
+  }
+  .collections-counter-roll {
+    animation: none !important;
+  }
+}

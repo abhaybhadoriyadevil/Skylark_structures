@@ -1,0 +1,141 @@
+/* Scoped premium row hover transitions for the Services section */
+
+.services-list .service-row {
+  position: relative;
+  transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Full-viewport-width brand gold background wipe on hover (zero layout shift) */
+.services-list .service-row::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%) scaleX(0);
+  transform-origin: left center;
+  background-color: #ffd54f;
+  opacity: 0;
+  z-index: 0;
+  pointer-events: none;
+  transition:
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.services-list .service-row.is-active::before {
+  transform: translateX(-50%) scaleX(1);
+  opacity: 1;
+}
+
+/* Keep row contents stacked above the background wipe */
+.services-list .service-row > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Gently dim inactive rows when any service row is hovered */
+.services-list.has-active .service-row:not(.is-active) {
+  opacity: 0.45;
+}
+
+/* Service number transitions to architectural black on active gold background */
+.services-list .service-num {
+  transition: color 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.services-list .service-row.is-active .service-num {
+  color: #17191b;
+}
+
+/* Centered service title horizontal nudge & high-contrast black color on hover */
+.services-list .service-title {
+  transition:
+    color 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.46s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.services-list .service-row.is-active .service-title {
+  color: #17191b;
+  transform: translateX(8px);
+}
+
+/* View Service label & diagonal arrow switch to architectural black */
+.services-list .service-cta {
+  transition: color 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.services-list .service-row.is-active .service-cta {
+  color: #17191b;
+}
+
+.services-list .service-arrow {
+  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.services-list .service-row.is-active .service-arrow {
+  transform: translate(4px, -4px);
+}
+
+/* Golden custom cursor follower (switches to charcoal over active gold row) */
+.service-cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 50;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 213, 79, 0.75);
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform;
+  transition:
+    opacity 0.25s ease,
+    width 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    height 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.25s ease;
+}
+
+.service-cursor-ring.is-expanded {
+  width: 58px !important;
+  height: 58px !important;
+  border-color: #17191b;
+}
+
+.service-cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 50;
+  border-radius: 9999px;
+  background-color: #ffd54f;
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform;
+  transition: opacity 0.2s ease;
+}
+
+/* Mobile inline preview reveal */
+.mobile-service-preview {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mobile-service-preview.is-open {
+  grid-template-rows: 1fr;
+}
+
+.mobile-service-preview > div {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .services-list .service-row::before,
+  .services-list .service-title,
+  .services-list .service-arrow,
+  .services-list .service-row,
+  .mobile-service-preview {
+    transition: none !important;
+  }
+}
