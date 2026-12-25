@@ -60,8 +60,8 @@ export default function ProcessSection() {
       });
 
       // Timeline pacing constants (relative units inside the scrubbed master timeline)
-      const LINE_START = 0.8;
-      const LINE_DUR = isDesktop ? 8.4 : 8.2;
+      const LINE_START = 0.4;
+      const LINE_DUR = isDesktop ? 6.8 : 6.6;
       const stepActivateTimes = markerRatios.map((r) => LINE_START + r * LINE_DUR);
 
       const updateRevealedAttributes = (currentTime) => {
@@ -81,9 +81,9 @@ export default function ProcessSection() {
         onUpdate: () => updateRevealedAttributes(tl.time()),
         scrollTrigger: {
           trigger: section,
-          start: 'top 85%',
-          end: isDesktop ? 'bottom 58%' : 'bottom 55%',
-          scrub: isDesktop ? 0.8 : 0.6,
+          start: 'top 88%',
+          end: isDesktop ? 'bottom 76%' : 'bottom 70%',
+          scrub: isDesktop ? 0.3 : 0.25,
           pin: false,
           invalidateOnRefresh: true,
           markers: false,
