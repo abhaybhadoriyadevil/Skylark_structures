@@ -82,7 +82,7 @@ export default function ProcessSection() {
         scrollTrigger: {
           trigger: section,
           start: 'top 85%',
-          end: isDesktop ? 'bottom 35%' : 'bottom 55%',
+          end: isDesktop ? 'bottom 58%' : 'bottom 55%',
           scrub: isDesktop ? 0.8 : 0.6,
           pin: false,
           invalidateOnRefresh: true,
@@ -269,7 +269,7 @@ export default function ProcessSection() {
     <section
       ref={sectionRef}
       id="process"
-      className="bg-warm-ivory text-architectural-black py-section-mobile lg:py-section-desktop border-b border-natural-concrete"
+      className="scroll-mt-20 bg-warm-ivory text-architectural-black py-section-mobile lg:py-section-desktop border-b border-natural-concrete"
     >
       <div className="max-w-[1600px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop">
         <div className="mb-gutter-2xl">
