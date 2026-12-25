@@ -1,0 +1,218 @@
+.skylark-preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #faf7f0;
+  opacity: 1;
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.6s;
+  will-change: opacity;
+  overflow: hidden;
+  touch-action: none;
+}
+
+.skylark-preloader.is-exiting {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.skylark-preloader-stage {
+  position: relative;
+  width: min(62vw, 250px);
+  aspect-ratio: 1106 / 1198;
+  transform: scale(1) translate3d(0, 0, 0);
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+@media (min-width: 640px) {
+  .skylark-preloader-stage {
+    width: 280px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .skylark-preloader-stage {
+    width: 320px;
+  }
+}
+
+.skylark-preloader.is-exiting .skylark-preloader-stage {
+  transform: scale(1.035) translate3d(0, -6px, 0);
+}
+
+.skylark-logo-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  user-select: none;
+  pointer-events: none;
+  will-change: clip-path, transform, opacity;
+}
+
+/* Band 1: Golden building rises bottom → top (0% to 55.5%) */
+.skylark-layer-building {
+  clip-path: inset(55.5% 0% 44.5% 0%);
+  transform: translate3d(0, 14px, 0);
+  opacity: 0;
+}
+
+.skylark-preloader.is-animating .skylark-layer-building {
+  animation: skylarkRiseBuilding 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.05s forwards;
+}
+
+@keyframes skylarkRiseBuilding {
+  0% {
+    clip-path: inset(55.5% 0% 44.5% 0%);
+    transform: translate3d(0, 14px, 0);
+    opacity: 0.25;
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    clip-path: inset(0% 0% 44.5% 0%);
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+/* Band 2: SKYLARK STRUCTURES (55.5% to 90.5%) */
+.skylark-layer-wordmark {
+  clip-path: inset(55.5% 0% 44.5% 0%);
+  transform: translate3d(0, 10px, 0);
+  opacity: 0;
+}
+
+.skylark-preloader.is-animating .skylark-layer-wordmark {
+  animation: skylarkRevealWordmark 0.72s cubic-bezier(0.22, 1, 0.36, 1) 0.8s forwards;
+}
+
+@keyframes skylarkRevealWordmark {
+  0% {
+    clip-path: inset(55.5% 0% 44.5% 0%);
+    transform: translate3d(0, 10px, 0);
+    opacity: 0;
+  }
+  100% {
+    clip-path: inset(55.5% 0% 9.5% 0%);
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+/* Band 3: Golden CONSTRUCTIONS (90.5% to 100%) */
+.skylark-layer-subtext {
+  clip-path: inset(90.5% 50% 0% 50%);
+  transform: translate3d(0, 6px, 0);
+  opacity: 0;
+}
+
+.skylark-preloader.is-animating .skylark-layer-subtext {
+  animation: skylarkRevealSubtext 0.6s cubic-bezier(0.22, 1, 0.36, 1) 1.28s forwards;
+}
+
+@keyframes skylarkRevealSubtext {
+  0% {
+    clip-path: inset(90.5% 50% 0% 50%);
+    transform: translate3d(0, 6px, 0);
+    opacity: 0;
+  }
+  100% {
+    clip-path: inset(90.5% 0% 0% 0%);
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+/* Metallic golden light sweep clipped strictly to opaque pixels of the logo */
+.skylark-logo-sweep {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  mix-blend-mode: screen;
+}
+
+.skylark-logo-sweep::before {
+  content: '';
+  position: absolute;
+  top: -20%;
+  left: -90%;
+  width: 65%;
+  height: 140%;
+  background: linear-gradient(
+    112deg,
+    rgba(255, 213, 79, 0) 0%,
+    rgba(255, 232, 145, 0.15) 35%,
+    rgba(255, 248, 214, 0.92) 50%,
+    rgba(212, 175, 55, 0.25) 65%,
+    rgba(255, 213, 79, 0) 100%
+  );
+  transform: skewX(-18deg) translate3d(0, 0, 0);
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.skylark-preloader.is-animating .skylark-logo-sweep::before {
+  animation: skylarkGoldSweep 0.85s cubic-bezier(0.25, 0.46, 0.45, 0.94) 1.62s forwards;
+}
+
+@keyframes skylarkGoldSweep {
+  0% {
+    transform: skewX(-18deg) translate3d(0, 0, 0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: skewX(-18deg) translate3d(380%, 0, 0);
+    opacity: 0;
+  }
+}
+
+/* Reduced motion: show logo cleanly without sweeping or clip motion */
+@media (prefers-reduced-motion: reduce) {
+  .skylark-layer-building {
+    clip-path: inset(0% 0% 44.5% 0%);
+    transform: none;
+    opacity: 1;
+    animation: none !important;
+  }
+
+  .skylark-layer-wordmark {
+    clip-path: inset(55.5% 0% 9.5% 0%);
+    transform: none;
+    opacity: 1;
+    animation: none !important;
+  }
+
+  .skylark-layer-subtext {
+    clip-path: inset(90.5% 0% 0% 0%);
+    transform: none;
+    opacity: 1;
+    animation: none !important;
+  }
+
+  .skylark-logo-sweep {
+    display: none;
+  }
+
+  .skylark-preloader {
+    transition: opacity 0.25s ease;
+  }
+}

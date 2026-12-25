@@ -81,9 +81,9 @@ export default function ProcessSection() {
         onUpdate: () => updateRevealedAttributes(tl.time()),
         scrollTrigger: {
           trigger: section,
-          start: 'top 88%',
-          end: isDesktop ? 'bottom 76%' : 'bottom 70%',
-          scrub: isDesktop ? 0.3 : 0.25,
+          start: isDesktop ? 'top 80%' : 'top 76%',
+          end: isDesktop ? 'bottom 48%' : 'bottom 78%',
+          scrub: isDesktop ? 0.35 : 0.3,
           pin: false,
           invalidateOnRefresh: true,
           markers: false,
@@ -269,11 +269,11 @@ export default function ProcessSection() {
     <section
       ref={sectionRef}
       id="process"
-      className="scroll-mt-20 bg-warm-ivory text-architectural-black py-section-mobile lg:py-section-desktop border-b border-natural-concrete"
+      className="scroll-mt-20 bg-warm-ivory text-architectural-black py-10 lg:py-16 border-b border-natural-concrete"
     >
       <div className="max-w-[1600px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop">
-        <div className="mb-gutter-2xl">
-          <h2 className="font-headline text-headline-lg-mobile lg:text-headline-lg text-architectural-black flex flex-wrap gap-x-[0.26em]">
+        <div className="mb-6 lg:mb-8">
+          <h2 className="font-headline text-[1.75rem] leading-tight lg:text-headline-md text-architectural-black flex flex-wrap gap-x-[0.26em]">
             {HEADING_WORDS.map((word, idx) => (
               <span key={word} className="inline-block overflow-hidden align-bottom py-[0.04em] -my-[0.04em]">
                 <span
@@ -291,7 +291,7 @@ export default function ProcessSection() {
 
         <div
           ref={gridRef}
-          className="process-grid relative grid grid-cols-1 lg:grid-cols-5 gap-gutter-xl"
+          className="process-grid relative grid grid-cols-1 lg:grid-cols-5 gap-4 lg:gap-gutter-xl"
         >
           {/* Desktop Horizontal Lines: base warm-grey + progressive golden line */}
           <div
@@ -325,7 +325,7 @@ export default function ProcessSection() {
             >
               {/* Square Marker: outer hover wrapper keeps transform independent from scroll */}
               <span
-                className="process-marker-hover absolute -left-[4.5px] top-[29px] lg:static lg:left-auto lg:top-auto block w-2.5 h-2.5 lg:mb-gutter-md lg:-mt-[21px] z-10 pointer-events-none"
+                className="process-marker-hover absolute -left-[4.5px] top-[29px] lg:static lg:left-auto lg:top-auto block w-2.5 h-2.5 lg:mb-3 lg:-mt-[21px] z-10 pointer-events-none"
                 aria-hidden="true"
               >
                 <span

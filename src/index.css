@@ -29,10 +29,30 @@
   animation: skylarkDraw 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
+@keyframes dragHintNudge {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-6px);
+  }
+  75% {
+    transform: translateX(6px);
+  }
+}
+
+.drag-hint-nudge {
+  animation: dragHintNudge 2.4s ease-in-out infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .skylark-stroke-anim {
     animation: none;
     stroke-dashoffset: 0;
+  }
+  .drag-hint-nudge {
+    animation: none;
   }
   * {
     scroll-behavior: auto !important;

@@ -221,19 +221,32 @@ export default function Panorama360Section() {
             </div>
           )}
 
-          {/* Subtle Drag Hint (fades out after first drag) */}
-          <div
-            className={`absolute top-4 left-4 inline-flex items-center gap-2 bg-architectural-black/70 backdrop-blur-sm text-pure-white px-3.5 py-2 border border-pure-white/20 pointer-events-none transition-opacity duration-500 ${
-              hasInteracted ? 'opacity-0' : 'opacity-100'
-            }`}
-          >
-            <span className="material-symbols-outlined text-brand-yellow text-body-sm" aria-hidden="true">
-              360
-            </span>
-            <span className="font-label text-label-sm uppercase tracking-widest">
-              Drag to Explore
-            </span>
-          </div>
+          {/* Prominent Centered Drag Hint (fades out after first drag) */}
+          {isLoaded && (
+            <div
+              aria-hidden="true"
+              className={`absolute inset-0 flex items-center justify-center pointer-events-none transition-opacity duration-500 ${
+                hasInteracted ? 'opacity-0' : 'opacity-100'
+              }`}
+            >
+              <div className="inline-flex flex-col items-center gap-2 bg-architectural-black/72 backdrop-blur-md text-pure-white px-5 py-3.5 sm:px-6 sm:py-4 border border-brand-yellow/60 shadow-[0_12px_36px_rgba(0,0,0,0.4)]">
+                <div className="flex items-center gap-2.5 drag-hint-nudge">
+                  <span className="material-symbols-outlined text-brand-yellow text-[18px]">
+                    west
+                  </span>
+                  <span className="material-symbols-outlined text-brand-yellow text-[26px]">
+                    pan_tool
+                  </span>
+                  <span className="material-symbols-outlined text-brand-yellow text-[18px]">
+                    east
+                  </span>
+                </div>
+                <span className="font-label text-[11px] sm:text-label-sm uppercase tracking-[0.2em] whitespace-nowrap">
+                  Drag to Look Around · 360°
+                </span>
+              </div>
+            </div>
+          )}
         </div>
       </div>
     </section>

@@ -78,15 +78,15 @@ export default function AboutSection() {
   return (
     <section
       id="about"
-      className="bg-warm-ivory text-architectural-black py-section-mobile lg:py-section-desktop"
+      className="bg-warm-ivory text-architectural-black py-10 lg:py-16"
     >
       <div className="max-w-[1600px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           <div className="lg:col-span-6">
-            <h2 className="font-headline text-headline-lg-mobile lg:text-headline-lg text-architectural-black text-balance mb-gutter-lg">
+            <h2 className="font-headline text-[1.75rem] leading-tight lg:text-headline-md text-architectural-black text-balance mb-3 lg:mb-4">
               Building More Than Structures.
             </h2>
-            <p className="font-body text-body-lg text-graphite-grey text-pretty">
+            <p className="font-body text-body-sm lg:text-body-md text-graphite-grey text-pretty max-w-xl">
               Skylark Structures Constructions unites structural engineering, curated architectural
               materials, and bespoke interior execution under one accountable roof—delivering spaces
               built to endure.
@@ -94,14 +94,14 @@ export default function AboutSection() {
           </div>
           <div
             ref={statsRef}
-            className="lg:col-span-6 grid grid-cols-2 gap-gutter-lg border-t lg:border-t-0 lg:border-l border-natural-concrete pt-gutter-lg lg:pt-0 lg:pl-gutter-2xl"
+            className="lg:col-span-6 grid grid-cols-2 gap-x-6 gap-y-4 border-t lg:border-t-0 lg:border-l border-natural-concrete pt-6 lg:pt-0 lg:pl-10"
           >
             {STATS.map((stat) => {
               const { target, suffix } = parseStat(stat.value);
               return (
-                <div key={stat.label} className="border-b border-natural-concrete pb-gutter-md">
+                <div key={stat.label} className="border-b border-natural-concrete pb-3">
                   <span
-                    className="stat-counter font-display text-[2rem] leading-tight sm:text-headline-md lg:text-headline-lg text-architectural-black tabular-nums"
+                    className="stat-counter font-display text-[1.75rem] leading-tight sm:text-headline-md lg:text-[2.75rem] lg:leading-[1.1] text-architectural-black tabular-nums"
                     data-target={target ?? ''}
                     data-suffix={suffix}
                   >

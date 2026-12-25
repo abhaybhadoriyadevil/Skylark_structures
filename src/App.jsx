@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Navbar from './components/Navbar.jsx';
+import Preloader from './components/Preloader.jsx';
 import HeroSection from './components/HeroSection.jsx';
 import ProductCollectionsSection from './components/ProductCollectionsSection.jsx';
 import Services from './components/Services/Services.jsx';
@@ -33,6 +34,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-warm-ivory text-architectural-black">
+      <Preloader />
       <Navbar />
       <main>
         <HeroSection />

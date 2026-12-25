@@ -113,58 +113,6 @@ export default function ContactSection() {
                 className={FIELD_CLASS}
               />
             </label>
-            <label className="flex flex-col gap-1 min-w-0">
-              <span className={LABEL_CLASS}>Project Type</span>
-              <select
-                id="quote-project-type"
-                name="projectType"
-                className={`${FIELD_CLASS} truncate`}
-              >
-                <option>Residential Construction</option>
-                <option>Commercial Construction</option>
-                <option>Interior Design</option>
-                <option>Material Supply Only</option>
-                <option>Renovation &amp; Remodeling</option>
-              </select>
-            </label>
-            <label className="flex flex-col gap-1 min-w-0">
-              <span className={LABEL_CLASS}>Product Category</span>
-              <select
-                id="quote-category"
-                name="category"
-                className={`${FIELD_CLASS} truncate`}
-              >
-                <option>All Categories / Turnkey</option>
-                <option>Construction Materials</option>
-                <option>Paints &amp; Waterproofing</option>
-                <option>Hardware &amp; Tools</option>
-                <option>Electrical &amp; Plumbing</option>
-                <option>Flooring, Ceiling &amp; Bathroom</option>
-              </select>
-            </label>
-            <label className="flex flex-col gap-1 sm:col-span-2 min-w-0">
-              <span className={LABEL_CLASS}>Project Description</span>
-              <textarea
-                id="quote-description"
-                name="description"
-                rows={2}
-                placeholder="Share plot area, timeline, or material quantities..."
-                className={FIELD_CLASS}
-              />
-            </label>
-            <label className="sm:col-span-2 flex items-start gap-2.5 cursor-pointer pt-1">
-              <input
-                id="quote-consent"
-                name="consent"
-                type="checkbox"
-                required
-                className="mt-0.5 shrink-0 bg-architectural-black border-dark-outline text-brand-yellow accent-[#FFD54F] rounded-none w-4 h-4"
-              />
-              <span className="font-body text-[12px] sm:text-body-sm leading-snug text-dark-on-surface-variant">
-                I consent to Skylark Structures Constructions receiving this enquiry via email/CRM
-                to prepare a project quote.
-              </span>
-            </label>
             <div className="sm:col-span-2 flex flex-col sm:flex-row sm:flex-wrap gap-2.5 sm:gap-gutter-md pt-2">
               <button
                 type="submit"
