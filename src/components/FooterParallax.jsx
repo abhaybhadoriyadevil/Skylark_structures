@@ -46,9 +46,7 @@ export default function FooterParallax() {
 
     const mm = gsap.matchMedia();
 
-    mm.add('(prefers-reduced-motion: no-preference)', () => {
-      const isDesktop = window.innerWidth >= 1024;
-
+    const buildParallax = (isDesktop) => {
       const tl = gsap.timeline({
         scrollTrigger: isDesktop
           ? {
@@ -65,6 +63,8 @@ export default function FooterParallax() {
           : {
               // Mobile/tablet: edge-to-edge landscape band (zero empty black void, full multi-speed motion)
               trigger: section,
+              pin: false,
+              pinSpacing: false,
               start: 'top bottom',
               end: 'bottom top',
               scrub: true,
@@ -72,8 +72,10 @@ export default function FooterParallax() {
             },
       });
 
-      const spacer = tl.scrollTrigger?.spacer;
-      if (spacer) spacer.style.backgroundColor = '#100D0B';
+      if (isDesktop) {
+        const spacer = tl.scrollTrigger?.spacer;
+        if (spacer) spacer.style.backgroundColor = '#100D0B';
+      }
 
       // Distinct speeds per depth plane on ALL screen sizes (reversible on scroll up)
       tl.fromTo(
@@ -135,6 +137,15 @@ export default function FooterParallax() {
         { xPercent: isDesktop ? 16 : 12, scale: 1.12, duration: 0.8, ease: 'none' },
         0
       );
+    };
+
+    // Separate media-query scopes so resizing between desktop and mobile cleanly removes the pin spacer
+    mm.add('(min-width: 1024px) and (prefers-reduced-motion: no-preference)', () => {
+      buildParallax(true);
+    });
+
+    mm.add('(max-width: 1023px) and (prefers-reduced-motion: no-preference)', () => {
+      buildParallax(false);
     });
 
     const refreshTimer = setTimeout(() => ScrollTrigger.refresh(), 200);
@@ -191,7 +202,7 @@ export default function FooterParallax() {
         <div
           ref={logoRef}
           aria-hidden="true"
-          className="absolute inset-x-0 top-[8%] sm:top-[12%] lg:top-[14%] flex justify-center pointer-events-none select-none will-change-transform"
+          className="absolute inset-x-0 top-[20%] sm:top-[16%] lg:top-[14%] flex justify-center pointer-events-none select-none will-change-transform"
         >
           <div
             className="w-16 h-16 sm:w-28 sm:h-28 lg:w-52 lg:h-52 rounded-full border-2 border-[#CB8905]/90 bg-[#100D0B]/20 backdrop-blur-[2px] p-2.5 sm:p-4 lg:p-6 flex items-center justify-center"

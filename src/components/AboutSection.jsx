@@ -78,41 +78,57 @@ export default function AboutSection() {
   return (
     <section
       id="about"
-      className="bg-warm-ivory text-architectural-black py-10 lg:py-16"
+      className="bg-warm-ivory text-architectural-black pt-10 lg:pt-14 pb-0 overflow-hidden"
     >
       <div className="max-w-[1600px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-          <div className="lg:col-span-6">
-            <h2 className="font-headline text-[1.75rem] leading-tight lg:text-headline-md text-architectural-black text-balance mb-3 lg:mb-4">
-              Building More Than Structures.
-            </h2>
-            <p className="font-body text-body-sm lg:text-body-md text-graphite-grey text-pretty max-w-xl">
-              Skylark Structures Constructions unites structural engineering, curated architectural
-              materials, and bespoke interior execution under one accountable roof—delivering spaces
-              built to endure.
-            </p>
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end">
+          {/* Left Side: Heading, Description & Animated Counter Stats */}
+          <div className="lg:col-span-6 flex flex-col gap-6 lg:gap-8 lg:pb-14">
+            <div>
+              <h2 className="font-headline text-[1.75rem] leading-tight lg:text-headline-md text-architectural-black text-balance mb-3 lg:mb-4">
+                Building More Than Structures.
+              </h2>
+              <p className="font-body text-body-sm lg:text-body-md text-graphite-grey text-pretty max-w-xl">
+                Skylark Structures Constructions unites structural engineering, curated architectural
+                materials, and bespoke interior execution under one accountable roof—delivering spaces
+                built to endure.
+              </p>
+            </div>
+
+            <div
+              ref={statsRef}
+              className="grid grid-cols-2 gap-x-6 gap-y-4 border-t border-natural-concrete pt-5"
+            >
+              {STATS.map((stat) => {
+                const { target, suffix } = parseStat(stat.value);
+                return (
+                  <div key={stat.label} className="border-b border-natural-concrete pb-3">
+                    <span
+                      className="stat-counter font-display text-[1.75rem] leading-tight sm:text-headline-md lg:text-[2.5rem] lg:leading-[1.1] text-architectural-black tabular-nums"
+                      data-target={target ?? ''}
+                      data-suffix={suffix}
+                    >
+                      {stat.value}
+                    </span>
+                    <p className="font-label text-[10px] leading-snug tracking-wider sm:text-label-sm uppercase text-graphite-grey mt-gutter-xs">
+                      {stat.label}
+                    </p>
+                  </div>
+                );
+              })}
+            </div>
           </div>
-          <div
-            ref={statsRef}
-            className="lg:col-span-6 grid grid-cols-2 gap-x-6 gap-y-4 border-t lg:border-t-0 lg:border-l border-natural-concrete pt-6 lg:pt-0 lg:pl-10"
-          >
-            {STATS.map((stat) => {
-              const { target, suffix } = parseStat(stat.value);
-              return (
-                <div key={stat.label} className="border-b border-natural-concrete pb-3">
-                  <span
-                    className="stat-counter font-display text-[1.75rem] leading-tight sm:text-headline-md lg:text-[2.75rem] lg:leading-[1.1] text-architectural-black tabular-nums"
-                    data-target={target ?? ''}
-                    data-suffix={suffix}
-                  >
-                    {stat.value}
-                  </span>
-                  <p className="font-label text-[10px] leading-snug tracking-wider sm:text-label-sm uppercase text-graphite-grey mt-gutter-xs">
-                    {stat.label}
-                  </p>
-                </div>
-              );
-            })}
+
+          {/* Right Side: Transparent Luxury Villa Model Presentation */}
+          <div className="lg:col-span-6 flex justify-center lg:justify-end items-end">
+            <img
+              src="./images/Luxury%20Villa%20Model%20Presentation.png"
+              alt="Architect presenting a luxury villa scale model to clients"
+              loading="lazy"
+              decoding="async"
+              draggable={false}
+              className="w-full max-w-[540px] lg:max-w-[680px] h-auto object-contain select-none drop-shadow-[0_18px_36px_rgba(23,25,27,0.12)]"
+            />
           </div>
         </div>
       </div>

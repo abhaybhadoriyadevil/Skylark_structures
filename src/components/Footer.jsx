@@ -1,26 +1,8 @@
-import { FOOTER_LOGO_IMG } from '../data/skylarkData.js';
-import InteractiveStretchText from './InteractiveStretchText.jsx';
-
 export default function Footer() {
   return (
     <footer className="bg-pure-white text-architectural-black border-t border-natural-concrete relative overflow-hidden flex flex-col justify-between">
-      <div className="max-w-[1600px] w-full mx-auto px-4 sm:px-page-margin-mobile lg:px-page-margin-desktop pt-10 pb-8 sm:pt-12 lg:pt-16 lg:pb-10 flex-1 flex flex-col justify-between gap-6 sm:gap-8 lg:gap-10 relative z-10">
-        {/* Top: Interactive Kinetic Variable-Font Company Name */}
-        <div className="pb-6 sm:pb-8 lg:pb-10 border-b border-architectural-black/20 overflow-hidden">
-          <InteractiveStretchText
-            lines={['SKYLARK', 'STRUCTURES']}
-            minWeight={150}
-            maxWeight={900}
-            minWidth={95}
-            maxWidth={135}
-            radius={350}
-            smoothing={0.15}
-            italic={true}
-            className="text-architectural-black text-[clamp(2.05rem,10.5vw,10.5rem)]"
-          />
-        </div>
-
-        {/* Below Company Name: Logo & Link Columns */}
+      <div className="max-w-[1600px] w-full mx-auto px-4 sm:px-page-margin-mobile lg:px-page-margin-desktop pt-10 pb-8 sm:pt-12 lg:pt-14 lg:pb-10 flex-1 flex flex-col justify-between gap-6 sm:gap-8 lg:gap-10 relative z-10">
+        {/* Logo & Link Columns */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-6 sm:gap-gutter-xl pb-4 lg:pb-6">
           <div className="lg:col-span-4 flex flex-col gap-3 sm:gap-gutter-md">
             <a href="#skylark-construction-experience" className="flex items-center gap-2.5 sm:gap-gutter-sm self-start">
