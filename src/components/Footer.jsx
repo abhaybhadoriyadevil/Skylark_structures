@@ -1,3 +1,7 @@
+import { CONTACT_INFO } from '../data/skylarkData.js';
+import InstagramIcon from './InstagramIcon.jsx';
+import ThreadsIcon from './ThreadsIcon.jsx';
+
 export default function Footer() {
   return (
     <footer className="bg-pure-white text-architectural-black border-t border-natural-concrete relative overflow-hidden flex flex-col justify-between">
@@ -24,6 +28,28 @@ export default function Footer() {
               From Foundation to Finish. Integrated architectural construction, building materials,
               and interior solutions.
             </p>
+            <div className="flex items-center gap-3 pt-1">
+              <a
+                href={CONTACT_INFO.instagramHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow Skylark Structures on Instagram"
+                title={`Instagram (${CONTACT_INFO.instagramHandle})`}
+                className="group inline-flex items-center justify-center rounded-[11px] sm:rounded-[12px] shadow-[0_8px_20px_rgba(214,36,159,0.28)] transition-all duration-300 hover:-translate-y-0.5 hover:scale-105 hover:shadow-[0_12px_26px_rgba(214,36,159,0.4)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-yellow"
+              >
+                <InstagramIcon badge={true} className="w-10 h-10 sm:w-11 sm:h-11 shrink-0" />
+              </a>
+              <a
+                href={CONTACT_INFO.threadsHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow Skylark Structures on Threads"
+                title={`Threads (${CONTACT_INFO.threadsHandle})`}
+                className="group inline-flex items-center justify-center rounded-[11px] sm:rounded-[12px] shadow-[0_8px_20px_rgba(17,18,20,0.28)] transition-all duration-300 hover:-translate-y-0.5 hover:scale-105 hover:shadow-[0_12px_26px_rgba(17,18,20,0.42)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-yellow"
+              >
+                <ThreadsIcon badge={true} className="w-10 h-10 sm:w-11 sm:h-11 shrink-0" />
+              </a>
+            </div>
           </div>
           <div className="lg:col-span-2 flex flex-col gap-1.5 sm:gap-gutter-sm">
             <span className="font-label text-[10px] sm:text-label-sm uppercase font-semibold tracking-widest text-architectural-black mb-0.5 sm:mb-1">
@@ -81,8 +107,20 @@ export default function Footer() {
             <span className="font-label text-[10px] sm:text-label-sm uppercase font-semibold tracking-widest text-architectural-black mb-0.5 sm:mb-1">
               Contact
             </span>
-            <span className="font-body text-[13px] sm:text-body-md text-architectural-black/80 break-all sm:break-normal">
-              enquiries@skylarkstructures.com
+            <a
+              href={CONTACT_INFO.phoneHref}
+              className="font-body text-[13px] sm:text-body-md text-architectural-black/80 hover:text-architectural-black transition-colors w-fit"
+            >
+              {CONTACT_INFO.phoneDisplay}
+            </a>
+            <a
+              href={CONTACT_INFO.emailHref}
+              className="font-body text-[13px] sm:text-body-md text-architectural-black/80 hover:text-architectural-black transition-colors w-fit break-all sm:break-normal"
+            >
+              {CONTACT_INFO.email}
+            </a>
+            <span className="font-body text-[13px] sm:text-body-md text-architectural-black/80">
+              {CONTACT_INFO.address}
             </span>
             <a
               href="#skylark-construction-experience"

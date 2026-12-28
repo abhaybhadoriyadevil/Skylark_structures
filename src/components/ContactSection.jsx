@@ -1,5 +1,8 @@
 import { useState } from 'react';
 import WhatsAppIcon from './WhatsAppIcon.jsx';
+import InstagramIcon from './InstagramIcon.jsx';
+import ThreadsIcon from './ThreadsIcon.jsx';
+import { CONTACT_INFO } from '../data/skylarkData.js';
 
 const FIELD_CLASS =
   'w-full min-w-0 bg-architectural-black border border-dark-outline px-3 py-2.5 sm:px-gutter-md rounded-md text-[13px] sm:text-body-sm text-pure-white placeholder:text-dark-on-surface-variant focus:border-brand-yellow focus:outline-none';
@@ -31,9 +34,49 @@ export default function ContactSection() {
               are routed directly to the Skylark Structures engineering and procurement desk.
             </p>
           </div>
-          <div className="border-t border-dark-outline pt-3 sm:pt-4 flex flex-col gap-1 font-body text-[12px] sm:text-body-sm text-dark-on-surface-variant">
-            <p>Email: enquiries@skylarkstructures.com (Configurable)</p>
-            <p>WhatsApp Business &amp; CRM Integration Ready</p>
+          <div className="border-t border-dark-outline pt-3 sm:pt-4 flex flex-col gap-2 font-body text-[12px] sm:text-body-sm text-dark-on-surface-variant">
+            <a
+              href={CONTACT_INFO.phoneHref}
+              className="inline-flex items-center gap-2 hover:text-brand-yellow transition-colors w-fit"
+            >
+              <span className="material-symbols-outlined text-body-sm text-brand-yellow" aria-hidden="true">
+                call
+              </span>
+              <span>{CONTACT_INFO.phoneDisplay}</span>
+            </a>
+            <a
+              href={CONTACT_INFO.emailHref}
+              className="inline-flex items-center gap-2 hover:text-brand-yellow transition-colors w-fit break-all sm:break-normal"
+            >
+              <span className="material-symbols-outlined text-body-sm text-brand-yellow" aria-hidden="true">
+                mail
+              </span>
+              <span>{CONTACT_INFO.email}</span>
+            </a>
+            <p className="inline-flex items-start gap-2">
+              <span className="material-symbols-outlined text-body-sm text-brand-yellow shrink-0 mt-0.5" aria-hidden="true">
+                location_on
+              </span>
+              <span>{CONTACT_INFO.address}</span>
+            </p>
+            <a
+              href={CONTACT_INFO.instagramHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 hover:text-brand-yellow transition-colors w-fit"
+            >
+              <InstagramIcon badge={true} className="w-5 h-5 shrink-0" />
+              <span>{CONTACT_INFO.instagramHandle}</span>
+            </a>
+            <a
+              href={CONTACT_INFO.threadsHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 hover:text-brand-yellow transition-colors w-fit"
+            >
+              <ThreadsIcon badge={true} className="w-5 h-5 shrink-0" />
+              <span>{CONTACT_INFO.threadsHandle}</span>
+            </a>
           </div>
         </div>
 
@@ -125,7 +168,9 @@ export default function ContactSection() {
                 </span>
               </button>
               <a
-                href="#contact"
+                href={CONTACT_INFO.whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-pure-white/40 text-pure-white px-6 py-2.5 rounded-full font-label text-[11px] sm:text-label-sm uppercase tracking-widest whitespace-nowrap hover:border-brand-yellow hover:text-brand-yellow transition-colors"
               >
                 <WhatsAppIcon badge={true} className="w-[18px] h-[18px] shrink-0" />

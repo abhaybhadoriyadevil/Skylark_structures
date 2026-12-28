@@ -14,6 +14,7 @@ import ContactSection from './components/ContactSection.jsx';
 import FooterParallax from './components/FooterParallax.jsx';
 import Footer from './components/Footer.jsx';
 import WhatsAppIcon from './components/WhatsAppIcon.jsx';
+import { CONTACT_INFO } from './data/skylarkData.js';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -52,7 +53,9 @@ export default function App() {
 
       {/* Floating WhatsApp Official App Icon */}
       <a
-        href="#contact"
+        href={CONTACT_INFO.whatsappHref}
+        target="_blank"
+        rel="noopener noreferrer"
         aria-label="Enquire on WhatsApp"
         className="fixed bottom-5 right-5 z-30 rounded-full shadow-[0_8px_24px_rgba(32,176,56,0.42)] flex items-center justify-center transition-transform duration-200 hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-yellow"
       >

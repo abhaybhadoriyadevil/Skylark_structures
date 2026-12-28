@@ -1,5 +1,18 @@
 export const LOGO_SRC = './images/skylark-logo.png';
 
+export const CONTACT_INFO = {
+  address: 'JP Nagar 9th Phase, Bangalore 560062',
+  email: 'Allaboutshazim@gmail.com',
+  emailHref: 'mailto:Allaboutshazim@gmail.com',
+  phoneDisplay: '+91 98446 45567',
+  phoneHref: 'tel:+919844645567',
+  whatsappHref: 'https://wa.me/919844645567',
+  instagramHandle: '@skylark_structures',
+  instagramHref: 'https://www.instagram.com/skylark_structures?igsh=MWNsbWZ5ZWtoeHliNg%3D%3D',
+  threadsHandle: '@skylark_structures',
+  threadsHref: 'https://www.threads.com/@skylark_structures?xmt=AQG0hbMNBya_c5O5hyUbGodoXowK9EofbO_X2VLTWq6MVoo',
+};
+
 export const MEGA_MENU_CATEGORIES = [
   { icon: 'foundation', label: 'Construction Materials', num: '01' },
   { icon: 'format_paint', label: 'Paints & Waterproofing', num: '02' },
