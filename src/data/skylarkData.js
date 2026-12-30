@@ -2,11 +2,13 @@ export const LOGO_SRC = './images/skylark-logo.png';
 
 export const CONTACT_INFO = {
   address: 'JP Nagar 9th Phase, Bangalore 560062',
-  email: 'Allaboutshazim@gmail.com',
-  emailHref: 'mailto:Allaboutshazim@gmail.com',
-  phoneDisplay: '+91 98446 45567',
-  phoneHref: 'tel:+919844645567',
-  whatsappHref: 'https://wa.me/919844645567',
+  email: 'skylarkstructures@gmail.com',
+  emailHref: 'mailto:skylarkstructures@gmail.com',
+  phoneDisplay: '+91 91870 68778',
+  phoneHref: 'tel:+919187068778',
+  altPhoneDisplay: '+91 95356 15068',
+  altPhoneHref: 'tel:+919535615068',
+  whatsappHref: 'https://wa.me/919187068778',
   instagramHandle: '@skylark_structures',
   instagramHref: 'https://www.instagram.com/skylark_structures?igsh=MWNsbWZ5ZWtoeHliNg%3D%3D',
   threadsHandle: '@skylark_structures',

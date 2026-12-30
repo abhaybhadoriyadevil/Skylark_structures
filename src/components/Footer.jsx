@@ -126,6 +126,12 @@ export default function Footer() {
               {CONTACT_INFO.phoneDisplay}
             </a>
             <a
+              href={CONTACT_INFO.altPhoneHref}
+              className="font-body text-[13px] sm:text-body-md text-architectural-black/80 hover:text-architectural-black transition-colors w-fit"
+            >
+              {CONTACT_INFO.altPhoneDisplay}
+            </a>
+            <a
               href={CONTACT_INFO.emailHref}
               className="font-body text-[13px] sm:text-body-md text-architectural-black/80 hover:text-architectural-black transition-colors w-fit break-all sm:break-normal"
             >

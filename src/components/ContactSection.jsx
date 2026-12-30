@@ -45,6 +45,15 @@ export default function ContactSection() {
               <span>{CONTACT_INFO.phoneDisplay}</span>
             </a>
             <a
+              href={CONTACT_INFO.altPhoneHref}
+              className="inline-flex items-center gap-2 hover:text-brand-yellow transition-colors w-fit"
+            >
+              <span className="material-symbols-outlined text-body-sm text-brand-yellow" aria-hidden="true">
+                call
+              </span>
+              <span>{CONTACT_INFO.altPhoneDisplay}</span>
+            </a>
+            <a
               href={CONTACT_INFO.emailHref}
               className="inline-flex items-center gap-2 hover:text-brand-yellow transition-colors w-fit break-all sm:break-normal"
             >
