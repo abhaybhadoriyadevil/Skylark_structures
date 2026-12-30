@@ -1,0 +1,2235 @@
+{
+  "meta": {
+    "title": "Skylark Construction Packages, Bangalore",
+    "subtitle": "Eight turnkey packages from ₹1,899/sqft onwards, compared item by item.",
+    "sourceDocument": "Skylark Package Comparison Chart — 1899 onwards (12 pages)",
+    "city": "Bangalore",
+    "currency": "INR",
+    "gstin": "29MGMPS9418N2ZX",
+    "legalEntity": "Skylark Ventures",
+    "brandName": "Skylark Structures Constructions",
+    "website": "https://skylarkstructures.com",
+    "pricingDisclaimer": "Package costs vary for built-up areas below 3,500 sqft. Terms and conditions apply.",
+    "genericDisclaimer": "The material specifications above are generic and may vary with the approved floor plan, project requirements and site conditions. Modifications, upgrades or exclusions are determined accordingly.",
+    "contact": {
+      "address": "294/A, Shajar E Azeem 3rd Block, J.P. Nagar 9th Phase, Bengaluru-62",
+      "phone": "+91 91870 68778",
+      "phoneHref": "tel:+919187068778",
+      "whatsappNumber": "919187068778",
+      "altPhone": "+91 95356 15068",
+      "altPhoneHref": "tel:+919535615068",
+      "email": "skylarkstructures@gmail.com",
+      "emailHref": "mailto:skylarkstructures@gmail.com"
+    },
+    "brochurePath": null
+  },
+  "categories": [
+    {
+      "id": "construction-only",
+      "label": "Construction Only",
+      "pdfHeading": "Construction packages",
+      "description": "Turnkey structural and finishing packages designed for residential homes."
+    },
+    {
+      "id": "construction-with-interiors",
+      "label": "Construction with Interiors",
+      "pdfHeading": "Construction packages with interiors",
+      "description": "Complete turnkey construction paired with modular kitchen, wardrobes and interior woodwork."
+    }
+  ],
+  "packages": [
+    {
+      "id": "daybreak",
+      "name": "Daybreak",
+      "categoryId": "construction-only",
+      "ratePerSqft": 1899,
+      "shortDescription": "A smart, solid start",
+      "image": "./images/packages/daybreak.png",
+      "imageAlt": "Modern two-storey residential home exterior in warm daylight — representative imagery",
+      "highlights": [
+        "9'6\" floor-to-floor height & M20 concrete",
+        "6,000 L solid block underground sump",
+        "Vitrified tiles up to ₹50/sqft (living)",
+        "Aluminium 2-track windows with MS safety grills",
+        "Readymade main door up to ₹15,000"
+      ],
+      "benefits": [
+        "2D floor plan, 3D elevation (2 options) & working drawings",
+        "M20 grade concrete, standard solid blocks & chicken-mesh plastering",
+        "Fe 550 TMT steel (base ₹55,000/MT) & cement (base ₹350/bag)",
+        "10-year structural warranty when structural design is by Skylark Structures"
+      ],
+      "allowances": {
+        "sumpLitres": 6000,
+        "toiletAreaPer1200Sqft": 48,
+        "overheadTankLitres": 0,
+        "attachedBathCpLimit": 11000,
+        "commonBathCpLimit": 6000,
+        "floorToFloor": "9'6\"",
+        "waterproofingIncluded": false,
+        "homeAutomationIncluded": false,
+        "evPointType": "bike",
+        "glassCubicleMinSqft": null,
+        "bathtubMinSqft": null,
+        "bathtubBudget": null,
+        "interiorsIncluded": false
+      }
+    },
+    {
+      "id": "horizon",
+      "name": "Horizon",
+      "categoryId": "construction-only",
+      "ratePerSqft": 2079,
+      "shortDescription": "Better finishes, waterproofing included",
+      "image": "./images/packages/horizon.png",
+      "imageAlt": "Contemporary two-storey home exterior at golden hour — representative imagery",
+      "highlights": [
+        "10' floor-to-floor height & 8,000 L sump",
+        "Dr. Fixit / Fosroc waterproofing included",
+        "Vitrified tiles up to ₹80/sqft & granite stairs ₹80/sqft",
+        "1,000 L overhead tank (basic ₹7/L)",
+        "Readymade main door up to ₹25,000"
+      ],
+      "benefits": [
+        "Dr. Fixit / Fosroc waterproofing for external walls, terrace & toilets",
+        "1,000 L Ashirvad or equivalent PVC overhead tank included",
+        "Granite staircase finish up to ₹80/sqft & SS/Carysil kitchen sink up to ₹4,500",
+        "Compound wall up to 5 ft above DPC (where setback ≥ 2 ft)"
+      ],
+      "allowances": {
+        "sumpLitres": 8000,
+        "toiletAreaPer1200Sqft": 48,
+        "overheadTankLitres": 1000,
+        "attachedBathCpLimit": 18000,
+        "commonBathCpLimit": 8000,
+        "floorToFloor": "10'",
+        "waterproofingIncluded": true,
+        "homeAutomationIncluded": false,
+        "evPointType": "bike",
+        "glassCubicleMinSqft": null,
+        "bathtubMinSqft": null,
+        "bathtubBudget": null,
+        "interiorsIncluded": false
+      }
+    },
+    {
+      "id": "skyline",
+      "name": "Skyline",
+      "categoryId": "construction-only",
+      "ratePerSqft": 2199,
+      "shortDescription": "UPVC windows and a teak main door",
+      "image": "./images/packages/skyline.png",
+      "imageAlt": "Modern G+2 residential house with teak main door and UPVC windows — representative imagery",
+      "highlights": [
+        "10'6\" floor-to-floor height & 9,000 L sump",
+        "Teak wood main door up to ₹40,000 & pooja door ₹30,000",
+        "UPVC 2.5-track windows (₹500/sqft, 8% opening)",
+        "Soil test report & water line layout included",
+        "Concrete lofts & ledge wall included"
+      ],
+      "benefits": [
+        "Soil test report issued as part of the package plus plumbing layout",
+        "Teak wood main and pooja doors with hand-polished pooja finish",
+        "Internal isometric views of all floors & concrete lofts included",
+        "Tractor Shine interior paint, Apex exterior paint & 1 earthing pit"
+      ],
+      "allowances": {
+        "sumpLitres": 9000,
+        "toiletAreaPer1200Sqft": 56,
+        "overheadTankLitres": 1000,
+        "attachedBathCpLimit": 25000,
+        "commonBathCpLimit": 8000,
+        "floorToFloor": "10'6\"",
+        "waterproofingIncluded": true,
+        "homeAutomationIncluded": false,
+        "evPointType": "bike",
+        "glassCubicleMinSqft": null,
+        "bathtubMinSqft": null,
+        "bathtubBudget": null,
+        "interiorsIncluded": false
+      }
+    },
+    {
+      "id": "zenith",
+      "name": "Zenith",
+      "categoryId": "construction-only",
+      "ratePerSqft": 2349,
+      "shortDescription": "Granite living, epoxy-grouted baths",
+      "image": "./images/packages/zenith.png",
+      "imageAlt": "Luxury residential villa with Shera-board gate and EV parking — representative imagery",
+      "highlights": [
+        "Granite living floor up to ₹135/sqft (tiles up to 6×4)",
+        "Full-height toilet dado & epoxy-grouted bath floors",
+        "10,000 L sump & rainwater percolation pit",
+        "Electric car charging point & external electrification",
+        "Teak main door up to ₹50,000 & PU pooja door"
+      ],
+      "benefits": [
+        "Premium 2D floor plan with granite living & kitchen counter up to ₹200/sqft",
+        "ABB / Schneider / Legrand DB & MCB plus Legrand / Anchor switches",
+        "Rainwater harvesting percolation pit & FRP sump/IC covers included",
+        "Designer gate with Shera boards (₹410/sqft) & SS/MS railings (₹650/rft)"
+      ],
+      "allowances": {
+        "sumpLitres": 10000,
+        "toiletAreaPer1200Sqft": 56,
+        "overheadTankLitres": 1000,
+        "attachedBathCpLimit": 28000,
+        "commonBathCpLimit": 10000,
+        "floorToFloor": "10'6\"",
+        "waterproofingIncluded": true,
+        "homeAutomationIncluded": false,
+        "evPointType": "car",
+        "glassCubicleMinSqft": null,
+        "bathtubMinSqft": null,
+        "bathtubBudget": null,
+        "interiorsIncluded": false
+      }
+    },
+    {
+      "id": "skyline-living",
+      "name": "Skyline Living",
+      "categoryId": "construction-with-interiors",
+      "ratePerSqft": 2579,
+      "shortDescription": "Skyline, with modular interiors",
+      "image": "./images/packages/skyline-living.png",
+      "imageAlt": "Modern open-plan living room and laminate modular kitchen — representative imagery",
+      "highlights": [
+        "Modular kitchen up to 100 sqft (BWP ply, laminate)",
+        "Wardrobe up to 100 sqft incl. loft (neem ply)",
+        "TV unit 35 sqft, pooja 10 sqft, shoe rack 15 sqft",
+        "False ceiling up to 100 sqft incl. ceiling points",
+        "Accessories worth ₹15,000 & wallpaper 100 sqft"
+      ],
+      "benefits": [
+        "Includes 2D furniture layout and 3D interior designs with all 4 views",
+        "Fireproof copper wires (Anchor / Polycab regular / Finolex Silver)",
+        "Skyline core construction specs: 10'6\" height, 9,000 L sump & UPVC windows",
+        "Teak wood main door up to ₹40,000 & pooja door up to ₹30,000"
+      ],
+      "allowances": {
+        "sumpLitres": 9000,
+        "toiletAreaPer1200Sqft": 56,
+        "overheadTankLitres": 1000,
+        "attachedBathCpLimit": 25000,
+        "commonBathCpLimit": 8000,
+        "floorToFloor": "10'6\"",
+        "waterproofingIncluded": true,
+        "homeAutomationIncluded": false,
+        "evPointType": "bike",
+        "glassCubicleMinSqft": null,
+        "bathtubMinSqft": null,
+        "bathtubBudget": null,
+        "interiorsIncluded": true
+      }
+    },
+    {
+      "id": "zenith-living",
+      "name": "Zenith Living",
+      "categoryId": "construction-with-interiors",
+      "ratePerSqft": 2759,
+      "shortDescription": "Zenith, with modular interiors",
+      "image": "./images/packages/zenith-living.png",
+      "imageAlt": "Contemporary living room with granite flooring, TV unit and modular kitchen — representative imagery",
+      "highlights": [
+        "Modular kitchen up to 110 sqft (laminate ₹1,850/sheet)",
+        "Wardrobe 100 sqft, TV unit 40 sqft & false ceiling 150 sqft",
+        "Granite living ₹135/sqft & epoxy-grouted baths",
+        "Rainwater pit, car EV point & external electrification",
+        "Accessories worth ₹20,000 & wallpaper 100 sqft"
+      ],
+      "benefits": [
+        "Includes 2D furniture layout, 3D interior designs (all 4 views) & false ceiling points",
+        "Fireproof copper wires with ABB / Schneider / Legrand DB & MCB",
+        "10,000 L sump, full-height bath dado & FRP sump/IC covers",
+        "Teak main door up to ₹50,000 & PU spray finish pooja door"
+      ],
+      "allowances": {
+        "sumpLitres": 10000,
+        "toiletAreaPer1200Sqft": 56,
+        "overheadTankLitres": 1000,
+        "attachedBathCpLimit": 28000,
+        "commonBathCpLimit": 10000,
+        "floorToFloor": "10'6\"",
+        "waterproofingIncluded": true,
+        "homeAutomationIncluded": false,
+        "evPointType": "car",
+        "glassCubicleMinSqft": null,
+        "bathtubMinSqft": null,
+        "bathtubBudget": null,
+        "interiorsIncluded": true
+      }
+    },
+    {
+      "id": "celestia",
+      "name": "Celestia",
+      "categoryId": "construction-with-interiors",
+      "ratePerSqft": 3109,
+      "shortDescription": "Italian marble or premium tile floors",
+      "image": "./images/packages/celestia.png",
+      "imageAlt": "Luxury open-plan living space with Italian marble floors and indoor courtyard — representative imagery",
+      "highlights": [
+        "Italian marble / vitrified tiles up to ₹200/sqft",
+        "11' floor-to-floor height & 11,000 L RCC sump",
+        "Acrylic kitchen 115 sqft (₹3,500/sheet) & green ply wardrobe",
+        "Glass cubicle (>3,500 sqft) & bathtub (>4,500 sqft)",
+        "JSW/Tata steel, 3D walkthrough & total station survey"
+      ],
+      "benefits": [
+        "Luxury 2D plan, total station survey, 3D walkthrough & hands-on isometric model",
+        "M20/M25 concrete, APCO solid blocks, double-washed M-sand & internal courtyards",
+        "Quartz kitchen counter ₹250/sqft, Royale interior paint & 2 earthing pits",
+        "Wooden-finish UPVC or teak windows up to ₹700/sqft (11% opening)"
+      ],
+      "allowances": {
+        "sumpLitres": 11000,
+        "toiletAreaPer1200Sqft": 65,
+        "overheadTankLitres": 1000,
+        "attachedBathCpLimit": 30000,
+        "commonBathCpLimit": 12000,
+        "floorToFloor": "11'",
+        "waterproofingIncluded": true,
+        "homeAutomationIncluded": false,
+        "evPointType": "car",
+        "glassCubicleMinSqft": 3500,
+        "bathtubMinSqft": 4500,
+        "bathtubBudget": 40000,
+        "interiorsIncluded": true
+      }
+    },
+    {
+      "id": "infinity",
+      "name": "Infinity",
+      "categoryId": "construction-with-interiors",
+      "ratePerSqft": 3279,
+      "shortDescription": "12 ft floors, automation-ready",
+      "image": "./images/packages/infinity.png",
+      "imageAlt": "Double-height luxury living room with floating staircase and smart home panel — representative imagery",
+      "highlights": [
+        "12' floor-to-floor height & folded/chain stairs",
+        "Home automation & digital switch provisions included",
+        "Italian marble / tiles up to ₹399/sqft & 12,000 L RCC sump",
+        "Acrylic kitchen 120 sqft & Aristo-finish wardrobe",
+        "Car + bike EV points & bathtub ₹50,000 (>4,500 sqft)"
+      ],
+      "benefits": [
+        "Highest specification tier with luxury 3D elevations & post-handover portfolio",
+        "16A AC points in all bedrooms, touch-screen switch provision & 2 earthing pits",
+        "Teak main door up to ₹90,000, pooja door ₹60,000 & terrace tiles up to ₹30",
+        "Apex Ultima Protek exterior paint & SS/MS railings up to ₹1,000/rft"
+      ],
+      "allowances": {
+        "sumpLitres": 12000,
+        "toiletAreaPer1200Sqft": 65,
+        "overheadTankLitres": 1000,
+        "attachedBathCpLimit": 35000,
+        "commonBathCpLimit": 15000,
+        "floorToFloor": "12'",
+        "waterproofingIncluded": true,
+        "homeAutomationIncluded": true,
+        "evPointType": "car_and_bike",
+        "glassCubicleMinSqft": 3500,
+        "bathtubMinSqft": 4500,
+        "bathtubBudget": 50000,
+        "interiorsIncluded": true
+      }
+    }
+  ],
+  "specificationCategories": [
+    {
+      "id": "designs-and-drawings",
+      "title": "Designs & drawings",
+      "note": null,
+      "items": [
+        {
+          "id": "dd-floor-plan",
+          "label": "Floor plan",
+          "values": {
+            "daybreak": { "status": "included", "text": "2D floor plan" },
+            "horizon": { "status": "included", "text": "2D floor plan" },
+            "skyline": { "status": "included", "text": "2D floor plan" },
+            "zenith": { "status": "included", "text": "Premium 2D floor plan" },
+            "skyline-living": { "status": "included", "text": "2D floor plan" },
+            "zenith-living": { "status": "included", "text": "2D floor plan" },
+            "celestia": { "status": "included", "text": "Luxury 2D floor plan" },
+            "infinity": { "status": "included", "text": "Luxury 2D floor plan" }
+          }
+        },
+        {
+          "id": "dd-elevation",
+          "label": "Elevation",
+          "values": {
+            "daybreak": { "status": "included", "text": "3D elevation designs, 2 options" },
+            "horizon": { "status": "included", "text": "3D elevation designs, 2 options" },
+            "skyline": { "status": "included", "text": "3D elevation designs, 2 options" },
+            "zenith": { "status": "included", "text": "3D elevation designs, 2 options" },
+            "skyline-living": { "status": "included", "text": "3D elevation designs, 2 options" },
+            "zenith-living": { "status": "included", "text": "3D elevation designs, 2 options" },
+            "celestia": { "status": "included", "text": "3D elevation designs, 2 options" },
+            "infinity": { "status": "included", "text": "Luxury 3D elevation designs, 2 options" }
+          }
+        },
+        {
+          "id": "dd-isometric-views",
+          "label": "Isometric views",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "included", "text": "Internal isometric views of all floors" },
+            "zenith": { "status": "included", "text": "Internal isometric views of all floors" },
+            "skyline-living": { "status": "included", "text": "Internal isometric views of all floors" },
+            "zenith-living": { "status": "included", "text": "Internal isometric views of all floors" },
+            "celestia": { "status": "included", "text": "Internal isometric views of all floors, plus detailed renders of each part of the home" },
+            "infinity": { "status": "included", "text": "Internal isometric views of all floors, plus detailed renders of each part of the home" }
+          }
+        },
+        {
+          "id": "dd-site-survey",
+          "label": "Site survey",
+          "values": {
+            "daybreak": { "status": "included", "text": "Visual site survey with manual measurements, with the client's approval" },
+            "horizon": { "status": "included", "text": "Visual site survey with manual measurements, with the client's approval" },
+            "skyline": { "status": "included", "text": "Visual site survey with manual measurements, with the client's approval" },
+            "zenith": { "status": "included", "text": "Visual site survey with manual measurements, with the client's approval" },
+            "skyline-living": { "status": "included", "text": "Visual site survey with manual measurements, with the client's approval" },
+            "zenith-living": { "status": "included", "text": "Visual site survey with manual measurements, with the client's approval" },
+            "celestia": { "status": "included", "text": "Visual site survey with manual measurements, with the client's approval" },
+            "infinity": { "status": "included", "text": "Visual site survey with manual measurements, with the client's approval" }
+          }
+        },
+        {
+          "id": "dd-total-station",
+          "label": "Total station survey",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "not_included", "text": "Not included" },
+            "zenith": { "status": "not_included", "text": "Not included" },
+            "skyline-living": { "status": "not_included", "text": "Not included" },
+            "zenith-living": { "status": "not_included", "text": "Not included" },
+            "celestia": { "status": "included", "text": "Instrument survey by a surveyor, with drawings based on it" },
+            "infinity": { "status": "included", "text": "Instrument survey by a surveyor, with drawings based on it" }
+          }
+        },
+        {
+          "id": "dd-3d-visual",
+          "label": "3D visual",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "not_included", "text": "Not included" },
+            "zenith": { "status": "not_included", "text": "Not included" },
+            "skyline-living": { "status": "not_included", "text": "Not included" },
+            "zenith-living": { "status": "not_included", "text": "Not included" },
+            "celestia": { "status": "included", "text": "3D walkthrough, internal and external, plus a hands-on isometric 3D model with separate floors" },
+            "infinity": { "status": "included", "text": "3D walkthrough, internal and external, plus a hands-on isometric 3D model with separate floors" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "architectural-designs",
+      "title": "Architectural designs",
+      "note": null,
+      "items": [
+        {
+          "id": "ad-working-drawings",
+          "label": "Working drawings",
+          "values": {
+            "daybreak": { "status": "included", "text": "Issued for all construction works" },
+            "horizon": { "status": "included", "text": "Issued for all construction works" },
+            "skyline": { "status": "included", "text": "Issued for all construction works" },
+            "zenith": { "status": "included", "text": "Issued for all construction works" },
+            "skyline-living": { "status": "included", "text": "Issued for all construction works" },
+            "zenith-living": { "status": "included", "text": "Issued for all construction works" },
+            "celestia": { "status": "included", "text": "Issued for all construction works" },
+            "infinity": { "status": "included", "text": "Issued for all construction works" }
+          }
+        },
+        {
+          "id": "ad-schedule-openings",
+          "label": "Schedule of openings",
+          "values": {
+            "daybreak": { "status": "included", "text": "Issued" },
+            "horizon": { "status": "included", "text": "Issued" },
+            "skyline": { "status": "included", "text": "Issued" },
+            "zenith": { "status": "included", "text": "Issued" },
+            "skyline-living": { "status": "included", "text": "Issued" },
+            "zenith-living": { "status": "included", "text": "Issued" },
+            "celestia": { "status": "included", "text": "Issued" },
+            "infinity": { "status": "included", "text": "Issued" }
+          }
+        },
+        {
+          "id": "ad-elevation",
+          "label": "Elevation",
+          "values": {
+            "daybreak": { "status": "included", "text": "Issued" },
+            "horizon": { "status": "included", "text": "Issued" },
+            "skyline": { "status": "included", "text": "Issued" },
+            "zenith": { "status": "included", "text": "Issued" },
+            "skyline-living": { "status": "included", "text": "Issued" },
+            "zenith-living": { "status": "included", "text": "Issued" },
+            "celestia": { "status": "included", "text": "2D and 3D section elevations issued, plus a detailed portfolio of the home after handover" },
+            "infinity": { "status": "included", "text": "2D and 3D section elevations issued, plus a detailed portfolio of the home after handover" }
+          }
+        },
+        {
+          "id": "ad-gfc",
+          "label": "GFC drawings",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "All good-for-construction drawings, in PDF format only" },
+            "horizon": { "status": "included_limit", "text": "All good-for-construction drawings, in PDF format only" },
+            "skyline": { "status": "included_limit", "text": "All good-for-construction drawings, in PDF format only" },
+            "zenith": { "status": "included_limit", "text": "All good-for-construction drawings, in PDF format only" },
+            "skyline-living": { "status": "included_limit", "text": "All good-for-construction drawings, in PDF format only" },
+            "zenith-living": { "status": "included_limit", "text": "All good-for-construction drawings, in PDF format only" },
+            "celestia": { "status": "included_limit", "text": "All good-for-construction drawings, in PDF format only" },
+            "infinity": { "status": "included_limit", "text": "All good-for-construction drawings, in PDF format only" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "structural-designs",
+      "title": "Structural designs",
+      "note": null,
+      "items": [
+        {
+          "id": "sd-soil-test",
+          "label": "Soil test",
+          "values": {
+            "daybreak": { "status": "conditional", "text": "Design to IS codes, based on the soil test report. Report cost is extra", "tooltip": "Structural design is included; soil test report cost is charged extra." },
+            "horizon": { "status": "conditional", "text": "Design to IS codes, based on the soil test report. Report cost is extra", "tooltip": "Structural design is included; soil test report cost is charged extra." },
+            "skyline": { "status": "included", "text": "Design to IS codes, based on the soil test report. Report is issued as part of the package" },
+            "zenith": { "status": "included", "text": "Design to IS codes, based on the soil test report. Report is issued as part of the package" },
+            "skyline-living": { "status": "included", "text": "Design to IS codes, based on the soil test report. Report is issued as part of the package" },
+            "zenith-living": { "status": "included", "text": "Design to IS codes, based on the soil test report. Report is issued as part of the package" },
+            "celestia": { "status": "included", "text": "Design to IS codes, based on the soil test report. Report is issued as part of the package" },
+            "infinity": { "status": "included", "text": "Design to IS codes, based on the soil test report. Report is issued as part of the package" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "mep-designs",
+      "title": "MEP designs",
+      "note": null,
+      "items": [
+        {
+          "id": "mep-electrical",
+          "label": "Electrical",
+          "values": {
+            "daybreak": { "status": "included", "text": "Electrical layout issued, based on the package standards" },
+            "horizon": { "status": "included", "text": "Electrical layout issued, based on the package standards" },
+            "skyline": { "status": "included", "text": "Electrical layout issued, based on the package standards" },
+            "zenith": { "status": "included", "text": "Electrical layout issued, based on the package standards" },
+            "skyline-living": { "status": "included", "text": "Electrical layout issued, based on the package standards" },
+            "zenith-living": { "status": "included", "text": "Electrical layout issued, based on the package standards" },
+            "celestia": { "status": "included", "text": "Electrical layout issued, based on the package standards" },
+            "infinity": { "status": "included", "text": "Electrical layout issued, based on the package standards" }
+          }
+        },
+        {
+          "id": "mep-plumbing",
+          "label": "Plumbing",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "included", "text": "Water line layout issued" },
+            "zenith": { "status": "included", "text": "Water line layout issued" },
+            "skyline-living": { "status": "included", "text": "Water line layout issued" },
+            "zenith-living": { "status": "included", "text": "Water line layout issued" },
+            "celestia": { "status": "included", "text": "Water line layout issued" },
+            "infinity": { "status": "included", "text": "Water line layout issued" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "interior-designs",
+      "title": "Interior designs",
+      "note": "Specifications in this section are for woodwork only.",
+      "items": [
+        {
+          "id": "id-2d-3d",
+          "label": "2D & 3D designs",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "not_included", "text": "Not included" },
+            "zenith": { "status": "not_included", "text": "Not included" },
+            "skyline-living": { "status": "included", "text": "2D furniture layout and 3D designs with all 4 views" },
+            "zenith-living": { "status": "included", "text": "2D furniture layout and 3D designs with all 4 views" },
+            "celestia": { "status": "included", "text": "2D furniture layout and 3D designs with all 4 views" },
+            "infinity": { "status": "included", "text": "2D furniture layout and 3D designs with all 4 views" }
+          }
+        },
+        {
+          "id": "id-modular-kitchen",
+          "label": "Modular kitchen",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "not_included", "text": "Not included" },
+            "zenith": { "status": "not_included", "text": "Not included" },
+            "skyline-living": { "status": "included_limit", "text": "Up to 100 sqft. Laminate on boiling-water (BWP) plywood; laminate up to ₹1,650/sheet" },
+            "zenith-living": { "status": "included_limit", "text": "Up to 110 sqft. Laminate on BWP plywood; laminate up to ₹1,850/sheet" },
+            "celestia": { "status": "included_limit", "text": "Up to 115 sqft. Acrylic on BWP plywood; acrylic up to ₹3,500/sheet" },
+            "infinity": { "status": "included_limit", "text": "Up to 120 sqft. Acrylic on BWP plywood; acrylic up to ₹4,000/sheet" }
+          }
+        },
+        {
+          "id": "id-interior-elements",
+          "label": "Interior elements",
+          "sublabel": "All moisture-resistant ply",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "not_included", "text": "Not included" },
+            "zenith": { "status": "not_included", "text": "Not included" },
+            "skyline-living": { "status": "included_limit", "text": "Laminate on neem ply; laminate up to ₹1,400/sheet" },
+            "zenith-living": { "status": "included_limit", "text": "Laminate on neem ply; laminate up to ₹1,500/sheet" },
+            "celestia": { "status": "included_limit", "text": "Laminate on green ply; laminate up to ₹1,600/sheet" },
+            "infinity": { "status": "included_limit", "text": "Laminate on green ply; laminate up to ₹1,700/sheet" }
+          }
+        },
+        {
+          "id": "id-wardrobe",
+          "label": "Wardrobe",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "not_included", "text": "Not included" },
+            "zenith": { "status": "not_included", "text": "Not included" },
+            "skyline-living": { "status": "included_limit", "text": "One, up to 100 sqft including loft, in neem ply" },
+            "zenith-living": { "status": "included_limit", "text": "One, up to 100 sqft including loft, in neem ply" },
+            "celestia": { "status": "included_limit", "text": "One, up to 100 sqft including loft, in green ply; veneer base ₹2,500/sheet" },
+            "infinity": { "status": "included_limit", "text": "One, up to 100 sqft, in green ply with 4 mm Aristo finish; base ₹2,500/sheet" }
+          }
+        },
+        {
+          "id": "id-tv-unit",
+          "label": "TV unit",
+          "sublabel": "Moisture-resistant neem ply",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "not_included", "text": "Not included" },
+            "zenith": { "status": "not_included", "text": "Not included" },
+            "skyline-living": { "status": "included_limit", "text": "Up to 35 sqft" },
+            "zenith-living": { "status": "included_limit", "text": "Up to 40 sqft" },
+            "celestia": { "status": "included_limit", "text": "Up to 45 sqft, with storage" },
+            "infinity": { "status": "included_limit", "text": "Up to 50 sqft, with storage" }
+          }
+        },
+        {
+          "id": "id-pooja-unit",
+          "label": "Pooja unit",
+          "sublabel": "Moisture-resistant neem ply",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "not_included", "text": "Not included" },
+            "zenith": { "status": "not_included", "text": "Not included" },
+            "skyline-living": { "status": "included_limit", "text": "Up to 10 sqft" },
+            "zenith-living": { "status": "included_limit", "text": "Up to 10 sqft" },
+            "celestia": { "status": "included_limit", "text": "Up to 15 sqft, with storage" },
+            "infinity": { "status": "included_limit", "text": "Up to 20 sqft, with storage" }
+          }
+        },
+        {
+          "id": "id-shoe-rack",
+          "label": "Shoe rack",
+          "sublabel": "Moisture-resistant neem ply",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "not_included", "text": "Not included" },
+            "zenith": { "status": "not_included", "text": "Not included" },
+            "skyline-living": { "status": "included_limit", "text": "Up to 15 sqft" },
+            "zenith-living": { "status": "included_limit", "text": "Up to 15 sqft" },
+            "celestia": { "status": "included_limit", "text": "Up to 15 sqft" },
+            "infinity": { "status": "included_limit", "text": "Up to 20 sqft" }
+          }
+        },
+        {
+          "id": "id-false-ceiling",
+          "label": "False ceiling",
+          "sublabel": "Includes 1'6\" outer band",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "not_included", "text": "Not included" },
+            "zenith": { "status": "not_included", "text": "Not included" },
+            "skyline-living": { "status": "included_limit", "text": "Up to 100 sqft" },
+            "zenith-living": { "status": "included_limit", "text": "Up to 150 sqft" },
+            "celestia": { "status": "included_limit", "text": "Up to 180 sqft" },
+            "infinity": { "status": "included_limit", "text": "Up to 200 sqft" }
+          }
+        },
+        {
+          "id": "id-dressing-table",
+          "label": "Dressing table",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "not_included", "text": "Not included" },
+            "zenith": { "status": "not_included", "text": "Not included" },
+            "skyline-living": { "status": "not_included", "text": "Not included" },
+            "zenith-living": { "status": "not_included", "text": "Not included" },
+            "celestia": { "status": "included", "text": "In master bedrooms, with mirror and 2 ft vanity at the bottom" },
+            "infinity": { "status": "included", "text": "In master bedrooms, with mirror and 2 ft vanity at the bottom" }
+          }
+        },
+        {
+          "id": "id-wallpaper",
+          "label": "Wallpaper",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "not_included", "text": "Not included" },
+            "zenith": { "status": "not_included", "text": "Not included" },
+            "skyline-living": { "status": "included_limit", "text": "Up to 100 sqft; up to ₹1,500/roll" },
+            "zenith-living": { "status": "included_limit", "text": "Up to 100 sqft; up to ₹2,000/roll" },
+            "celestia": { "status": "included_limit", "text": "Up to 100 sqft; up to ₹2,500/roll" },
+            "infinity": { "status": "included_limit", "text": "Up to 100 sqft; up to ₹3,000/roll" }
+          }
+        },
+        {
+          "id": "id-accessories",
+          "label": "Accessories",
+          "sublabel": "Mechanisms, handles, GI profile, hinges, locks, tower bolts, tandem boxes",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "not_included", "text": "Not included" },
+            "zenith": { "status": "not_included", "text": "Not included" },
+            "skyline-living": { "status": "included_limit", "text": "Worth up to ₹15,000" },
+            "zenith-living": { "status": "included_limit", "text": "Worth up to ₹20,000" },
+            "celestia": { "status": "included_limit", "text": "Worth up to ₹30,000" },
+            "infinity": { "status": "included_limit", "text": "Worth up to ₹35,000" }
+          }
+        },
+        {
+          "id": "id-scope-limit",
+          "label": "Scope limit",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not applicable" },
+            "horizon": { "status": "not_included", "text": "Not applicable" },
+            "skyline": { "status": "not_included", "text": "Not applicable" },
+            "zenith": { "status": "not_included", "text": "Not applicable" },
+            "skyline-living": { "status": "conditional", "text": "The specifications and measurements above are included. Anything beyond them is charged at actuals" },
+            "zenith-living": { "status": "conditional", "text": "The specifications and measurements above are included. Anything beyond them is charged at actuals" },
+            "celestia": { "status": "conditional", "text": "The specifications and measurements above are included. Anything beyond them is charged at actuals" },
+            "infinity": { "status": "conditional", "text": "The specifications and measurements above are included. Anything beyond them is charged at actuals" }
+          }
+        },
+        {
+          "id": "id-electrical-points",
+          "label": "Electrical points",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not applicable" },
+            "horizon": { "status": "not_included", "text": "Not applicable" },
+            "skyline": { "status": "not_included", "text": "Not applicable" },
+            "zenith": { "status": "not_included", "text": "Not applicable" },
+            "skyline-living": { "status": "conditional", "text": "False ceiling points included. Any other additional points are charged at actuals" },
+            "zenith-living": { "status": "conditional", "text": "False ceiling points included. Any other additional points are charged at actuals" },
+            "celestia": { "status": "conditional", "text": "False ceiling points included. Any other additional points are charged at actuals" },
+            "infinity": { "status": "conditional", "text": "False ceiling points included. Any other additional points are charged at actuals" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "civil-construction",
+      "title": "Civil construction",
+      "note": "Specifications apply to every 1,200 sqft of slab-laid area.",
+      "items": [
+        {
+          "id": "cc-floor-height",
+          "label": "Floor-to-floor height",
+          "values": {
+            "daybreak": { "status": "included", "text": "9'6\"" },
+            "horizon": { "status": "included", "text": "10'" },
+            "skyline": { "status": "included", "text": "10'6\"" },
+            "zenith": { "status": "included", "text": "10'6\"" },
+            "skyline-living": { "status": "included", "text": "10'6\"" },
+            "zenith-living": { "status": "included", "text": "10'6\"" },
+            "celestia": { "status": "included", "text": "11'" },
+            "infinity": { "status": "included", "text": "12'" }
+          }
+        },
+        {
+          "id": "cc-sump",
+          "label": "Underground sump",
+          "sublabel": "Waterproof plastered",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "6\" solid block, up to 6,000 L" },
+            "horizon": { "status": "included_limit", "text": "6\" solid block, up to 8,000 L" },
+            "skyline": { "status": "included_limit", "text": "8\" solid block, up to 9,000 L" },
+            "zenith": { "status": "included_limit", "text": "8\" solid block, up to 10,000 L" },
+            "skyline-living": { "status": "included_limit", "text": "8\" solid block, up to 9,000 L" },
+            "zenith-living": { "status": "included_limit", "text": "8\" solid block, up to 10,000 L" },
+            "celestia": { "status": "included_limit", "text": "RCC, M20 concrete, up to 11,000 L" },
+            "infinity": { "status": "included_limit", "text": "RCC, M20 concrete, up to 12,000 L" }
+          }
+        },
+        {
+          "id": "cc-concrete",
+          "label": "Concrete",
+          "values": {
+            "daybreak": { "status": "included", "text": "M20 grade, RMC or manual mix (vertical structure)" },
+            "horizon": { "status": "included", "text": "M20 grade, RMC or manual mix (vertical structure)" },
+            "skyline": { "status": "included", "text": "M20 grade, RMC or manual mix (vertical structure)" },
+            "zenith": { "status": "included", "text": "M20 grade, RMC or manual mix (vertical structure)" },
+            "skyline-living": { "status": "included", "text": "M20 grade, RMC or manual mix (vertical structure)" },
+            "zenith-living": { "status": "included", "text": "M20 grade, RMC or manual mix (vertical structure)" },
+            "celestia": { "status": "included", "text": "M20 and M25 grade, RMC or manual mix (vertical structure)" },
+            "infinity": { "status": "included", "text": "M20 and M25 grade, RMC or manual mix (vertical structure)" }
+          }
+        },
+        {
+          "id": "cc-coarse-aggregate",
+          "label": "Coarse aggregate",
+          "values": {
+            "daybreak": { "status": "included", "text": "12 mm, 20 mm and 40 mm, as per site requirements" },
+            "horizon": { "status": "included", "text": "12 mm, 20 mm and 40 mm, as per site requirements" },
+            "skyline": { "status": "included", "text": "12 mm, 20 mm and 40 mm, as per site requirements" },
+            "zenith": { "status": "included", "text": "12 mm, 20 mm and 40 mm, as per site requirements" },
+            "skyline-living": { "status": "included", "text": "12 mm, 20 mm and 40 mm, as per site requirements" },
+            "zenith-living": { "status": "included", "text": "12 mm, 20 mm and 40 mm, as per site requirements" },
+            "celestia": { "status": "included", "text": "12 mm, 20 mm and 40 mm, as per site requirements" },
+            "infinity": { "status": "included", "text": "12 mm, 20 mm and 40 mm, as per site requirements" }
+          }
+        },
+        {
+          "id": "cc-block-work",
+          "label": "Block work",
+          "values": {
+            "daybreak": { "status": "included", "text": "Standard solid cement concrete block, 6\" and 4\" thick" },
+            "horizon": { "status": "included", "text": "Standard solid cement concrete block, 6\" and 4\" thick" },
+            "skyline": { "status": "included", "text": "Standard solid cement concrete block, 6\" and 4\" thick" },
+            "zenith": { "status": "included", "text": "Standard solid cement concrete block, 6\" and 4\" thick" },
+            "skyline-living": { "status": "included", "text": "Standard solid cement concrete block, 6\" and 4\" thick" },
+            "zenith-living": { "status": "included", "text": "Standard solid cement concrete block, 6\" and 4\" thick" },
+            "celestia": { "status": "included", "text": "Solid block (APCO or similar), 6\" and 4\" thick" },
+            "infinity": { "status": "included", "text": "Solid block (APCO or similar), 6\" and 4\" thick" }
+          }
+        },
+        {
+          "id": "cc-fine-aggregate",
+          "label": "Fine aggregate",
+          "values": {
+            "daybreak": { "status": "included", "text": "M-sand for block work, concreting, tiling and flooring; P-sand for plastering" },
+            "horizon": { "status": "included", "text": "M-sand for block work, concreting, tiling and flooring; P-sand for plastering" },
+            "skyline": { "status": "included", "text": "M-sand for block work, concreting, tiling and flooring; P-sand for plastering" },
+            "zenith": { "status": "included", "text": "M-sand for block work, concreting, tiling and flooring; P-sand for plastering" },
+            "skyline-living": { "status": "included", "text": "M-sand for block work, concreting, tiling and flooring; P-sand for plastering" },
+            "zenith-living": { "status": "included", "text": "M-sand for block work, concreting, tiling and flooring; P-sand for plastering" },
+            "celestia": { "status": "included", "text": "Double-washed M-sand for block work, concreting, tiling and flooring; P-sand for plastering" },
+            "infinity": { "status": "included", "text": "Double-washed M-sand for block work, concreting, tiling and flooring; P-sand for plastering" }
+          }
+        },
+        {
+          "id": "cc-plastering",
+          "label": "Plastering",
+          "values": {
+            "daybreak": { "status": "included", "text": "Chicken mesh at column joints before plastering, internal and external walls" },
+            "horizon": { "status": "included", "text": "Chicken mesh at column joints before plastering, internal and external walls" },
+            "skyline": { "status": "included", "text": "Chicken mesh at column joints before plastering, internal and external walls" },
+            "zenith": { "status": "included", "text": "Chicken mesh at column joints before plastering, internal and external walls" },
+            "skyline-living": { "status": "included", "text": "Chicken mesh at column joints before plastering, internal and external walls" },
+            "zenith-living": { "status": "included", "text": "Chicken mesh at column joints before plastering, internal and external walls" },
+            "celestia": { "status": "included", "text": "Chicken mesh at column joints before plastering, internal and external walls" },
+            "infinity": { "status": "included", "text": "Chicken mesh at column joints before plastering, internal and external walls" }
+          }
+        },
+        {
+          "id": "cc-waterproofing",
+          "label": "Waterproofing",
+          "values": {
+            "daybreak": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "horizon": { "status": "included", "text": "Dr. Fixit / Fosroc for external walls, terrace and toilets" },
+            "skyline": { "status": "included", "text": "Dr. Fixit / Fosroc for external walls, terrace and toilets" },
+            "zenith": { "status": "included", "text": "Dr. Fixit / Fosroc for external walls, terrace and toilets" },
+            "skyline-living": { "status": "included", "text": "Dr. Fixit / Fosroc for external walls, terrace and toilets" },
+            "zenith-living": { "status": "included", "text": "Dr. Fixit / Fosroc for external walls, terrace and toilets" },
+            "celestia": { "status": "included", "text": "Dr. Fixit / Fosroc for external walls, terrace, toilets and kitchen area" },
+            "infinity": { "status": "included", "text": "Dr. Fixit / Fosroc for external walls, terrace, toilets and kitchen area" }
+          }
+        },
+        {
+          "id": "cc-concrete-loft",
+          "label": "Concrete loft",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Steel / concrete lofts not included" },
+            "horizon": { "status": "not_included", "text": "Steel / concrete lofts not included" },
+            "skyline": { "status": "included", "text": "Steel / concrete lofts included: two sides in the kitchen, one side in the bedroom" },
+            "zenith": { "status": "included", "text": "Steel / concrete lofts included: two sides in the kitchen, one side in the bedroom" },
+            "skyline-living": { "status": "included", "text": "Steel / concrete lofts included: two sides in the kitchen, one side in the bedroom" },
+            "zenith-living": { "status": "included", "text": "Steel / concrete lofts included: two sides in the kitchen, one side in the bedroom" },
+            "celestia": { "status": "included", "text": "Steel / concrete lofts included: two sides in the kitchen, one side in the bedroom" },
+            "infinity": { "status": "included", "text": "Steel / concrete lofts included: two sides in the kitchen, one side in the bedroom" }
+          }
+        },
+        {
+          "id": "cc-lintels",
+          "label": "Lintels",
+          "values": {
+            "daybreak": { "status": "included", "text": "Cut lintels at door and window openings" },
+            "horizon": { "status": "included", "text": "Cut lintels at door and window openings" },
+            "skyline": { "status": "included", "text": "Cut lintels at door and window openings" },
+            "zenith": { "status": "included", "text": "Cut lintels at door and window openings" },
+            "skyline-living": { "status": "included", "text": "Cut lintels at door and window openings" },
+            "zenith-living": { "status": "included", "text": "Cut lintels at door and window openings" },
+            "celestia": { "status": "included", "text": "Through lintel at door and window openings" },
+            "infinity": { "status": "included", "text": "Through lintel at door and window openings" }
+          }
+        },
+        {
+          "id": "cc-ledge-wall",
+          "label": "Ledge wall",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "included", "text": "Provided for concealed sanitary parts, per floor" },
+            "zenith": { "status": "included", "text": "Provided for concealed sanitary parts, per floor" },
+            "skyline-living": { "status": "included", "text": "Provided for concealed sanitary parts, per floor" },
+            "zenith-living": { "status": "included", "text": "Provided for concealed sanitary parts, per floor" },
+            "celestia": { "status": "included", "text": "Provided for concealed sanitary parts" },
+            "infinity": { "status": "included", "text": "Provided for concealed sanitary parts" }
+          }
+        },
+        {
+          "id": "cc-internal-courtyards",
+          "label": "Internal courtyards",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "not_included", "text": "Not included" },
+            "zenith": { "status": "not_included", "text": "Not included" },
+            "skyline-living": { "status": "not_included", "text": "Not included" },
+            "zenith-living": { "status": "not_included", "text": "Not included" },
+            "celestia": { "status": "included", "text": "Included" },
+            "infinity": { "status": "included", "text": "Included" }
+          }
+        },
+        {
+          "id": "cc-skylight",
+          "label": "Skylight",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "conditional", "text": "Skylight budget provided under fabrication" },
+            "zenith": { "status": "conditional", "text": "Skylight budget provided under fabrication" },
+            "skyline-living": { "status": "conditional", "text": "Skylight budget provided under fabrication" },
+            "zenith-living": { "status": "conditional", "text": "Skylight budget provided under fabrication" },
+            "celestia": { "status": "conditional", "text": "Skylight budget provided under fabrication" },
+            "infinity": { "status": "conditional", "text": "Skylight budget provided under fabrication" }
+          }
+        },
+        {
+          "id": "cc-sunken-waterproofing",
+          "label": "Sunken waterproofing",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "not_included", "text": "Not included" },
+            "zenith": { "status": "not_included", "text": "Not included" },
+            "skyline-living": { "status": "not_included", "text": "Not included" },
+            "zenith-living": { "status": "not_included", "text": "Not included" },
+            "celestia": { "status": "included", "text": "Cinder filling for sunken toilets included" },
+            "infinity": { "status": "included", "text": "Cinder filling for sunken toilets included" }
+          }
+        },
+        {
+          "id": "cc-folded-stairs",
+          "label": "Folded stairs",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "not_included", "text": "Not included" },
+            "zenith": { "status": "not_included", "text": "Not included" },
+            "skyline-living": { "status": "not_included", "text": "Not included" },
+            "zenith-living": { "status": "not_included", "text": "Not included" },
+            "celestia": { "status": "not_included", "text": "Not included" },
+            "infinity": { "status": "included", "text": "Folded or chain steps included" }
+          }
+        },
+        {
+          "id": "cc-lift-provision",
+          "label": "Lift provision",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "not_included", "text": "Not included" },
+            "zenith": { "status": "not_included", "text": "Not included" },
+            "skyline-living": { "status": "not_included", "text": "Not included" },
+            "zenith-living": { "status": "not_included", "text": "Not included" },
+            "celestia": { "status": "not_included", "text": "Not included" },
+            "infinity": { "status": "not_included", "text": "Not included" }
+          }
+        },
+        {
+          "id": "cc-parapet-wall",
+          "label": "Parapet wall",
+          "values": {
+            "daybreak": { "status": "included", "text": "3 ft high on the terrace; 1 ft high at the overhead tank (OHT) and staircase headroom (SHR). 4\" block work" },
+            "horizon": { "status": "included", "text": "3 ft high on the terrace; 1 ft high at the overhead tank (OHT) and staircase headroom (SHR). 4\" block work" },
+            "skyline": { "status": "included", "text": "3 ft high on the terrace; 1 ft high at the overhead tank (OHT) and staircase headroom (SHR). 4\" block work" },
+            "zenith": { "status": "included", "text": "3 ft high on the terrace; 1 ft high at the overhead tank (OHT) and staircase headroom (SHR). 4\" block work" },
+            "skyline-living": { "status": "included", "text": "3 ft high on the terrace; 1 ft high at the overhead tank (OHT) and staircase headroom (SHR). 4\" block work" },
+            "zenith-living": { "status": "included", "text": "3 ft high on the terrace; 1 ft high at the overhead tank (OHT) and staircase headroom (SHR). 4\" block work" },
+            "celestia": { "status": "included", "text": "3 ft high on the terrace; 1 ft high at the overhead tank (OHT) and staircase headroom (SHR). 4\" block work" },
+            "infinity": { "status": "included", "text": "3 ft high on the terrace; 1 ft high at the overhead tank (OHT) and staircase headroom (SHR). 4\" block work" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "flooring-and-wall-tiling",
+      "title": "Flooring & wall tiling",
+      "note": "Tile size in all other areas is limited to 2×2. Tile rates are to be reduced to 25% for rental houses.",
+      "items": [
+        {
+          "id": "ft-main-living",
+          "label": "Main living",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "Vitrified tiles up to ₹50/sqft" },
+            "horizon": { "status": "included_limit", "text": "Vitrified tiles up to ₹80/sqft" },
+            "skyline": { "status": "included_limit", "text": "Vitrified tiles up to ₹100/sqft" },
+            "zenith": { "status": "included_limit", "text": "Granite up to ₹135/sqft" },
+            "skyline-living": { "status": "included_limit", "text": "Vitrified tiles up to ₹100/sqft" },
+            "zenith-living": { "status": "included_limit", "text": "Granite up to ₹135/sqft" },
+            "celestia": { "status": "included_limit", "text": "Italian marble or premium vitrified tiles up to ₹200/sqft, laid with POP pouring" },
+            "infinity": { "status": "included_limit", "text": "Italian marble or premium vitrified tiles up to ₹399/sqft, laid with POP pouring" }
+          }
+        },
+        {
+          "id": "ft-kitchen-dining-bedrooms",
+          "label": "Kitchen, dining, bedrooms & mini living",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "Vitrified tiles ₹40/sqft" },
+            "horizon": { "status": "included_limit", "text": "Vitrified tiles ₹60/sqft" },
+            "skyline": { "status": "included_limit", "text": "Vitrified tiles ₹70/sqft" },
+            "zenith": { "status": "included_limit", "text": "Vitrified tiles ₹110/sqft" },
+            "skyline-living": { "status": "included_limit", "text": "Vitrified tiles ₹70/sqft" },
+            "zenith-living": { "status": "included_limit", "text": "Vitrified tiles ₹110/sqft" },
+            "celestia": { "status": "included_limit", "text": "Vitrified tiles ₹130/sqft" },
+            "infinity": { "status": "included_limit", "text": "Vitrified tiles ₹150/sqft" }
+          }
+        },
+        {
+          "id": "ft-staircase-foyer",
+          "label": "Staircase & foyer",
+          "values": {
+            "daybreak": { "status": "included", "text": "Cement or concrete finish" },
+            "horizon": { "status": "included_limit", "text": "Granite ₹80/sqft" },
+            "skyline": { "status": "included_limit", "text": "Granite ₹100/sqft" },
+            "zenith": { "status": "included_limit", "text": "Granite ₹110/sqft" },
+            "skyline-living": { "status": "included_limit", "text": "Granite ₹100/sqft" },
+            "zenith-living": { "status": "included_limit", "text": "Granite ₹110/sqft" },
+            "celestia": { "status": "included_limit", "text": "Foyer: granite ₹150/sqft" },
+            "infinity": { "status": "included_limit", "text": "Foyer or porch: granite ₹180/sqft" }
+          }
+        },
+        {
+          "id": "ft-balcony-passage",
+          "label": "Balcony, sitout, passage & common areas",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "Tiles ₹35/sqft" },
+            "horizon": { "status": "included_limit", "text": "Tiles ₹40/sqft" },
+            "skyline": { "status": "included_limit", "text": "Tiles ₹50/sqft" },
+            "zenith": { "status": "included_limit", "text": "Tiles ₹65/sqft" },
+            "skyline-living": { "status": "included_limit", "text": "Tiles ₹50/sqft" },
+            "zenith-living": { "status": "included_limit", "text": "Tiles ₹65/sqft" },
+            "celestia": { "status": "included_limit", "text": "Tiles ₹70/sqft" },
+            "infinity": { "status": "included_limit", "text": "Tiles ₹90/sqft" }
+          }
+        },
+        {
+          "id": "ft-toilet-floor",
+          "label": "Toilet floor",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "Anti-skid tiles ₹35/sqft" },
+            "horizon": { "status": "included_limit", "text": "Anti-skid tiles ₹40/sqft" },
+            "skyline": { "status": "included_limit", "text": "Anti-skid tiles ₹45/sqft" },
+            "zenith": { "status": "included_limit", "text": "Anti-skid tiles ₹50/sqft" },
+            "skyline-living": { "status": "included_limit", "text": "Anti-skid tiles ₹45/sqft" },
+            "zenith-living": { "status": "included_limit", "text": "Anti-skid tiles ₹50/sqft" },
+            "celestia": { "status": "included_limit", "text": "Anti-skid tiles ₹70/sqft" },
+            "infinity": { "status": "included_limit", "text": "Anti-skid tiles ₹80/sqft" }
+          }
+        },
+        {
+          "id": "ft-toilet-dado",
+          "label": "Toilet wall dado",
+          "sublabel": "Light or highlighter tiles",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "Up to 7 ft, ₹35/sqft" },
+            "horizon": { "status": "included_limit", "text": "Up to 7 ft, ₹40/sqft" },
+            "skyline": { "status": "included_limit", "text": "Up to 7 ft, ₹45/sqft" },
+            "zenith": { "status": "included_limit", "text": "Full height, ₹50/sqft" },
+            "skyline-living": { "status": "included_limit", "text": "Up to 7 ft, ₹45/sqft" },
+            "zenith-living": { "status": "included_limit", "text": "Full height, ₹50/sqft" },
+            "celestia": { "status": "included_limit", "text": "Full height, ₹70/sqft" },
+            "infinity": { "status": "included_limit", "text": "Full height, ₹80/sqft" }
+          }
+        },
+        {
+          "id": "ft-parking-tiles",
+          "label": "Parking tiles",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "₹35/sqft" },
+            "horizon": { "status": "conditional", "text": "₹40/sqft, including setback (if charged)" },
+            "skyline": { "status": "included_limit", "text": "₹45/sqft" },
+            "zenith": { "status": "included_limit", "text": "₹50/sqft" },
+            "skyline-living": { "status": "included_limit", "text": "₹45/sqft" },
+            "zenith-living": { "status": "included_limit", "text": "₹50/sqft" },
+            "celestia": { "status": "included_limit", "text": "Tiles or designer pavers ₹55/sqft" },
+            "infinity": { "status": "included_limit", "text": "Tiles or designer pavers ₹60/sqft" }
+          }
+        },
+        {
+          "id": "ft-kitchen-counter",
+          "label": "Kitchen counter",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "Granite ₹100/sqft" },
+            "horizon": { "status": "included_limit", "text": "Granite ₹140/sqft" },
+            "skyline": { "status": "included_limit", "text": "Granite ₹180/sqft" },
+            "zenith": { "status": "included_limit", "text": "Granite ₹200/sqft" },
+            "skyline-living": { "status": "included_limit", "text": "Granite ₹180/sqft" },
+            "zenith-living": { "status": "included_limit", "text": "Granite ₹200/sqft" },
+            "celestia": { "status": "included_limit", "text": "Quartz ₹250/sqft" },
+            "infinity": { "status": "included_limit", "text": "Quartz ₹250/sqft" }
+          }
+        },
+        {
+          "id": "ft-kitchen-dado",
+          "label": "Kitchen wall dado",
+          "sublabel": "Backsplash up to 2 ft above counter",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "₹35/sqft" },
+            "horizon": { "status": "included_limit", "text": "₹40/sqft" },
+            "skyline": { "status": "included_limit", "text": "₹45/sqft" },
+            "zenith": { "status": "included_limit", "text": "₹65/sqft" },
+            "skyline-living": { "status": "included_limit", "text": "₹45/sqft" },
+            "zenith-living": { "status": "included_limit", "text": "₹60/sqft" },
+            "celestia": { "status": "included_limit", "text": "₹70/sqft" },
+            "infinity": { "status": "included_limit", "text": "₹80/sqft" }
+          }
+        },
+        {
+          "id": "ft-pooja-wall-tile",
+          "label": "Pooja room wall tile",
+          "sublabel": "With highlighter tiles",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "included_limit", "text": "Up to 7 ft, ₹40/sqft" },
+            "zenith": { "status": "included_limit", "text": "Up to 7 ft, ₹50/sqft" },
+            "skyline-living": { "status": "included_limit", "text": "Up to 7 ft, ₹40/sqft" },
+            "zenith-living": { "status": "included_limit", "text": "Up to 7 ft, ₹50/sqft" },
+            "celestia": { "status": "included_limit", "text": "Full height, ₹70/sqft" },
+            "infinity": { "status": "included_limit", "text": "Full height, ₹90/sqft" }
+          }
+        },
+        {
+          "id": "ft-pooja-counter",
+          "label": "Pooja room counter slab",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "included_limit", "text": "Granite ₹125/sqft" },
+            "zenith": { "status": "included_limit", "text": "Granite ₹135/sqft" },
+            "skyline-living": { "status": "included_limit", "text": "Granite ₹125/sqft" },
+            "zenith-living": { "status": "included_limit", "text": "Granite ₹135/sqft" },
+            "celestia": { "status": "included_limit", "text": "Granite ₹180/sqft" },
+            "infinity": { "status": "included_limit", "text": "Granite ₹200/sqft" }
+          }
+        },
+        {
+          "id": "ft-setback-area",
+          "label": "Setback area",
+          "values": {
+            "daybreak": { "status": "included", "text": "Cement or concrete finish" },
+            "horizon": { "status": "included", "text": "Cement or concrete finish" },
+            "skyline": { "status": "included", "text": "Cement or concrete finish" },
+            "zenith": { "status": "included", "text": "Cement or concrete finish" },
+            "skyline-living": { "status": "included", "text": "Cement or concrete finish" },
+            "zenith-living": { "status": "included", "text": "Cement or concrete finish" },
+            "celestia": { "status": "conditional", "text": "Tiles ₹45/sqft (if setback is charged)" },
+            "infinity": { "status": "conditional", "text": "Tiles ₹50/sqft (if setback is charged)" }
+          }
+        },
+        {
+          "id": "ft-tile-grouting",
+          "label": "Tile grouting",
+          "sublabel": "Bathroom flooring only",
+          "values": {
+            "daybreak": { "status": "included", "text": "Paper joint with normal cement grout" },
+            "horizon": { "status": "included", "text": "Paper joint with normal cement grout" },
+            "skyline": { "status": "included", "text": "Paper joint with normal cement grout" },
+            "zenith": { "status": "included", "text": "Spacer joints with epoxy grout" },
+            "skyline-living": { "status": "included", "text": "Paper joint with normal cement grout" },
+            "zenith-living": { "status": "included", "text": "Spacer joints with epoxy grout" },
+            "celestia": { "status": "included", "text": "Spacer joints with epoxy grout" },
+            "infinity": { "status": "included", "text": "Spacer joints with epoxy grout" }
+          }
+        },
+        {
+          "id": "ft-terrace-screed",
+          "label": "Terrace screed",
+          "values": {
+            "daybreak": { "status": "included", "text": "Screed concreting with waterproofing component" },
+            "horizon": { "status": "included", "text": "Screed concreting with waterproofing component" },
+            "skyline": { "status": "included", "text": "Screed concreting with waterproofing component" },
+            "zenith": { "status": "included", "text": "Screed concreting with waterproofing component" },
+            "skyline-living": { "status": "included", "text": "Screed concreting with waterproofing component" },
+            "zenith-living": { "status": "included", "text": "Screed concreting with waterproofing component" },
+            "celestia": { "status": "included", "text": "Screed concreting with waterproofing component" },
+            "infinity": { "status": "included", "text": "Screed concreting with waterproofing component" }
+          }
+        },
+        {
+          "id": "ft-terrace-tiles",
+          "label": "Terrace tiles",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "not_included", "text": "Not included" },
+            "zenith": { "status": "not_included", "text": "Not included" },
+            "skyline-living": { "status": "not_included", "text": "Not included" },
+            "zenith-living": { "status": "not_included", "text": "Not included" },
+            "celestia": { "status": "not_included", "text": "Not included" },
+            "infinity": { "status": "included_limit", "text": "Up to ₹30" }
+          }
+        },
+        {
+          "id": "ft-tile-size-living",
+          "label": "Tile size, living area",
+          "sublabel": "Tile size in all other areas is limited to 2×2",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "Up to 2×2" },
+            "horizon": { "status": "included_limit", "text": "Up to 2×2" },
+            "skyline": { "status": "included_limit", "text": "Up to 4×2" },
+            "zenith": { "status": "included_limit", "text": "Up to 6×4" },
+            "skyline-living": { "status": "included_limit", "text": "Up to 4×2" },
+            "zenith-living": { "status": "included_limit", "text": "Up to 6×4" },
+            "celestia": { "status": "included", "text": "No limit" },
+            "infinity": { "status": "included", "text": "No limit" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "painting",
+      "title": "Painting",
+      "note": null,
+      "items": [
+        {
+          "id": "pt-internal-individual",
+          "label": "Internal walls & ceiling: individual house",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "2 coats putty, 1 coat primer, 2 coats Tractor Emulsion. Up to 4 shades" },
+            "horizon": { "status": "included_limit", "text": "2 coats putty, 1 coat primer, 2 coats Tractor Emulsion. Up to 4 shades" },
+            "skyline": { "status": "included_limit", "text": "2 coats putty, 1 coat primer, 2 coats Tractor Shine. Up to 4 shades" },
+            "zenith": { "status": "included_limit", "text": "2 coats putty, 1 coat primer, 2 coats Premium Emulsion. Up to 4 shades" },
+            "skyline-living": { "status": "included_limit", "text": "2 coats putty, 1 coat primer, 2 coats Tractor Shine. Up to 4 shades" },
+            "zenith-living": { "status": "included_limit", "text": "2 coats putty, 1 coat primer, 2 coats Premium Emulsion. Up to 4 shades" },
+            "celestia": { "status": "included_limit", "text": "3 coats putty, 1 coat primer, 2 coats Royale. One textured wall and one Royale Play wall in living and master bedroom. Up to 6 colours" },
+            "infinity": { "status": "included_limit", "text": "3 coats putty, 1 coat primer, 2 coats luxury paint. One textured wall and two Royale Play walls in living and master bedroom. Up to 6 colours" }
+          }
+        },
+        {
+          "id": "pt-internal-multiple",
+          "label": "Internal walls & ceiling: multiple houses",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "2 coats putty, 1 coat primer, 2 coats Tractor Emulsion. Up to 4 shades" },
+            "horizon": { "status": "included_limit", "text": "2 coats putty, 1 coat primer, 2 coats Tractor Emulsion. Up to 4 shades" },
+            "skyline": { "status": "included_limit", "text": "2 coats putty, 1 coat primer, 2 coats Tractor Emulsion. Up to 4 shades" },
+            "zenith": { "status": "included_limit", "text": "2 coats putty, 1 coat primer, 2 coats Tractor Shine. Up to 4 shades" },
+            "skyline-living": { "status": "included_limit", "text": "2 coats putty, 1 coat primer, 2 coats Tractor Emulsion. Up to 4 shades" },
+            "zenith-living": { "status": "included_limit", "text": "2 coats putty, 1 coat primer, 2 coats Tractor Shine. Up to 4 shades" },
+            "celestia": { "status": "included_limit", "text": "2 coats putty, 1 coat primer, 2 coats Premium Emulsion. Up to 4 shades" },
+            "infinity": { "status": "included_limit", "text": "2 coats putty, 1 coat primer, 2 coats Premium Emulsion. Up to 4 shades" }
+          }
+        },
+        {
+          "id": "pt-external",
+          "label": "External walls",
+          "values": {
+            "daybreak": { "status": "included", "text": "1 coat primer, 2 coats Ace weatherproof paint" },
+            "horizon": { "status": "included", "text": "1 coat primer, 2 coats Ace Shine weatherproof paint" },
+            "skyline": { "status": "included", "text": "1 coat primer, 2 coats Apex weatherproof paint" },
+            "zenith": { "status": "included", "text": "1 coat primer, 2 coats Apex Advance weatherproof paint" },
+            "skyline-living": { "status": "included", "text": "1 coat primer, 2 coats Apex weatherproof paint" },
+            "zenith-living": { "status": "included", "text": "1 coat primer, 2 coats Apex Advance weatherproof paint" },
+            "celestia": { "status": "included", "text": "1 coat crack filler, 1 coat primer, 2 coats Apex Shine / Advance weatherproof paint" },
+            "infinity": { "status": "included", "text": "1 coat crack filler, 1 coat primer, 2 coats Apex Ultima Protek weatherproof paint" }
+          }
+        },
+        {
+          "id": "pt-ms-work",
+          "label": "MS work",
+          "values": {
+            "daybreak": { "status": "included", "text": "Anti-corrosion primer and two coats of enamel paint" },
+            "horizon": { "status": "included", "text": "Anti-corrosion primer and two coats of enamel paint" },
+            "skyline": { "status": "included", "text": "Anti-corrosion primer and two coats of enamel paint" },
+            "zenith": { "status": "included", "text": "Anti-corrosion primer and two coats of enamel paint" },
+            "skyline-living": { "status": "included", "text": "Anti-corrosion primer and two coats of enamel paint" },
+            "zenith-living": { "status": "included", "text": "Anti-corrosion primer and two coats of enamel paint" },
+            "celestia": { "status": "included", "text": "Anti-corrosion primer and two coats of enamel paint" },
+            "infinity": { "status": "included", "text": "Anti-corrosion primer and two coats of enamel paint" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "electrical",
+      "title": "Electrical specifications",
+      "note": null,
+      "items": [
+        {
+          "id": "el-living-dining",
+          "label": "Living & dining",
+          "sublabel": "Subject to room size",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "1 fan, 2 light, 2 nos. 5A switch and socket, 1 TV point" },
+            "horizon": { "status": "included_limit", "text": "1 fan, 3 light, 3 nos. 5A switch and socket, 1 TV point" },
+            "skyline": { "status": "included_limit", "text": "Up to 2 fan, 3 light, 3 nos. 5A switch and socket, 1 TV and data point" },
+            "zenith": { "status": "included_limit", "text": "Up to 2 fan, 4 light, 3 nos. 5A switch and socket, 1 TV and data point" },
+            "skyline-living": { "status": "included_limit", "text": "Up to 2 fan, 4 light, 3 nos. 5A switch and socket, 1 TV and data point" },
+            "zenith-living": { "status": "included_limit", "text": "Up to 2 fan, 4 light, 3 nos. 5A switch and socket, 1 TV and data point" },
+            "celestia": { "status": "included_limit", "text": "Up to 2 fan, 6 light, 5 nos. 5A switch and socket, 1 TV and data point" },
+            "infinity": { "status": "included_limit", "text": "Up to 2 fan, 6 light, 5 nos. 5A and 16A switch and socket, 1 TV and data point" }
+          }
+        },
+        {
+          "id": "el-bedroom",
+          "label": "Bedroom",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "1 fan, 2 light, 2 nos. 5A plug points" },
+            "horizon": { "status": "included_limit", "text": "1 fan, 2 light, 2 nos. 5A plug points" },
+            "skyline": { "status": "included_limit", "text": "1 fan, 3 light, 2 nos. 5A plug, 1 no. 16A AC point (master bedroom only)" },
+            "zenith": { "status": "included_limit", "text": "1 fan, 3 light, 2 nos. 5A plug, 1 no. 16A AC point (master bedroom only)" },
+            "skyline-living": { "status": "included_limit", "text": "1 fan, 3 light, 2 nos. 5A plug, 1 no. 16A AC point (master bedroom only)" },
+            "zenith-living": { "status": "included_limit", "text": "1 fan, 3 light, 2 nos. 5A plug, 1 no. 16A AC point (master bedroom only)" },
+            "celestia": { "status": "included_limit", "text": "1 fan, 3 light, 2 nos. 5A plug, 1 no. 16A AC point (master bedroom only, per floor)" },
+            "infinity": { "status": "included_limit", "text": "1 fan, 3 light, 2 nos. 5A plug, 1 no. 16A AC point (all bedrooms)" }
+          }
+        },
+        {
+          "id": "el-kitchen-utility",
+          "label": "Kitchen & utility",
+          "sublabel": "Quantities are maximums",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "2 light, 1 nos. 15A and 3 nos. 5A plug points for fridge, mixer, water purifier" },
+            "horizon": { "status": "included_limit", "text": "2 light, 1 nos. 15A and 3 nos. 5A plug points for fridge, mixer, water purifier, exhaust fan" },
+            "skyline": { "status": "included_limit", "text": "2 light, 2 nos. 15A and 3 nos. 5A plug points for fridge, mixer, washing machine, microwave, water purifier, exhaust fan" },
+            "zenith": { "status": "included_limit", "text": "2 light, 2 nos. 15A and 3 nos. 5A plug points for fridge, mixer, washing machine, microwave, water purifier, exhaust fan, dishwasher" },
+            "skyline-living": { "status": "included_limit", "text": "2 light, 2 nos. 15A and 3 nos. 5A plug points for fridge, mixer, washing machine, microwave, water purifier, exhaust fan" },
+            "zenith-living": { "status": "included_limit", "text": "2 light, 2 nos. 15A and 3 nos. 5A plug points for fridge, mixer, washing machine, microwave, water purifier, exhaust fan, dishwasher" },
+            "celestia": { "status": "included_limit", "text": "3 light, 4 nos. 15A and 3 nos. 5A plug points for fridge, mixer, washing machine, microwave, water purifier, exhaust fan, dishwasher" },
+            "infinity": { "status": "included_limit", "text": "3 light, 4 nos. 15A and 3 nos. 5A plug points for fridge, mixer, washing machine, microwave, water purifier, exhaust fan, dishwasher" }
+          }
+        },
+        {
+          "id": "el-bathroom",
+          "label": "Bathroom",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "1 light, 1 no. 5A plug for exhaust fan" },
+            "horizon": { "status": "included_limit", "text": "1 light, 1 no. 5A plug for exhaust fan" },
+            "skyline": { "status": "included_limit", "text": "Up to 2 light, 1 geyser, 1 no. 5A plug for exhaust fan" },
+            "zenith": { "status": "included_limit", "text": "Up to 2 light, 1 geyser, 1 no. 5A plug for exhaust fan" },
+            "skyline-living": { "status": "included_limit", "text": "Up to 2 light, 1 geyser, 1 no. 5A plug for exhaust fan" },
+            "zenith-living": { "status": "included_limit", "text": "Up to 2 light, 1 geyser, 1 no. 5A plug for exhaust fan" },
+            "celestia": { "status": "included_limit", "text": "Up to 2 light, 1 geyser, 2 nos. 5A plugs for exhaust fan" },
+            "infinity": { "status": "included_limit", "text": "Up to 2 light, 1 geyser, 2 nos. 5A plugs for exhaust fan" }
+          }
+        },
+        {
+          "id": "el-2way-switch",
+          "label": "2-way switch",
+          "sublabel": "1 light point each",
+          "values": {
+            "daybreak": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "horizon": { "status": "included", "text": "Master bedroom and living room" },
+            "skyline": { "status": "included", "text": "Each room, living room and internal staircase" },
+            "zenith": { "status": "included", "text": "Each room, living room and internal staircase" },
+            "skyline-living": { "status": "included", "text": "Each room, living room and internal staircase" },
+            "zenith-living": { "status": "included", "text": "Each room, living room and internal staircase" },
+            "celestia": { "status": "included", "text": "Each room, living room, internal and external staircases" },
+            "infinity": { "status": "included", "text": "Each room, living room, internal and external staircases" }
+          }
+        },
+        {
+          "id": "el-calling-bell",
+          "label": "Calling bell",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "One provision per project" },
+            "horizon": { "status": "included_limit", "text": "One provision per project" },
+            "skyline": { "status": "included_limit", "text": "One provision per house" },
+            "zenith": { "status": "included_limit", "text": "One provision per house" },
+            "skyline-living": { "status": "included_limit", "text": "One provision per house" },
+            "zenith-living": { "status": "included_limit", "text": "One provision per house" },
+            "celestia": { "status": "included_limit", "text": "One provision per house" },
+            "infinity": { "status": "included_limit", "text": "One provision per house" }
+          }
+        },
+        {
+          "id": "el-corridor-parking",
+          "label": "Corridor, passage, portico, parking",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "Up to 2 light points" },
+            "horizon": { "status": "included_limit", "text": "Up to 2 light points" },
+            "skyline": { "status": "included_limit", "text": "Up to 4 light points" },
+            "zenith": { "status": "included_limit", "text": "Up to 4 light points" },
+            "skyline-living": { "status": "included", "text": "As per design" },
+            "zenith-living": { "status": "included", "text": "As per design" },
+            "celestia": { "status": "included", "text": "As per design" },
+            "infinity": { "status": "included", "text": "As per design" }
+          }
+        },
+        {
+          "id": "el-switches-plates",
+          "label": "Switches & plates",
+          "values": {
+            "daybreak": { "status": "included", "text": "Hifi or equivalent" },
+            "horizon": { "status": "included", "text": "Hifi or equivalent" },
+            "skyline": { "status": "included", "text": "Hifi, GM Cuba or equivalent (basic models)" },
+            "zenith": { "status": "included", "text": "Legrand, Anchor or equivalent (basic models)" },
+            "skyline-living": { "status": "included", "text": "Hifi, GM Cuba or equivalent (basic models)" },
+            "zenith-living": { "status": "included", "text": "Legrand, Anchor or equivalent (basic models)" },
+            "celestia": { "status": "included", "text": "Legrand / ABB or equivalent" },
+            "infinity": { "status": "conditional", "text": "Legrand / ABB (touch-screen switch provision only)" }
+          }
+        },
+        {
+          "id": "el-copper-wires",
+          "label": "Copper wires",
+          "values": {
+            "daybreak": { "status": "included", "text": "Maharaj, Orbit, KEI or equivalent" },
+            "horizon": { "status": "included", "text": "Maharaj, Orbit, KEI or equivalent" },
+            "skyline": { "status": "included", "text": "Anchor / Polycab regular / Finolex Silver or equivalent" },
+            "zenith": { "status": "included", "text": "Anchor / Polycab regular / Finolex Silver or equivalent" },
+            "skyline-living": { "status": "included", "text": "Fireproof: Anchor / Polycab regular / Finolex Silver or equivalent" },
+            "zenith-living": { "status": "included", "text": "Fireproof: Anchor / Polycab regular / Finolex Silver or equivalent" },
+            "celestia": { "status": "included", "text": "Fireproof: Finolex Gold / Polycab Green / Havells or equivalent" },
+            "infinity": { "status": "included", "text": "Fireproof: Finolex Gold / Polycab Green / Havells or equivalent" }
+          }
+        },
+        {
+          "id": "el-db-mcb",
+          "label": "Main DB & MCB",
+          "values": {
+            "daybreak": { "status": "included", "text": "IndoAsian, Great White or equivalent" },
+            "horizon": { "status": "included", "text": "IndoAsian, Great White or equivalent" },
+            "skyline": { "status": "included", "text": "Anchor / Siemens or equivalent" },
+            "zenith": { "status": "included", "text": "ABB / Schneider / Legrand or equivalent" },
+            "skyline-living": { "status": "included", "text": "IndoAsian / Siemens or equivalent" },
+            "zenith-living": { "status": "included", "text": "ABB / Schneider / Legrand or equivalent" },
+            "celestia": { "status": "included", "text": "ABB / Schneider / Legrand" },
+            "infinity": { "status": "included", "text": "ABB / Schneider / Legrand" }
+          }
+        },
+        {
+          "id": "el-earthing-pit",
+          "label": "Earthing pit",
+          "values": {
+            "daybreak": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "horizon": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "skyline": { "status": "included_limit", "text": "One pit" },
+            "zenith": { "status": "included_limit", "text": "One pit" },
+            "skyline-living": { "status": "included_limit", "text": "One pit" },
+            "zenith-living": { "status": "included_limit", "text": "One pit" },
+            "celestia": { "status": "included_limit", "text": "Two pits" },
+            "infinity": { "status": "included_limit", "text": "Two pits" }
+          }
+        },
+        {
+          "id": "el-external",
+          "label": "External electrification",
+          "sublabel": "Within boundary",
+          "values": {
+            "daybreak": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "horizon": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "skyline": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "zenith": { "status": "included", "text": "Included: compound, elevation and setback light points" },
+            "skyline-living": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "zenith-living": { "status": "included", "text": "Included: compound, elevation and setback light points" },
+            "celestia": { "status": "included", "text": "Included: compound, elevation and setback light points" },
+            "infinity": { "status": "included", "text": "Included: compound, elevation and setback light points" }
+          }
+        },
+        {
+          "id": "el-ev-charging",
+          "label": "EV charging point",
+          "sublabel": "In parking area",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "One electric bike charging point" },
+            "horizon": { "status": "included_limit", "text": "One electric bike charging point" },
+            "skyline": { "status": "included_limit", "text": "One electric bike charging point" },
+            "zenith": { "status": "included_limit", "text": "One electric car charging point" },
+            "skyline-living": { "status": "included_limit", "text": "One electric bike charging point" },
+            "zenith-living": { "status": "included_limit", "text": "One electric car charging point" },
+            "celestia": { "status": "included_limit", "text": "One electric car charging point" },
+            "infinity": { "status": "included_limit", "text": "One electric car and bike charging point" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "home-automation",
+      "title": "Home automation",
+      "note": null,
+      "items": [
+        {
+          "id": "ha-automation",
+          "label": "Home automation",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "zenith": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "skyline-living": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "zenith-living": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "celestia": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "infinity": { "status": "conditional", "text": "Provision included (light fixtures only)", "tooltip": "Covers automation provision for light fixtures only; devices/fixtures are excluded." }
+          }
+        },
+        {
+          "id": "ha-digital-switches",
+          "label": "Digital switches",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "zenith": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "skyline-living": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "zenith-living": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "celestia": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "infinity": { "status": "included", "text": "Provision included" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "plumbing",
+      "title": "Plumbing",
+      "note": null,
+      "items": [
+        {
+          "id": "pl-pipes",
+          "label": "Pipes",
+          "values": {
+            "daybreak": { "status": "included", "text": "Class B CPVC (4 kg) pipes: Ashirvad / Supreme / Astral or equivalent" },
+            "horizon": { "status": "included", "text": "Class B CPVC (4 kg) pipes: Ashirvad / Supreme / Astral or equivalent" },
+            "skyline": { "status": "included", "text": "Class B CPVC (4 kg) pipes: Ashirvad / Supreme / Astral or equivalent" },
+            "zenith": { "status": "included", "text": "Class B CPVC (4 kg) pipes: Ashirvad / Supreme / Astral or equivalent" },
+            "skyline-living": { "status": "included", "text": "Class B CPVC (4 kg) pipes: Ashirvad / Supreme / Astral or equivalent" },
+            "zenith-living": { "status": "included", "text": "Class B CPVC (4 kg) pipes: Ashirvad / Supreme / Astral or equivalent" },
+            "celestia": { "status": "included", "text": "Class B CPVC (4 kg) pipes: Ashirvad / Supreme / Astral or equivalent" },
+            "infinity": { "status": "included", "text": "Class B CPVC (4 kg) pipes: Ashirvad / Supreme / Astral or equivalent" }
+          }
+        },
+        {
+          "id": "pl-drainage",
+          "label": "Drainage lines",
+          "values": {
+            "daybreak": { "status": "included", "text": "Separate sewage and drainage lines up to IC chambers" },
+            "horizon": { "status": "included", "text": "Separate sewage and drainage lines up to IC chambers" },
+            "skyline": { "status": "included", "text": "Separate sewage and drainage lines up to IC chambers" },
+            "zenith": { "status": "included", "text": "Separate sewage and drainage lines up to IC chambers" },
+            "skyline-living": { "status": "included", "text": "Separate sewage and drainage lines up to IC chambers" },
+            "zenith-living": { "status": "included", "text": "Separate sewage and drainage lines up to IC chambers" },
+            "celestia": { "status": "included", "text": "Separate sewage and drainage lines up to IC chambers" },
+            "infinity": { "status": "included", "text": "Separate sewage and drainage lines up to IC chambers" }
+          }
+        },
+        {
+          "id": "pl-water-supply",
+          "label": "Water supply",
+          "values": {
+            "daybreak": { "status": "included", "text": "Internal and external water supply provided, within the boundary" },
+            "horizon": { "status": "included", "text": "Internal and external water supply provided, within the boundary" },
+            "skyline": { "status": "included", "text": "Internal and external water supply provided, within the boundary" },
+            "zenith": { "status": "included", "text": "Internal and external water supply provided, within the boundary" },
+            "skyline-living": { "status": "included", "text": "Internal and external water supply provided, within the boundary" },
+            "zenith-living": { "status": "included", "text": "Internal and external water supply provided, within the boundary" },
+            "celestia": { "status": "included", "text": "Internal and external water supply provided, within the boundary" },
+            "infinity": { "status": "included", "text": "Internal and external water supply provided, within the boundary" }
+          }
+        },
+        {
+          "id": "pl-water-connection",
+          "label": "Water connection",
+          "values": {
+            "daybreak": { "status": "included", "text": "Provision for inlet connection from the plinth to the sump wall" },
+            "horizon": { "status": "included", "text": "Provision for inlet connection from the plinth to the sump wall" },
+            "skyline": { "status": "included", "text": "Provision for inlet connection from the plinth to the sump wall" },
+            "zenith": { "status": "included", "text": "Provision for inlet connection from the plinth to the sump wall" },
+            "skyline-living": { "status": "included", "text": "Provision for inlet connection from the plinth to the sump wall" },
+            "zenith-living": { "status": "included", "text": "Provision for inlet connection from the plinth to the sump wall" },
+            "celestia": { "status": "included", "text": "Provision for inlet connection from the plinth to the sump wall" },
+            "infinity": { "status": "included", "text": "Provision for inlet connection from the plinth to the sump wall" }
+          }
+        },
+        {
+          "id": "pl-external-pipes",
+          "label": "External pipes",
+          "values": {
+            "daybreak": { "status": "included", "text": "Fixed on raised clamps" },
+            "horizon": { "status": "included", "text": "Fixed on raised clamps" },
+            "skyline": { "status": "included", "text": "Fixed on raised clamps" },
+            "zenith": { "status": "included", "text": "Fixed on raised clamps" },
+            "skyline-living": { "status": "included", "text": "Fixed on raised clamps" },
+            "zenith-living": { "status": "included", "text": "Fixed on raised clamps" },
+            "celestia": { "status": "included", "text": "Fixed on raised clamps" },
+            "infinity": { "status": "included", "text": "Fixed on raised clamps" }
+          }
+        },
+        {
+          "id": "pl-solar-geyser",
+          "label": "Solar & geyser",
+          "values": {
+            "daybreak": { "status": "included", "text": "Geyser provision" },
+            "horizon": { "status": "included", "text": "Geyser provision" },
+            "skyline": { "status": "included", "text": "Solar / geyser provision" },
+            "zenith": { "status": "included", "text": "Solar / geyser provision" },
+            "skyline-living": { "status": "included", "text": "Solar / geyser provision" },
+            "zenith-living": { "status": "included", "text": "Solar / geyser provision" },
+            "celestia": { "status": "included", "text": "Solar / geyser provision" },
+            "infinity": { "status": "included", "text": "Solar / geyser provision" }
+          }
+        },
+        {
+          "id": "pl-overhead-tank",
+          "label": "Overhead tank",
+          "sublabel": "PVC, Ashirvad or equivalent",
+          "values": {
+            "daybreak": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "horizon": { "status": "included_limit", "text": "1,000 L; basic price ₹7/L" },
+            "skyline": { "status": "included_limit", "text": "1,000 L; basic price ₹7.25/L" },
+            "zenith": { "status": "included_limit", "text": "1,000 L; basic price ₹7.50/L" },
+            "skyline-living": { "status": "included_limit", "text": "1,000 L; basic price ₹7.25/L" },
+            "zenith-living": { "status": "included_limit", "text": "1,000 L; basic price ₹7.50/L" },
+            "celestia": { "status": "included_limit", "text": "1,000 L; basic price ₹7.75/L" },
+            "infinity": { "status": "included_limit", "text": "1,000 L; basic price ₹8/L" }
+          }
+        },
+        {
+          "id": "pl-cold-hot-lines",
+          "label": "Cold & hot water lines",
+          "values": {
+            "daybreak": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "horizon": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "skyline": { "status": "conditional", "text": "Separate hot and cold lines for the kitchen sink, owner's house only" },
+            "zenith": { "status": "conditional", "text": "Separate hot and cold lines for the kitchen sink, owner's house only" },
+            "skyline-living": { "status": "conditional", "text": "Separate hot and cold lines for the kitchen sink, owner's house only" },
+            "zenith-living": { "status": "conditional", "text": "Separate hot and cold lines for the kitchen sink, owner's house only" },
+            "celestia": { "status": "conditional", "text": "Separate hot and cold lines for the kitchen sink, owner's house only" },
+            "infinity": { "status": "conditional", "text": "Separate hot and cold lines for the kitchen sink, owner's house only" }
+          }
+        },
+        {
+          "id": "pl-ic-chambers",
+          "label": "IC chambers",
+          "values": {
+            "daybreak": { "status": "conditional", "text": "Inspection chambers and sewage outlet up to the site boundary, if measurements are considered for the site area" },
+            "horizon": { "status": "conditional", "text": "Inspection chambers and sewage outlet up to the site boundary, if measurements are considered for the site area" },
+            "skyline": { "status": "conditional", "text": "Inspection chambers and sewage outlet up to the site boundary, if measurements are considered for the site area" },
+            "zenith": { "status": "conditional", "text": "Inspection chambers and sewage outlet up to the site boundary, if measurements are considered for the site area" },
+            "skyline-living": { "status": "conditional", "text": "Inspection chambers and sewage outlet up to the site boundary, if measurements are considered for the site area" },
+            "zenith-living": { "status": "conditional", "text": "Inspection chambers and sewage outlet up to the site boundary, if measurements are considered for the site area" },
+            "celestia": { "status": "conditional", "text": "Inspection chambers and sewage outlet up to the site boundary, if measurements are considered for the site area" },
+            "infinity": { "status": "conditional", "text": "Inspection chambers and sewage outlet up to the site boundary, if measurements are considered for the site area" }
+          }
+        },
+        {
+          "id": "pl-toilet-area",
+          "label": "Toilet area",
+          "sublabel": "Per 1,200 sqft of built-up area; larger is extra",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "Up to 48 sqft washroom" },
+            "horizon": { "status": "included_limit", "text": "Up to 48 sqft washroom" },
+            "skyline": { "status": "included_limit", "text": "Up to 56 sqft washroom" },
+            "zenith": { "status": "included_limit", "text": "Up to 56 sqft washroom" },
+            "skyline-living": { "status": "included_limit", "text": "Up to 56 sqft washroom" },
+            "zenith-living": { "status": "included_limit", "text": "Up to 56 sqft washroom" },
+            "celestia": { "status": "included_limit", "text": "Up to 65 sqft washroom" },
+            "infinity": { "status": "included_limit", "text": "Up to 65 sqft washroom" }
+          }
+        },
+        {
+          "id": "pl-chamber-covers",
+          "label": "Chamber covers",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "Sump: GI cover up to ₹1,500. IC: concrete slab" },
+            "horizon": { "status": "included_limit", "text": "Sump: GI cover up to ₹2,000. IC: concrete slab" },
+            "skyline": { "status": "included_limit", "text": "Sump: GI cover up to ₹2,500. IC: concrete slab" },
+            "zenith": { "status": "included_limit", "text": "Sump: FRP cover up to ₹2,750. IC: FRP covers up to ₹600" },
+            "skyline-living": { "status": "included_limit", "text": "Sump: GI cover up to ₹2,500. IC: concrete slab" },
+            "zenith-living": { "status": "included_limit", "text": "Sump: FRP cover up to ₹2,750. IC: FRP covers up to ₹600" },
+            "celestia": { "status": "included_limit", "text": "Sump: FRP cover up to ₹3,250. IC: FRP covers up to ₹650" },
+            "infinity": { "status": "included_limit", "text": "Sump: FRP cover up to ₹3,500. IC: FRP covers up to ₹700" }
+          }
+        },
+        {
+          "id": "pl-rainwater-pit",
+          "label": "Rainwater harvesting pit",
+          "values": {
+            "daybreak": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "horizon": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "skyline": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "zenith": { "status": "included", "text": "Percolation pit for groundwater recharge" },
+            "skyline-living": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "zenith-living": { "status": "included", "text": "Percolation pit for groundwater recharge" },
+            "celestia": { "status": "included", "text": "Percolation pit for groundwater recharge" },
+            "infinity": { "status": "included", "text": "Percolation pit for groundwater recharge" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "plumbing-fittings",
+      "title": "Plumbing fittings",
+      "note": null,
+      "items": [
+        {
+          "id": "pf-kitchen-accessories",
+          "label": "Kitchen accessories",
+          "sublabel": "Sink with accessories such as faucet",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "SS sink; up to ₹3,500" },
+            "horizon": { "status": "included_limit", "text": "SS / granite / Carysil sink; up to ₹4,500" },
+            "skyline": { "status": "included_limit", "text": "SS / granite / Carysil sink; up to ₹5,000" },
+            "zenith": { "status": "included_limit", "text": "SS / granite / Carysil sink; up to ₹7,000" },
+            "skyline-living": { "status": "included_limit", "text": "SS / granite / Carysil sink; up to ₹5,000" },
+            "zenith-living": { "status": "included_limit", "text": "SS / granite / Carysil sink; up to ₹7,000" },
+            "celestia": { "status": "included_limit", "text": "SS / granite / Carysil sink; up to ₹10,000" },
+            "infinity": { "status": "included_limit", "text": "SS / granite / Carysil sink; up to ₹11,000" }
+          }
+        },
+        {
+          "id": "pf-cp-sanitary",
+          "label": "CP & sanitary fixtures",
+          "sublabel": "Washbasin, WC, taps, wall mixer, diverter, towel rod, mirror, bottle trap, gratings, etc., as per client's requirements",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "Up to ₹11,000 per attached bathroom; ₹6,000 per powder or common room" },
+            "horizon": { "status": "included_limit", "text": "Up to ₹18,000 per attached bathroom; ₹8,000 per powder or common room" },
+            "skyline": { "status": "included_limit", "text": "Up to ₹25,000 per attached bathroom; ₹8,000 per powder or common room" },
+            "zenith": { "status": "included_limit", "text": "Up to ₹28,000 per attached bathroom; ₹10,000 per powder or common room" },
+            "skyline-living": { "status": "included_limit", "text": "Up to ₹25,000 per attached bathroom; ₹8,000 per powder or common room" },
+            "zenith-living": { "status": "included_limit", "text": "Up to ₹28,000 per attached bathroom; ₹10,000 per powder or common room" },
+            "celestia": { "status": "included_limit", "text": "Up to ₹30,000 per attached bathroom; ₹12,000 per powder or common room" },
+            "infinity": { "status": "included_limit", "text": "Up to ₹35,000 per attached bathroom; ₹15,000 per powder or common room" }
+          }
+        },
+        {
+          "id": "pf-glass-cubicle",
+          "label": "Glass cubicle",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "not_included", "text": "Not included" },
+            "zenith": { "status": "not_included", "text": "Not included" },
+            "skyline-living": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "zenith-living": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "celestia": { "status": "conditional", "text": "One bathroom, if built-up area exceeds 3,500 sqft", "tooltip": "Included only when total built-up area strictly exceeds 3,500 sqft." },
+            "infinity": { "status": "conditional", "text": "One bathroom, if built-up area exceeds 3,500 sqft", "tooltip": "Included only when total built-up area strictly exceeds 3,500 sqft." }
+          }
+        },
+        {
+          "id": "pf-bathtub",
+          "label": "Bathtub",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "not_included", "text": "Not included" },
+            "zenith": { "status": "not_included", "text": "Not included" },
+            "skyline-living": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "zenith-living": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "celestia": { "status": "conditional", "text": "Jacuzzi or bathtub worth ₹40,000 per project, with installation, if built-up area exceeds 4,500 sqft", "tooltip": "Included only when total built-up area strictly exceeds 4,500 sqft." },
+            "infinity": { "status": "conditional", "text": "Jacuzzi or bathtub worth ₹50,000 per project, with installation, if built-up area exceeds 4,500 sqft", "tooltip": "Included only when total built-up area strictly exceeds 4,500 sqft." }
+          }
+        }
+      ]
+    },
+    {
+      "id": "doors",
+      "title": "Doors",
+      "note": "The cost of door frames and shutters includes planing, rebate, making, transport, all applicable taxes, installation and other necessary fittings.",
+      "items": [
+        {
+          "id": "dr-main",
+          "label": "Main door",
+          "sublabel": "Per door, with hardware and installation",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "Readymade frame and shutter, up to ₹15,000" },
+            "horizon": { "status": "included_limit", "text": "Readymade frame and shutter, up to ₹25,000" },
+            "skyline": { "status": "included_limit", "text": "Teak wood frame and shutter, up to ₹40,000" },
+            "zenith": { "status": "included_limit", "text": "Teak wood frame and shutter, up to ₹50,000" },
+            "skyline-living": { "status": "included_limit", "text": "Teak wood frame and shutter, up to ₹40,000" },
+            "zenith-living": { "status": "included_limit", "text": "Teak wood frame and shutter, up to ₹50,000" },
+            "celestia": { "status": "included_limit", "text": "Teak wood frame and shutter, up to ₹60,000" },
+            "infinity": { "status": "included_limit", "text": "Teak wood frame and shutter, up to ₹90,000" }
+          }
+        },
+        {
+          "id": "dr-pooja",
+          "label": "Pooja door",
+          "sublabel": "Per door, with hardware and installation",
+          "values": {
+            "daybreak": { "status": "not_included", "text": "Not included" },
+            "horizon": { "status": "not_included", "text": "Not included" },
+            "skyline": { "status": "included_limit", "text": "Teak wood frame and shutter, up to ₹30,000" },
+            "zenith": { "status": "included_limit", "text": "Teak wood frame and shutter, up to ₹40,000" },
+            "skyline-living": { "status": "included_limit", "text": "Teak wood frame and shutter, up to ₹30,000" },
+            "zenith-living": { "status": "included_limit", "text": "Teak wood frame and shutter, up to ₹40,000" },
+            "celestia": { "status": "included_limit", "text": "Teak wood frame and shutter, up to ₹50,000" },
+            "infinity": { "status": "included_limit", "text": "Teak wood frame and shutter, up to ₹60,000" }
+          }
+        },
+        {
+          "id": "dr-main-pooja-finish",
+          "label": "Main & pooja door finish",
+          "values": {
+            "daybreak": { "status": "included", "text": "Painted main door" },
+            "horizon": { "status": "included", "text": "Painted main door" },
+            "skyline": { "status": "included", "text": "Main door as above; pooja door hand polished" },
+            "zenith": { "status": "included", "text": "Main door as above; pooja door in PU spray finish" },
+            "skyline-living": { "status": "included", "text": "Main door as above; pooja door hand polished" },
+            "zenith-living": { "status": "included", "text": "Main door as above; pooja door in PU spray finish" },
+            "celestia": { "status": "included", "text": "Main door as above; pooja door in PU spray finish" },
+            "infinity": { "status": "included", "text": "Main door as above; pooja door in PU spray finish" }
+          }
+        },
+        {
+          "id": "dr-internal-main",
+          "label": "Internal doors: main house",
+          "sublabel": "Sal wood frame with flush shutter; per door, with hardware and installation",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "Up to ₹6,000" },
+            "horizon": { "status": "included_limit", "text": "Up to ₹7,500" },
+            "skyline": { "status": "included_limit", "text": "Up to ₹10,000" },
+            "zenith": { "status": "included_limit", "text": "Up to ₹11,000" },
+            "skyline-living": { "status": "included_limit", "text": "Up to ₹10,000" },
+            "zenith-living": { "status": "included_limit", "text": "Up to ₹11,000" },
+            "celestia": { "status": "included_limit", "text": "Up to ₹13,000" },
+            "infinity": { "status": "included_limit", "text": "Up to ₹18,000" }
+          }
+        },
+        {
+          "id": "dr-internal-finish",
+          "label": "Internal door finish",
+          "values": {
+            "daybreak": { "status": "included", "text": "Painted frame and shutters" },
+            "horizon": { "status": "included", "text": "Painted frame and shutters" },
+            "skyline": { "status": "included", "text": "Painted frame and shutters" },
+            "zenith": { "status": "included", "text": "Painted frame and shutters" },
+            "skyline-living": { "status": "included", "text": "Painted frame and shutters" },
+            "zenith-living": { "status": "included", "text": "Painted frame and shutters" },
+            "celestia": { "status": "included", "text": "Hand polish" },
+            "infinity": { "status": "included", "text": "Hand polish" }
+          }
+        },
+        {
+          "id": "dr-bathroom",
+          "label": "Bathroom doors",
+          "sublabel": "Frame and shutter; per door, with hardware and installation",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "Up to ₹2,500" },
+            "horizon": { "status": "included_limit", "text": "Up to ₹3,500" },
+            "skyline": { "status": "included_limit", "text": "Up to ₹5,000" },
+            "zenith": { "status": "included_limit", "text": "Up to ₹6,000" },
+            "skyline-living": { "status": "included_limit", "text": "Up to ₹5,000" },
+            "zenith-living": { "status": "included_limit", "text": "Up to ₹6,000" },
+            "celestia": { "status": "included_limit", "text": "Up to ₹10,000" },
+            "infinity": { "status": "included_limit", "text": "Up to ₹12,000" }
+          }
+        },
+        {
+          "id": "dr-where-applies",
+          "label": "Where this applies",
+          "values": {
+            "daybreak": { "status": "conditional", "text": "The main door specification applies only to a residential duplex or owner's house of more than 2,000 sqft" },
+            "horizon": { "status": "conditional", "text": "The main door specification applies only to a residential duplex or owner's house of more than 2,000 sqft" },
+            "skyline": { "status": "conditional", "text": "The main door specification applies only to a residential duplex or owner's house of more than 2,000 sqft" },
+            "zenith": { "status": "conditional", "text": "The main door specification applies only to a residential duplex or owner's house of more than 2,000 sqft" },
+            "skyline-living": { "status": "conditional", "text": "The main door specification applies only to a residential duplex or owner's house of more than 2,000 sqft" },
+            "zenith-living": { "status": "conditional", "text": "The main door specification applies only to a residential duplex or owner's house of more than 2,000 sqft" },
+            "celestia": { "status": "conditional", "text": "The main door specification applies only to a residential duplex or owner's house of more than 2,000 sqft" },
+            "infinity": { "status": "conditional", "text": "The main door specification applies only to a residential duplex or owner's house of more than 2,000 sqft" }
+          }
+        },
+        {
+          "id": "dr-rental-main",
+          "label": "Rental units: main door",
+          "sublabel": "Membrane or flush door; flush door cost per door",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "₹10,000" },
+            "horizon": { "status": "included_limit", "text": "₹10,000" },
+            "skyline": { "status": "included_limit", "text": "₹20,000" },
+            "zenith": { "status": "included_limit", "text": "₹25,000" },
+            "skyline-living": { "status": "included_limit", "text": "Up to ₹20,000" },
+            "zenith-living": { "status": "included_limit", "text": "Up to ₹25,000" },
+            "celestia": { "status": "included_limit", "text": "Main and pooja door, up to ₹30,000" },
+            "infinity": { "status": "included_limit", "text": "Main and pooja door, up to ₹45,000" }
+          }
+        },
+        {
+          "id": "dr-rental-internal",
+          "label": "Rental units: internal door",
+          "sublabel": "Membrane or flush door; flush door cost per door",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "₹5,000" },
+            "horizon": { "status": "included_limit", "text": "₹6,000" },
+            "skyline": { "status": "included_limit", "text": "₹7,500" },
+            "zenith": { "status": "included_limit", "text": "₹8,000" },
+            "skyline-living": { "status": "included_limit", "text": "₹7,500" },
+            "zenith-living": { "status": "included_limit", "text": "₹8,000" },
+            "celestia": { "status": "included_limit", "text": "₹10,000" },
+            "infinity": { "status": "included_limit", "text": "₹13,000" }
+          }
+        },
+        {
+          "id": "dr-rental-internal-finish",
+          "label": "Rental units: internal door finish",
+          "values": {
+            "daybreak": { "status": "included", "text": "Painted frame and shutters" },
+            "horizon": { "status": "included", "text": "Painted frame and shutters" },
+            "skyline": { "status": "included", "text": "Painted frame and shutters" },
+            "zenith": { "status": "included", "text": "Painted frame and shutters" },
+            "skyline-living": { "status": "included", "text": "Painted frame and shutters" },
+            "zenith-living": { "status": "included", "text": "Painted frame and shutters" },
+            "celestia": { "status": "included", "text": "Hand polish" },
+            "infinity": { "status": "included", "text": "Hand polish" }
+          }
+        },
+        {
+          "id": "dr-rental-bathroom",
+          "label": "Rental units: bathroom door",
+          "sublabel": "Frame and shutter; per door, with hardware and installation",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "Up to ₹1,500" },
+            "horizon": { "status": "included_limit", "text": "Up to ₹2,500" },
+            "skyline": { "status": "included_limit", "text": "Up to ₹4,000" },
+            "zenith": { "status": "included_limit", "text": "Up to ₹5,000" },
+            "skyline-living": { "status": "included_limit", "text": "Up to ₹4,000" },
+            "zenith-living": { "status": "included_limit", "text": "Up to ₹5,000" },
+            "celestia": { "status": "included_limit", "text": "Up to ₹8,000" },
+            "infinity": { "status": "included_limit", "text": "Up to ₹10,000" }
+          }
+        },
+        {
+          "id": "dr-terrace-utility",
+          "label": "Terrace & utility doors",
+          "sublabel": "Owner's house only; with shutters, hardware and installation",
+          "values": {
+            "daybreak": { "status": "charged_additionally", "text": "Not included; charged at actuals if required" },
+            "horizon": { "status": "included_limit", "text": "Up to ₹4,000" },
+            "skyline": { "status": "included_limit", "text": "Up to ₹5,000" },
+            "zenith": { "status": "included_limit", "text": "Up to ₹6,000" },
+            "skyline-living": { "status": "included_limit", "text": "Up to ₹5,000" },
+            "zenith-living": { "status": "included_limit", "text": "Up to ₹6,000" },
+            "celestia": { "status": "included_limit", "text": "Up to ₹10,000" },
+            "infinity": { "status": "included_limit", "text": "Up to ₹12,000" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "windows",
+      "title": "Windows",
+      "note": "The same cost inclusions as for doors apply to windows. Sliding doors are counted under the window budget.",
+      "items": [
+        {
+          "id": "wn-type",
+          "label": "Window type",
+          "values": {
+            "daybreak": { "status": "included", "text": "Aluminium, 5 mm clear glass, 2 tracks, MS safety grills" },
+            "horizon": { "status": "included", "text": "Aluminium, 5 mm clear glass, 2 tracks, MS safety grills" },
+            "skyline": { "status": "included", "text": "UPVC, 5 mm clear glass, 2.5 tracks, MS grills" },
+            "zenith": { "status": "included", "text": "UPVC, 5 mm clear glass, 2.5 tracks, MS grills" },
+            "skyline-living": { "status": "included", "text": "UPVC, 5 mm clear glass, 2.5 tracks, MS grills" },
+            "zenith-living": { "status": "included", "text": "UPVC, 5 mm clear glass, 2.5 tracks, MS grills" },
+            "celestia": { "status": "included", "text": "UPVC, 5 mm clear glass, 2.5 tracks, MS grills. Wooden: teak frame (5\"×3\") and 1.5\" teak shutter with clear glass and grill rods" },
+            "infinity": { "status": "included", "text": "UPVC, 5 mm clear glass, 2.5 tracks, MS grills. Wooden: teak frame (5\"×3\") and 1.5\" teak shutter with clear glass and grill rods" }
+          }
+        },
+        {
+          "id": "wn-basic-price",
+          "label": "Basic price",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "Aluminium with MS safety grill, ₹330/sqft" },
+            "horizon": { "status": "included_limit", "text": "Aluminium with MS safety grill, ₹350/sqft" },
+            "skyline": { "status": "included_limit", "text": "UPVC with MS grill, ₹500/sqft" },
+            "zenith": { "status": "included_limit", "text": "UPVC with MS grill, ₹550/sqft" },
+            "skyline-living": { "status": "included_limit", "text": "UPVC with MS grill, ₹500/sqft" },
+            "zenith-living": { "status": "included_limit", "text": "UPVC with MS grill, ₹550/sqft" },
+            "celestia": { "status": "included_limit", "text": "Wooden-finish UPVC with MS grill, or wooden, up to ₹700/sqft with hardware and installation. Internal side polished" },
+            "infinity": { "status": "included_limit", "text": "Wooden-finish UPVC with MS grill, or wooden, up to ₹800/sqft with hardware and installation. Internal side polished" }
+          }
+        },
+        {
+          "id": "wn-opening-pct",
+          "label": "Percentage of opening",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "6% of carpet area" },
+            "horizon": { "status": "included_limit", "text": "7% of carpet area" },
+            "skyline": { "status": "included_limit", "text": "8% of carpet area" },
+            "zenith": { "status": "included_limit", "text": "10% of carpet area" },
+            "skyline-living": { "status": "included_limit", "text": "8% of carpet area" },
+            "zenith-living": { "status": "included_limit", "text": "10% of carpet area" },
+            "celestia": { "status": "included_limit", "text": "11% of carpet area" },
+            "infinity": { "status": "included_limit", "text": "12% of carpet area" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "compound-walls",
+      "title": "Compound walls",
+      "note": "Built only where the setback is 2 ft or more.",
+      "items": [
+        {
+          "id": "cw-wall",
+          "label": "Compound wall",
+          "values": {
+            "daybreak": { "status": "included", "text": "Solid block walls, 4\" thick" },
+            "horizon": { "status": "included", "text": "Solid block walls, 4\" thick" },
+            "skyline": { "status": "included", "text": "Solid block walls, 4\" thick" },
+            "zenith": { "status": "included", "text": "Solid block walls, 4\" thick" },
+            "skyline-living": { "status": "included", "text": "Solid block walls, 4\" thick" },
+            "zenith-living": { "status": "included", "text": "Solid block walls, 4\" thick" },
+            "celestia": { "status": "included", "text": "Solid block walls, 4\" thick" },
+            "infinity": { "status": "included", "text": "Solid block walls, 4\" thick" }
+          }
+        },
+        {
+          "id": "cw-ssm",
+          "label": "SSM work",
+          "values": {
+            "daybreak": { "status": "included", "text": "Size stone masonry along the site's perimeter, as per its dimensions" },
+            "horizon": { "status": "included", "text": "Size stone masonry along the site's perimeter, as per its dimensions" },
+            "skyline": { "status": "included", "text": "Size stone masonry along the site's perimeter, as per its dimensions" },
+            "zenith": { "status": "included", "text": "Size stone masonry along the site's perimeter, as per its dimensions" },
+            "skyline-living": { "status": "included", "text": "Size stone masonry along the site's perimeter, as per its dimensions" },
+            "zenith-living": { "status": "included", "text": "Size stone masonry along the site's perimeter, as per its dimensions" },
+            "celestia": { "status": "included", "text": "Size stone masonry along the site's perimeter, as per its dimensions" },
+            "infinity": { "status": "included", "text": "Size stone masonry along the site's perimeter, as per its dimensions" }
+          }
+        },
+        {
+          "id": "cw-height",
+          "label": "Height",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "Up to 4 ft above DPC level" },
+            "horizon": { "status": "included_limit", "text": "Up to 5 ft above DPC level" },
+            "skyline": { "status": "included_limit", "text": "Up to 5 ft above DPC level" },
+            "zenith": { "status": "included_limit", "text": "Up to 5 ft above DPC level" },
+            "skyline-living": { "status": "included_limit", "text": "Up to 5 ft above DPC level" },
+            "zenith-living": { "status": "included_limit", "text": "Up to 5 ft above DPC level" },
+            "celestia": { "status": "included_limit", "text": "Up to 5 ft above DPC level" },
+            "infinity": { "status": "included_limit", "text": "Up to 5 ft above DPC level" }
+          }
+        },
+        {
+          "id": "cw-where-applies",
+          "label": "Where this applies",
+          "values": {
+            "daybreak": { "status": "conditional", "text": "Built only where the setback is 2 ft or more" },
+            "horizon": { "status": "conditional", "text": "Built only where the setback is 2 ft or more" },
+            "skyline": { "status": "conditional", "text": "Built only where the setback is 2 ft or more" },
+            "zenith": { "status": "conditional", "text": "Built only where the setback is 2 ft or more" },
+            "skyline-living": { "status": "conditional", "text": "Built only where the setback is 2 ft or more" },
+            "zenith-living": { "status": "conditional", "text": "Built only where the setback is 2 ft or more" },
+            "celestia": { "status": "conditional", "text": "Built only where the setback is 2 ft or more" },
+            "infinity": { "status": "conditional", "text": "Built only where the setback is 2 ft or more" }
+          }
+        },
+        {
+          "id": "cw-plaster-paint",
+          "label": "Plaster & paint",
+          "values": {
+            "daybreak": { "status": "included", "text": "Plastered and painted" },
+            "horizon": { "status": "included", "text": "Plastered and painted" },
+            "skyline": { "status": "included", "text": "Plastered and painted" },
+            "zenith": { "status": "included", "text": "Plastered and painted" },
+            "skyline-living": { "status": "included", "text": "Plastered and painted" },
+            "zenith-living": { "status": "included", "text": "Plastered and painted" },
+            "celestia": { "status": "included", "text": "Plastered and painted" },
+            "infinity": { "status": "included", "text": "Plastered and painted" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "fabrication",
+      "title": "Fabrication",
+      "note": null,
+      "items": [
+        {
+          "id": "fb-main-gate",
+          "label": "Main gate",
+          "sublabel": "Up to 5 ft high",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "Designer MS gate, ₹280/sqft" },
+            "horizon": { "status": "included_limit", "text": "Designer gate with MS, ₹325/sqft" },
+            "skyline": { "status": "included_limit", "text": "Designer gate with MS, ₹380/sqft" },
+            "zenith": { "status": "included_limit", "text": "Designer gate with Shera boards, ₹410/sqft" },
+            "skyline-living": { "status": "included_limit", "text": "Designer gate with MS, ₹380/sqft" },
+            "zenith-living": { "status": "included_limit", "text": "Designer gate with Shera boards, ₹410/sqft" },
+            "celestia": { "status": "included_limit", "text": "Designer gate with Shera boards / CNC, ₹500/sqft" },
+            "infinity": { "status": "included_limit", "text": "Designer gate with Shera boards / CNC, ₹550/sqft" }
+          }
+        },
+        {
+          "id": "fb-railings",
+          "label": "Railings",
+          "sublabel": "Internal and external staircase, and balcony",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "MS, ₹400/rft" },
+            "horizon": { "status": "included_limit", "text": "MS, ₹450/rft" },
+            "skyline": { "status": "included_limit", "text": "SS / MS, ₹550/rft" },
+            "zenith": { "status": "included_limit", "text": "SS / MS, ₹650/rft" },
+            "skyline-living": { "status": "included_limit", "text": "SS / MS, ₹550/rft" },
+            "zenith-living": { "status": "included_limit", "text": "SS / MS, ₹650/rft" },
+            "celestia": { "status": "included_limit", "text": "SS / MS, ₹850/rft" },
+            "infinity": { "status": "included_limit", "text": "SS / MS, ₹1,000/rft" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "steel-and-cement",
+      "title": "Steel, cement & basic material prices",
+      "note": "Basic prices: Any increase over these prices is charged accordingly.",
+      "items": [
+        {
+          "id": "sc-steel",
+          "label": "Steel",
+          "sublabel": "Fe 550 TMT bars",
+          "values": {
+            "daybreak": { "status": "included", "text": "Surya / RD / India Gold / Azad / Gopala" },
+            "horizon": { "status": "included", "text": "A One Gold / Kamadhenu / Sunvik / Turbo" },
+            "skyline": { "status": "included", "text": "A One Gold / Kamadhenu / Sunvik / Turbo" },
+            "zenith": { "status": "included", "text": "Meenakshi / Prime Gold / SK Super" },
+            "skyline-living": { "status": "included", "text": "A One Gold / Kamadhenu / Sunvik / Turbo" },
+            "zenith-living": { "status": "included", "text": "Meenakshi / Prime Gold / SK Super" },
+            "celestia": { "status": "included", "text": "JSW / Tata / Indus" },
+            "infinity": { "status": "included", "text": "JSW / Tata / Indus" }
+          }
+        },
+        {
+          "id": "sc-cement",
+          "label": "Cement",
+          "sublabel": "Grade 43 and 53",
+          "values": {
+            "daybreak": { "status": "included", "text": "Penna / Dalmia / Ramco / Maha" },
+            "horizon": { "status": "included", "text": "Penna / Dalmia / Ramco / Maha" },
+            "skyline": { "status": "included", "text": "ACC / Birla Shakti / Bharathi / JSW" },
+            "zenith": { "status": "included", "text": "ACC / Birla Shakti / Bharathi / JSW" },
+            "skyline-living": { "status": "included", "text": "ACC / Birla Shakti / Bharathi / JSW" },
+            "zenith-living": { "status": "included", "text": "ACC / Birla Shakti / Bharathi / JSW" },
+            "celestia": { "status": "included", "text": "ACC / UltraTech / Birla Super / Zuari" },
+            "infinity": { "status": "included", "text": "ACC / UltraTech / Birla Super" }
+          }
+        },
+        {
+          "id": "sc-base-cement",
+          "label": "Cement (base price)",
+          "sublabel": "Any increase over this price is charged accordingly",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "₹350/bag" },
+            "horizon": { "status": "included_limit", "text": "₹370/bag" },
+            "skyline": { "status": "included_limit", "text": "₹400/bag" },
+            "zenith": { "status": "included_limit", "text": "₹400/bag" },
+            "skyline-living": { "status": "included_limit", "text": "₹400/bag" },
+            "zenith-living": { "status": "included_limit", "text": "₹400/bag" },
+            "celestia": { "status": "included_limit", "text": "₹410/bag" },
+            "infinity": { "status": "included_limit", "text": "₹450/bag" }
+          }
+        },
+        {
+          "id": "sc-base-steel",
+          "label": "Steel (base price)",
+          "sublabel": "Any increase over this price is charged accordingly",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "₹55,000/MT" },
+            "horizon": { "status": "included_limit", "text": "₹60,000/MT" },
+            "skyline": { "status": "included_limit", "text": "₹64,000/MT" },
+            "zenith": { "status": "included_limit", "text": "₹65,000/MT" },
+            "skyline-living": { "status": "included_limit", "text": "₹64,000/MT" },
+            "zenith-living": { "status": "included_limit", "text": "₹65,000/MT" },
+            "celestia": { "status": "included_limit", "text": "₹70,000/MT" },
+            "infinity": { "status": "included_limit", "text": "₹75,000/MT" }
+          }
+        },
+        {
+          "id": "sc-base-blocks",
+          "label": "Solid blocks (base price)",
+          "sublabel": "Up to, per block. 6\" outer walls, 4\" inner walls",
+          "values": {
+            "daybreak": { "status": "included_limit", "text": "6\" ₹32; 4\" ₹27" },
+            "horizon": { "status": "included_limit", "text": "6\" ₹32; 4\" ₹27" },
+            "skyline": { "status": "included_limit", "text": "6\" ₹35; 4\" ₹30" },
+            "zenith": { "status": "included_limit", "text": "6\" ₹45; 4\" ₹35" },
+            "skyline-living": { "status": "included_limit", "text": "6\" ₹35; 4\" ₹30" },
+            "zenith-living": { "status": "included_limit", "text": "6\" ₹45; 4\" ₹35" },
+            "celestia": { "status": "included_limit", "text": "APCO or similar: 6\" ₹50; 4\" ₹40" },
+            "infinity": { "status": "included_limit", "text": "APCO or similar: 6\" ₹52; 4\" ₹42" }
+          }
+        }
+      ]
+    }
+  ],
+  "terms": {
+    "elevation": [
+      "All sides of the building include basic plastering and external painting. Cladding, grooves, cuts, projections and other purely aesthetic elements are not included.",
+      "Decorative enhancements such as texture finishes, architectural detailing or premium coatings are additional scope and charged separately."
+    ],
+    "governmentLiaison": [
+      "We assist with the relevant government agencies on permissions, licences and sanctions for the following, where applicable: construction plan sanction, temporary electricity connection, permanent electricity connection, water connection and sewage connection."
+    ],
+    "customizationChargedAdditionally": [
+      "Lift work and installation, lift concrete walls, and gas line work.",
+      "Pile foundation, SSM, eccentric footing and retaining wall, as per structural drawings, with extra cost for excavation, reinforcement or special materials.",
+      "Filling, if the site is more than 6 inches below road level, based on material, quantity and compaction.",
+      "Basement and retaining walls.",
+      "Site barricading with a standard shade net is not included.",
+      "Dewatering during excavation or backfilling, at actuals.",
+      "External staircase headroom, at the package built-up area rate, plus any customisation, finishes or structural enhancement. Only one staircase is provided, either external or internal.",
+      "Raising the ground level beyond 18 inches, where site and road levels are taken as equal.",
+      "Buying new earth or sending out existing earth for excavation or backfilling, at actuals.",
+      "Design changes beyond three revisions.",
+      "Toilets beyond one master and one common toilet or powder room for areas up to 1,200 sqft, and toilet customisation.",
+      "Foundation depth beyond 5 ft due to site conditions, at actuals. Soil bearing capacity is taken as 180 kN/m².",
+      "UPS installation and wiring, as per actual requirements.",
+      "The client provides space for a labour and material shed within 50 ft of the site. If none is available, the client bears the cost of alternative arrangements."
+    ],
+    "exclusionsAndIncidentals": [
+      "Payments made at each stage are non-refundable.",
+      "Government fees for liaison bodies are paid directly by the client. In panchayat limits, the client bears the complete plan sanction fee.",
+      "Tile rates are to be reduced to 25% for rental houses.",
+      "Electrical fittings such as lights, bulbs and fans are not included.",
+      "A base price is considered for raw materials. The client bears any future increase in material prices and any cost difference from market fluctuation.",
+      "Amounts from work items removed or de-scoped are not treated as savings or refunded.",
+      "All packages assume a standard 6-inch structural thickness. 8\" and 9\" attract additional design and execution charges.",
+      "Excavation of hard or soft rock, and seepage issues, are charged additionally.",
+      "Work not mentioned in the package, or outside the site boundary, is charged accordingly.",
+      "The client provides one point each of electricity and water free of cost, with a standby motor, curing pipe and trapline.",
+      "Road-cutting charges for electricity, temporary toilet connection and sewage line installation are charged at actuals.",
+      "The main panel board, and the main line from the pole to the panel board, are in the client's scope."
+    ],
+    "warrantyAndGuarantee": [
+      "Structural warranty: 10 years, only if the structural design is done by Skylark Structures.",
+      "Waterproofing warranty: 10 years.",
+      "Construction and service guarantee: 1 year.",
+      "Guarantee and warranty are given on stamp paper.",
+      "Product fixtures (plumbing and electrical fixtures, switches and plates, UPVC window frames, main, pooja and internal doors, interior plywood, telescopic channels, 0 and 8 crank hinges, door and drawer locks) are covered by the warranty of the brand the client selects."
+    ]
+  }
+}

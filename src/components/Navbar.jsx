@@ -4,10 +4,25 @@ import {
   MEGA_MENU_CATEGORIES,
   FEATURED_SHOWROOM_IMG,
 } from '../data/skylarkData.js';
+import { buildHomeUrl, buildPackagesUrl, navigateTo } from '../utils/navigation.js';
 
-export default function Navbar() {
+export default function Navbar({ activePage = 'home' }) {
   const [megaOpen, setMegaOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+
+  const handleHashClick = (e, hash) => {
+    closeAll();
+    if (activePage !== 'home') {
+      e.preventDefault();
+      navigateTo(buildHomeUrl(hash));
+    }
+  };
+
+  const handlePackagesClick = (e) => {
+    e.preventDefault();
+    closeAll();
+    navigateTo(buildPackagesUrl());
+  };
 
   useEffect(() => {
     const onKey = (e) => {
@@ -30,8 +45,8 @@ export default function Navbar() {
       <header
         id="main-navbar"
         className={`fixed top-0 left-0 right-0 z-40 text-pure-white transition-colors duration-surface-enter ${
-          megaOpen
-            ? 'bg-architectural-black/90 backdrop-blur-md border-b border-dark-outline'
+          megaOpen || activePage === 'packages'
+            ? 'bg-architectural-black/95 backdrop-blur-md border-b border-dark-outline shadow-sm'
             : 'bg-gradient-to-b from-architectural-black/65 via-architectural-black/25 to-transparent border-0'
         }`}
       >
@@ -39,6 +54,7 @@ export default function Navbar() {
           {/* Left: Skylark Structures Logo */}
           <a
             href="#skylark-construction-experience"
+            onClick={(e) => handleHashClick(e, '#skylark-construction-experience')}
             className="flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-yellow"
           >
             <img
@@ -63,8 +79,12 @@ export default function Navbar() {
           >
             <a
               href="#skylark-construction-experience"
-              onClick={closeAll}
-              className="relative py-2 font-body text-body-sm font-semibold text-pure-white border-b-2 border-brand-yellow"
+              onClick={(e) => handleHashClick(e, '#skylark-construction-experience')}
+              className={`relative py-2 font-body text-body-sm font-semibold text-pure-white border-b-2 transition-colors duration-state-change ${
+                activePage === 'home'
+                  ? 'border-brand-yellow'
+                  : 'border-transparent hover:border-brand-yellow hover:text-brand-yellow'
+              }`}
             >
               Home
             </a>
@@ -89,28 +109,32 @@ export default function Navbar() {
             </div>
             <a
               href="#services"
-              onClick={closeAll}
+              onClick={(e) => handleHashClick(e, '#services')}
               className="py-2 font-body text-body-sm font-semibold text-pure-white/95 hover:text-brand-yellow border-b-2 border-transparent hover:border-brand-yellow transition-colors duration-state-change"
             >
               Construction
             </a>
             <a
-              href="#collections"
-              onClick={closeAll}
-              className="py-2 font-body text-body-sm font-semibold text-pure-white/95 hover:text-brand-yellow border-b-2 border-transparent hover:border-brand-yellow transition-colors duration-state-change"
+              href="/construction-packages"
+              onClick={handlePackagesClick}
+              className={`py-2 font-body text-body-sm font-semibold border-b-2 transition-colors duration-state-change ${
+                activePage === 'packages'
+                  ? 'text-brand-yellow border-brand-yellow'
+                  : 'text-pure-white/95 border-transparent hover:text-brand-yellow hover:border-brand-yellow'
+              }`}
             >
-              Interiors
+              Packages
             </a>
             <a
               href="#projects"
-              onClick={closeAll}
+              onClick={(e) => handleHashClick(e, '#projects')}
               className="py-2 font-body text-body-sm font-semibold text-pure-white/95 hover:text-brand-yellow border-b-2 border-transparent hover:border-brand-yellow transition-colors duration-state-change"
             >
               Projects
             </a>
             <a
               href="#about"
-              onClick={closeAll}
+              onClick={(e) => handleHashClick(e, '#about')}
               className="py-2 font-body text-body-sm font-semibold text-pure-white/95 hover:text-brand-yellow border-b-2 border-transparent hover:border-brand-yellow transition-colors duration-state-change"
             >
               About Us
@@ -121,12 +145,22 @@ export default function Navbar() {
           <div className="flex items-center gap-gutter-md">
             <a
               href="#contact"
+              onClick={(e) => handleHashClick(e, activePage === 'packages' ? '#quotation-enquiry' : '#contact')}
               className="hidden md:inline-block font-body text-body-sm font-semibold text-pure-white/95 hover:text-brand-yellow drop-shadow-[0_1px_6px_rgba(0,0,0,0.75)] transition-colors duration-state-change"
             >
               Contact
             </a>
             <a
-              href="#contact"
+              href={activePage === 'packages' ? '#calculator' : '#contact'}
+              onClick={(e) => {
+                if (activePage === 'packages') {
+                  e.preventDefault();
+                  closeAll();
+                  document.getElementById('calculator')?.scrollIntoView({ behavior: 'smooth' });
+                } else {
+                  handleHashClick(e, '#contact');
+                }
+              }}
               className="group inline-flex items-center gap-1.5 sm:gap-gutter-sm bg-light-primary text-light-on-primary px-4 py-2 sm:px-5 lg:px-6 sm:py-2.5 lg:py-3 rounded-full font-label text-[11px] sm:text-label-lg uppercase tracking-wider sm:tracking-widest whitespace-nowrap shrink-0 transition-colors duration-state-change hover:bg-secondary-gold"
             >
               <span>Get a Quote</span>
@@ -165,7 +199,7 @@ export default function Navbar() {
                   <a
                     key={item.num}
                     href="#collections"
-                    onClick={closeAll}
+                    onClick={(e) => handleHashClick(e, '#collections')}
                     className="group flex items-center justify-between py-gutter-sm border-b border-dark-outline hover:border-brand-yellow transition-colors"
                   >
                     <span className="flex items-center gap-gutter-md">
@@ -242,10 +276,17 @@ export default function Navbar() {
             <nav aria-label="Mobile Navigation" className="flex flex-col gap-2.5 py-2">
               <a
                 href="#skylark-construction-experience"
-                onClick={closeAll}
+                onClick={(e) => handleHashClick(e, '#skylark-construction-experience')}
                 className="font-headline text-body-md font-semibold text-brand-yellow py-1"
               >
                 Home
+              </a>
+              <a
+                href="/construction-packages"
+                onClick={handlePackagesClick}
+                className="font-headline text-body-md font-semibold text-pure-white hover:text-brand-yellow py-1"
+              >
+                Packages
               </a>
               <details className="border-b border-dark-outline pb-2">
                 <summary className="font-headline text-body-md font-semibold text-pure-white cursor-pointer list-none flex items-center justify-between py-1">
@@ -259,7 +300,7 @@ export default function Navbar() {
                     <a
                       key={item.num}
                       href="#collections"
-                      onClick={closeAll}
+                      onClick={(e) => handleHashClick(e, '#collections')}
                       className="hover:text-brand-yellow"
                     >
                       {item.num}. {item.label}
@@ -269,43 +310,51 @@ export default function Navbar() {
               </details>
               <a
                 href="#services"
-                onClick={closeAll}
+                onClick={(e) => handleHashClick(e, '#services')}
                 className="font-headline text-body-md font-semibold text-pure-white py-1"
               >
                 Construction
               </a>
               <a
                 href="#collections"
-                onClick={closeAll}
+                onClick={(e) => handleHashClick(e, '#collections')}
                 className="font-headline text-body-md font-semibold text-pure-white py-1"
               >
                 Interiors
               </a>
               <a
                 href="#projects"
-                onClick={closeAll}
+                onClick={(e) => handleHashClick(e, '#projects')}
                 className="font-headline text-body-md font-semibold text-pure-white py-1"
               >
                 Projects
               </a>
               <a
                 href="#about"
-                onClick={closeAll}
+                onClick={(e) => handleHashClick(e, '#about')}
                 className="font-headline text-body-md font-semibold text-pure-white py-1"
               >
                 About Us
               </a>
               <a
                 href="#contact"
-                onClick={closeAll}
+                onClick={(e) => handleHashClick(e, activePage === 'packages' ? '#quotation-enquiry' : '#contact')}
                 className="font-headline text-body-md font-semibold text-pure-white py-1"
               >
                 Contact
               </a>
             </nav>
             <a
-              href="#contact"
-              onClick={closeAll}
+              href={activePage === 'packages' ? '#calculator' : '#contact'}
+              onClick={(e) => {
+                if (activePage === 'packages') {
+                  e.preventDefault();
+                  closeAll();
+                  document.getElementById('calculator')?.scrollIntoView({ behavior: 'smooth' });
+                } else {
+                  handleHashClick(e, '#contact');
+                }
+              }}
               className="w-full inline-flex items-center justify-center gap-2 bg-brand-yellow text-architectural-black py-2.5 rounded-full font-label text-label-sm uppercase tracking-widest mt-1"
             >
               <span>Get a Quote</span>

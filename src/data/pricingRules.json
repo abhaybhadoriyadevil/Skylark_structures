@@ -1,0 +1,57 @@
+{
+  "publishedCity": "Bangalore",
+  "minAreaForPublishedRatesSqft": 3500,
+  "civilSpecSlabUnitSqft": 1200,
+  "maxUnrealisticAreaSqft": 100000,
+  "maxCustomFloors": 12,
+  "areaUnits": [
+    { "id": "sqft", "label": "Square Feet (sqft)", "toSqftFactor": 1 },
+    { "id": "sqyd", "label": "Square Yards (sqyd)", "toSqftFactor": 9 },
+    { "id": "sqm", "label": "Square Metres (sqm)", "toSqftFactor": 10.7639104 }
+  ],
+  "projectTypes": [
+    { "id": "individual-house", "label": "Individual House" },
+    { "id": "residential-duplex", "label": "Residential Duplex" },
+    { "id": "villa", "label": "Villa" },
+    { "id": "rental-property", "label": "Rental Property" },
+    { "id": "other", "label": "Other" }
+  ],
+  "floorPresets": [
+    { "id": "g", "label": "Ground Floor", "count": 1 },
+    { "id": "g1", "label": "G+1", "count": 2 },
+    { "id": "g2", "label": "G+2", "count": 3 },
+    { "id": "g3", "label": "G+3", "count": 4 },
+    { "id": "g4", "label": "G+4", "count": 5 },
+    { "id": "custom", "label": "Custom", "count": null }
+  ],
+  "statusMeta": {
+    "included": { "label": "Included", "tone": "positive" },
+    "not_included": { "label": "Not included", "tone": "muted" },
+    "charged_additionally": { "label": "Charged additionally", "tone": "warning" },
+    "included_limit": { "label": "Included up to specified limit", "tone": "limit" },
+    "conditional": { "label": "Subject to conditions", "tone": "conditional" },
+    "custom_quote": { "label": "Custom quotation required", "tone": "custom" }
+  },
+  "taxStatus": {
+    "label": "Subject to confirmation",
+    "note": "GST inclusion or exclusion is not stated in the published package chart and will be confirmed in your final quotation."
+  },
+  "notices": {
+    "belowMinArea": "Published package rates apply to built-up areas of 3,500 sqft and above. Below 3,500 sqft, the package cost will vary and requires company confirmation — no revised rate has been assumed here.",
+    "otherCity": "Published package rates are for Bangalore. Local pricing, logistics, and statutory conditions for your location require company confirmation.",
+    "rentalTileRule": "Per the PDF exclusions, tile rates are reduced to 25% for rental houses. This condition applies only to tile rate allowances — NOT to the entire per-sqft package rate. Final adjusted allowance requires confirmation.",
+    "mainDoorThreshold": "The main door specification applies only to a residential duplex or owner's house of more than 2,000 sqft.",
+    "preliminaryEstimate": "This is a preliminary construction cost estimate based on the selected package and provided project details. Final pricing is subject to site inspection, approved drawings, material specifications, applicable taxes and company confirmation."
+  },
+  "openBusinessRules": [
+    "Exact revised package rates for built-up areas below 3,500 sqft.",
+    "GST inclusion or exclusion on published package rates.",
+    "Outstation / non-Bangalore location pricing and mobilization charges.",
+    "Exact unit rates for additional items billed at actuals (lift, basement, retaining walls, extra waterproofing, automation devices, extra electrical points, larger sump, material upgrades).",
+    "Whether the 25% rental-house tile rate condition refers to a 25% reduction or 25% of the listed tile rate (exact wording in PDF: \"Tile rates are to be reduced to 25% for rental houses.\").",
+    "Clarification on Terrace tiles unit in Infinity package (PDF prints \"Up to ₹30\" without /sqft).",
+    "Clarification on how multi-floor slab-laid allowance scaling applies to toilets, sump, kitchen/wardrobe counts and allowances.",
+    "Confirmation on Zenith vs Zenith Living kitchen wall dado allowance (PDF prints ₹65/sqft for Zenith and ₹60/sqft for Zenith Living).",
+    "Sitewide contact alignment: homepage footer/contact uses +91 98446 45567 / Allaboutshazim@gmail.com while the official 1899-onwards PDF uses +91 91870 68778, +91 95356 15068 / skylarkstructures@gmail.com."
+  ]
+}

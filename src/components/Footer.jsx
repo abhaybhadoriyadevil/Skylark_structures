@@ -1,10 +1,22 @@
 import { CONTACT_INFO } from '../data/skylarkData.js';
 import InstagramIcon from './InstagramIcon.jsx';
 import ThreadsIcon from './ThreadsIcon.jsx';
+import { buildHomeUrl, isPackagesPath, navigateTo } from '../utils/navigation.js';
 
 export default function Footer() {
+  const handleFooterClick = (e) => {
+    const anchor = e.target.closest('a[href^="#"]');
+    if (!anchor || !isPackagesPath()) return;
+    e.preventDefault();
+    const hash = anchor.getAttribute('href');
+    navigateTo(buildHomeUrl(hash));
+  };
+
   return (
-    <footer className="bg-pure-white text-architectural-black border-t border-natural-concrete relative overflow-hidden flex flex-col justify-between">
+    <footer
+      onClick={handleFooterClick}
+      className="bg-pure-white text-architectural-black border-t border-natural-concrete relative overflow-hidden flex flex-col justify-between"
+    >
       <div className="max-w-[1600px] w-full mx-auto px-4 sm:px-page-margin-mobile lg:px-page-margin-desktop pt-10 pb-8 sm:pt-12 lg:pt-14 lg:pb-10 flex-1 flex flex-col justify-between gap-6 sm:gap-8 lg:gap-10 relative z-10">
         {/* Logo & Link Columns */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-6 sm:gap-gutter-xl pb-4 lg:pb-6">

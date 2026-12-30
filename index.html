@@ -3,6 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Restore clean /construction-packages route after GitHub Pages 404.html redirect
+      // and strip trailing slashes so relative ./ assets resolve cleanly from app root.
+      (function () {
+        var loc = window.location;
+        var params = new URLSearchParams(loc.search);
+        if (params.get('__spa') === 'construction-packages') {
+          params.delete('__spa');
+          var base = loc.pathname.replace(/\/+$/, '');
+          var qs = params.toString();
+          var target = base + '/construction-packages' + (qs ? '?' + qs : '') + (loc.hash || '');
+          window.history.replaceState({}, '', target);
+        } else if (/\/construction-packages\/+$/i.test(loc.pathname)) {
+          var clean = loc.pathname.replace(/\/+$/, '') + loc.search + loc.hash;
+          window.history.replaceState({}, '', clean);
+        }
+      })();
+    </script>
     <link rel="icon" type="image/png" href="./images/skylark-logo.png" />
     <link rel="preload" as="image" href="./frames/frame_0001.webp" />
     <title>Skylark Structures Constructions — From Foundation to Finish</title>

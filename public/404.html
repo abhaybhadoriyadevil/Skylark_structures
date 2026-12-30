@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Skylark Structures Constructions</title>
+    <script>
+      // GitHub Pages SPA fallback: preserve /construction-packages and query string,
+      // then redirect to the app root so index.html restores the route before React mounts.
+      (function () {
+        var loc = window.location;
+        var path = loc.pathname;
+        var marker = '/construction-packages';
+        var idx = path.toLowerCase().indexOf(marker);
+        if (idx !== -1) {
+          var base = path.slice(0, idx) + '/';
+          var query = loc.search ? '&' + loc.search.slice(1) : '';
+          var hash = loc.hash || '';
+          loc.replace(loc.protocol + '//' + loc.host + base + '?__spa=construction-packages' + query + hash);
+        }
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
